@@ -4,3 +4,9 @@
 **Projektledare:** Molly.  
 
 Jesper tar kontakt med kunden tisdag 20 mars, bestämmer tid för kundmöte som hela gruppen är med på.
+
+Projects används som versionshatering och för att hålla koll på requirements. De kan assignas till olika personer och flyttas mellan kolumner beroende på status. Närmare beslut om antal projekt och vilka kolumner vi kommer att använda oss av tas efter kundmöte när vi har en bättre aning om vad kunden vill ha för projekt.
+
+Toggle används som timelogging-verktyg.
+
+Vi enas om att vår gemensamma ambitionsnivå är att åstadkomma så mycket vi kan göra under 20 timmar var per vecka och att vi litar på att vi gör vårt bästa utifrån förmåga.
