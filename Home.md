@@ -5,5 +5,5 @@ Welcome to the futurum-project wiki!
 * Slack
 * Toggl
 * GitHub
-1. Wiki
-2. Projects
+   1. Wiki
+   2. Projects
