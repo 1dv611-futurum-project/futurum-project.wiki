@@ -26,3 +26,5 @@ Måndag klockan 10, 11 eller 12.
 Gruppen försöker ses 15-60 minuter innan handledartid och prata.
 
 Gruppen försöker ha gemensamt möte igen denna vecka så snart som möjligt efter kundmötet.
+
+Använda oss av mallar för requirements och tidsrapportering under varje issue. Mallen finns på wikin. Döp tidsloggen på Toggle efter numret på issuen så att vi håller reda på hur lång faktisk tid som har lagts på varje uppgift. Projektledaren sammanställer i slutet av veckan.
