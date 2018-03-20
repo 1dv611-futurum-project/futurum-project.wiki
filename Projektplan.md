@@ -21,7 +21,7 @@ Uppdragstagare är:
 
 
 ## Resursplan
-Projektets tidsresurs är 180 arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
+Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
 Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. 
 
 ## Tidsplan för projektet
@@ -29,16 +29,16 @@ Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *E
 
 |Vecka|Milestones |Deliverables |
 |----|-----------|--------------:|
-| 13 |  |               |
-| 14 | **(End Inception)** <br> 1. Frameworks och tekniker bestämda. <br> 2. Huvudfunktionalitet och kravspecifikation bestämt <br> 3. Stora tekniska risker undanröjda <br> 4. Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser <br> 5. Skicka material till referentgrupp för Inception <br> 6. Presentation Inception| Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> |
-| 15 |        |               |
-| 16 |   |  |
-| 17 | **(End Elaboration)** 7. Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen. <br> 8. Alla tekniska risker undanröjda <br> 9. Rutiner för testning fastställda <br> 10. Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen. <br> 11.Skicka material till referentgrupp för Elaboration        |  Testspecifikation <br> Arkitekturdokument och teknisk specifikation             |
-| 18 |       |      |
-| 19 |   |               |             |
-| 20 | **(End Construction)** <br> 12. Mjukvaran utvecklad och färdig för slutleverans. <br> 13. Tillvägagångssätt för slutleverans överrenskommen med kund. <br> 14. Maila referentgrupp material för Construction          |               |
-| 21 |           |               |
-| 22 ||               |
+| 13 |  |<br> Tidrapporter|
+| 14 | **(End Inception)** <br> 1. Frameworks och tekniker bestämda. <br> 2. Huvudfunktionalitet och kravspecifikation bestämt <br> 3. Stora tekniska risker undanröjda <br> 4. Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser <br> 5. Skicka material till referentgrupp för Inception <br> 6. Presentation Inception| Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter |
+| 15 |        |<br> Tidrapporter|
+| 16 |   |<br> Tidrapporter|
+| 17 | **(End Elaboration)** <br>7. Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen. <br> 8. Alla tekniska risker undanröjda <br> 9. Rutiner för testning fastställda <br> 10. Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen. <br> 11.Skicka material till referentgrupp för Elaboration        |  Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter            |
+| 18 |       |<br> Tidrapporter|
+| 19 |   |               |<br> Tidrapporter|
+| 20 | **(End Construction)** <br> 12. Mjukvaran utvecklad och färdig för slutleverans. <br> 13. Tillvägagångssätt för slutleverans överrenskommen med kund. <br> 14. Maila referentgrupp material för Construction          |<br> Tidrapporter|
+| 21 |           |<br> Tidrapporter|
+| 22 ||<br> Tidrapporter|
 | 23 | **(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation|Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br>|
 
 
@@ -54,16 +54,16 @@ Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *E
 ## Ansvarsfördelning
 Projektet har en *projektledare*, en *testansvarig*, en *implementationsansvarig* och en *kund- och kravansvarig*. Det är ansvarigs uppgift att strukturera arbetet kring sitt eget ansvarsområde och se till att det är gjort i tid, och allas uppgift att bidra till slutförandet av de arbetsuppgifter som uppstår under varje område.
 
-**Kund- och kravansvarig:** Jesper, Miranda.
-**Implementationsansvarig:** Johan.
-**Testansvarig:** Miranda.
-**Projektledare: Molly.
+**Kund- och kravansvarig:** Jesper, Miranda.  
+**Implementationsansvarig:** Johan.  
+**Testansvarig:** Miranda.  
+**Projektledare:** Molly.    
 
 Dokumentationsansvaret är delat i gruppen, med varje områdesansvarig som huvudansvarstagande för dokumentationen som faller under det området, enligt följande:
 
-**Kundansvarig:** Ansvar för kravspecifikationen.
-**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.
-**Testansvarig:** Ansvarig för testspecifikation.
-**Projektledare:** Ansvarig för projektplan + vision.
-
-**Alla:** Ansvariga för risklista + testrapporter.
+**Kundansvarig:** Ansvar för kravspecifikationen.  
+**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.  
+**Testansvarig:** Ansvarig för testspecifikation.  
+**Projektledare:** Ansvarig för projektplan + vision.  
+  
+**Alla:** Ansvariga för risklista + testrapporter.  
