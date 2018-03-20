@@ -20,3 +20,9 @@ Konfliktlösning genom demokrati. Vi röstar. Om jämt fördelade röster har de
 **Projektledare:** Ansvarig för projektplan + vision.  
 
 **Alla:** Ansvariga för risklista + testrapporter.
+
+Molly mailar Tobias med förslag på handledartider:
+Måndag klockan 10, 11 eller 12.
+Gruppen försöker ses 15-60 minuter innan handledartid och prata.
+
+Gruppen försöker ha gemensamt möte igen denna vecka så snart som möjligt efter kundmötet.
