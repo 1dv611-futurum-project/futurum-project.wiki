@@ -1,4 +1,4 @@
-[Tuggle](http://tuggle.com/)
+[Toggl](http://toggl.com/)
 
 [Projektuppgifter coursepress](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/projektuppgifter/)
 
