@@ -3,8 +3,6 @@
 ### Iteration 0 Reflection
 <sub>Blabla</sub>
 
-### Iteration 3 W. 16
-
 |<sub>Workflow</sub>|<sub>Artifacts</sub>|<sub>Task</sub>|<sub>Status</sub>|<sub>Appr. time(h)</sub>|<sub>Actual Time(min)</sub>|
 |----|----|-----------------|------------------|---:|---:|
 |<sub>Kundkontakt</sub> |<sub>Anteckning</sub>|<sub>Kontakta kund</sub>|<sub>ej klar</sub>|<sub>1</sub>|<sub></sub>|
