@@ -1,1 +1,5 @@
 ## Språk
+
+## Design
+
+## Övergripande arkitektur
