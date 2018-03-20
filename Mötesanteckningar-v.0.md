@@ -10,3 +10,13 @@ Projects används som versionshatering och för att hålla koll på requirements
 Toggle används som timelogging-verktyg.
 
 Vi enas om att vår gemensamma ambitionsnivå är att åstadkomma så mycket vi kan göra under 20 timmar var per vecka och att vi litar på att vi gör vårt bästa utifrån förmåga.
+
+Konfliktlösning genom demokrati. Vi röstar. Om jämt fördelade röster har den ansvarige för huvudområdet utslagsrösten, om ingen ansvarig kan definieras har projektledaren utslagsrösten.
+
+*Delat dokumentationsansvar:*  
+**Kundansvarig:** Ansvar för kravspecifikationen.  
+**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.  
+**Testansvarig:** Ansvarig för testspecifikation.  
+**Projektledare:** Ansvarig för projektplan + vision.  
+
+**Alla:** Ansvariga för risklista + testrapporter.
