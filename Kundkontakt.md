@@ -4,4 +4,9 @@ Det ni bör fokuser på i början är att få information så att ni kan börja 
 * Vem/vilka grupper av slutanvändare finns det?
 * Några specifika mätbara mål som kan formuleras?
 * Finns det liknande system som man kan jämföra med?
-* Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
+* Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett bra sätt med hänsyn till liknande system är unika?
+
+Andra frågor:
+
+* Finns det några preferenser angående vilka tekniker som ska användas?
+* Hur ofta skulle det vara optimalt för er att få ge feedback på systemet?
