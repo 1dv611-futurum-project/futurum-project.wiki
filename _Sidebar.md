@@ -14,6 +14,7 @@
 <sub>[**Testspecifikation**]()</sub><br>
 
 <sub>**Applikation**</sub><br>
+<sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
 <sub>[**Teknisk Specifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Teknisk-specifikation)</sub><br>
 <sub>[**Kravspec**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspec)</sub><br>
 
