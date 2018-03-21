@@ -12,6 +12,7 @@
 
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**]()</sub><br>
+<sub>[**Testplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testplan)</sub>
 
 <sub>**Applikation**</sub><br>
 <sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
