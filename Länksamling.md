@@ -1,6 +1,8 @@
 ## Övrigt
 [BitBucket](https://bitbucket.org/)
 
+[ZenDesk](https://www.zendesk.com/)
+
 [Exempel support tickets, material.io](https://material.io/guidelines/components/cards.html)
 
 [Customer support queue tips](https://www.helpscout.net/helpu/support-management/)
