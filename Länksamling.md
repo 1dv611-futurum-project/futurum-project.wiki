@@ -17,6 +17,6 @@
 
 [Open up](http://epf.eclipse.org/wikis/openup/)
 
-[Gliffy diagram tool](gliffy.com)
+[Gliffy diagram tool](http://www.gliffy.com)
 
 ## Implementationslänkar
