@@ -1,4 +1,10 @@
-Arkitektur
+## Arkitektur
 
 Första övergripande mockup, [kommentera](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) gärna!
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
+
+## Arkitektur för Node server
+
+## Arkitektur för React klient
+
+## Klasdiagram för Node server
