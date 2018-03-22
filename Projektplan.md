@@ -12,13 +12,12 @@ Uppdragstagare är:
 * Molly Arhammar mopooy@gmail.com
 
 ## Bakgrund till projektets uppkomst
+Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.
 
+## Syfte och mål med projektet
+Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.
 
-## Syfte med projektet
-
-
-## Projektets övergripande mål
-
+Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.
 
 ## Resursplan
 Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
@@ -41,17 +40,25 @@ Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *E
 | 22 ||<br> Tidrapporter|
 | 23 | **(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation|Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br>|
 
-
 ## Storleksuppskattningar av systemet
-
+Grundfunktionaliteten av systemet är uppskattad till [x] use cases.
 
 ## Kommunikationsplan
+### Mot kund
+#### Tid
+Kunden är tillgänglig för att svara på frågor samma dag som han kontatats, om problemet är litet. Större möten bör tidsbokas några dagar i förväg. Inga regelbundna möten är bestämda, men det är en målbild att bekräfta systemets status med kunden någon gång i veckan.
 
+#### Plats
+Kunden är öppen för kommunikation över mail, telefon, Asana eller Google Hangouts.
+
+#### Orsak
+Små problem och funderingar i relation till specifika krav tas över Asana, där man kan kommentera på kravet i fråga. Större möten med hela gruppen för del-leveranser av systemet tas över Google Hangouts. 
+
+### Inom utvecklingsgruppen
+Gruppen kommunicerar med Slack som diskussionsverktyg och Github Projects som planeringsverktyg. På måndagar har gruppen ett handledarmöte och utvärderar förra veckans arbete, och i slutet av varje vecka försöker gruppen ha ett samtal över Slack där man utvärderar status på projektet och planerar nästa veckas arbete.
 
 ## Projektorganisation
-
-
-## Ansvarsfördelning
+### Ansvarsfördelning
 Projektet har en *projektledare*, en *testansvarig*, en *implementationsansvarig* och en *kund- och kravansvarig*. Det är ansvarigs uppgift att strukturera arbetet kring sitt eget ansvarsområde och se till att det är gjort i tid, och allas uppgift att bidra till slutförandet av de arbetsuppgifter som uppstår under varje område.
 
 **Kund- och kravansvarig:** Jesper, Miranda.  
