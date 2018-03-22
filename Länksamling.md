@@ -3,6 +3,8 @@
 
 [Exempel support tickets, material.io](https://material.io/guidelines/components/cards.html)
 
+[Customer support queue tips](https://www.helpscout.net/helpu/support-management/)
+
 [Projektuppgifter coursepress](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/projektuppgifter/)
 
 [Futurum Digital](https://futurum.digital/)
