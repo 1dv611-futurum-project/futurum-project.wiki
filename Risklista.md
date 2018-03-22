@@ -6,6 +6,8 @@
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 
+DOCKER
+
 
 ***
 
