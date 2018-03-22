@@ -47,20 +47,20 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 ### Tidrapportering av faktiskt arbetad tid
 **Johan**
 
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Faktisk Tid(h)</sub>|
-|----|-----|------------|----------|-----|-----|-----|
+|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
+|----|-----|------------|----------|-----|-----|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>4</sub>|
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden</sub>|<sub>Vi får svar på vad projektet handlar om</sub>|<sub>-</sub>|<sub>1</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Organisera Github</sub>|<sub>Wikin och project-sidan kan användas smidigt</sub>|<sub>-</sub>|<sub>1</sub>|
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Påbörja arkitektur-mockup</sub>|<sub>Vi har en idé om hur vi ska lägga upp applikationen.</sub>|<sub>Nodejs + React</sub>|<sub>2</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Läsa dokumentation och instruktioner</sub>|<sub>Vi har koll på kursplanen</sub>|<sub>-</sub>|<sub>1</sub>|
-||||||<sub>10.5</sub>|
+|||||<sub>Total tid denna iteration:</sub>|<sub>10.5</sub>|
 
 **Molly**
 
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
-|----|-----|------------|----------|-----|-----|-----|
+|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
+|----|-----|------------|----------|-----|-----|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>4</sub>|
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja projektplan</sub>|<sub>Projektplanen klargör rollerna</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>|
@@ -69,31 +69,31 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden</sub>|<sub>Vi får svar på vad projektet handlar om</sub>|<sub>-</sub>|<sub>1</sub>|
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Undersök Docker som utvecklingsmiljö</sub>|<sub>Vi kan utvecka på en gemensam miljö.</sub>|<sub>Lågprioriterat denna vecka, högprioriterat nästa</sub>|<sub>1</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Läsa dokumentation och instruktioner</sub>|<sub>Vi har koll på kursplanen</sub>|<sub>-</sub>|<sub>2</sub>|
-||||||<sub>14.5</sub>|
+|||||<sub>Total tid denna iteration:</sub>|<sub>14.5</sub>|
 
 **Miranda**
 
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
-|----|-----|------------|----------|-----|-----|-----|
+|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
+|----|-----|------------|----------|-----|-----|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>4</sub>|
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja risklista</sub>|<sub>Risklistan reflekterar nuvarande risker</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>|
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden</sub>|<sub>Vi får svar på vad projektet handlar om</sub>|<sub>-</sub>|<sub>1</sub>|
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Undersök Docker som utvecklingsmiljö</sub>|<sub>Vi kan utvecka på en gemensam miljö.</sub>|<sub>Lågprioriterat denna vecka, högprioriterat nästa</sub>|<sub>1</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Läsa dokumentation och instruktioner</sub>|<sub>Vi har koll på kursplanen</sub>|<sub>-</sub>|<sub>1</sub>|
-||||||<sub>10.5</sub>|
+|||||<sub>Total tid denna iteration:</sub>|<sub>10.5</sub>|
 
 **Jesper**
 
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
-|----|-----|------------|----------|-----|-----|-----|
+|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk tid Tid(h)</sub>|
+|----|-----|------------|----------|-----|-----|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>4</sub>|
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja vision</sub>|<sub>Visionen kan godkännas av kund.</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>|
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden</sub>|<sub>Vi får svar på vad projektet handlar om</sub>|<sub>-</sub>|<sub>1.5</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Organisera Github</sub>|<sub>Wikin och project-sidan kan användas smidigt</sub>|<sub>-</sub>|<sub>1</sub>|
 |<sub>Övrig Admin</sub>|<sub>-</sub>|<sub>Läsa dokumentation och instruktioner</sub>|<sub>Vi har koll på kursplanen</sub>|<sub>-</sub>|<sub>1</sub>|
-||||||<sub>11</sub>|
+|||||<sub>Total tid denna iteration:</sub>|<sub>11</sub>|
 
 ### Sammanfattning av iterationen
 Vi har uppnått de mål vi satte upp för iterationen. Vi har haft ett kundmöte och vet vilket system vi förväntas bygga, vi har en idé om vilka tekniker och vilken arkitektur vi ska använda, vi har påbörjat den dokumentation vi är redo att påbörja, och vi har systematiserat vårt gemensamma arbete mot github.
