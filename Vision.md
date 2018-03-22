@@ -22,9 +22,9 @@
 
 ## Baskrav
 
-* <sub>Föredragna verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub>
-* <sub>Konsekvent utveckling av kod</sub>
-* <sub>Hantering av inbox och nya mail från support-mailen</sub>
-* <sub>Hantering av registrerade kunder</sub>
-* <sub>Ärendepresentation med delegerad status och innehåll gentemot registrerade kunder baserat på mail</sub>
-* <sub>Hantering av ärenden från icke-registrerade kunder eller oväntade fel</sub>
+<sub>#1 Föredragna verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub> <br>
+<sub>#2 Konsekvent utveckling av kod</sub><br>
+<sub>#3 Hantering av inbox och nya mail från support-mailen</sub><br>
+<sub>#4 Hantering av registrerade kunder</sub><br>
+<sub>#5 Ärendepresentation med delegerad status och innehåll gentemot registrerade kunder baserat på mail</sub><br>
+<sub>#6 Hantering av ärenden från icke-registrerade kunder eller oväntade fel</sub>
