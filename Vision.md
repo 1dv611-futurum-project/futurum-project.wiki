@@ -4,7 +4,7 @@
 
 ## Bakgrund och problembeskrivning
 
-<sub>Bakgrunden till idén om en samlad administrationspanel för klient-ärenden har varit ett ökat behov av en bättre översikt och hantering av ärenden för de ansvariga hos Futurum Digital och deras kundklientel. Målet med projektet är att ta fram en administrationshantering för ärenden och kommunikation med klienter via mail, och det är vår uppgift att skapa en användarvänlig administrationsapplikation i syfte att skapa en god kommunikations- och hanteringskanal till nuvarande eller nya klienter.</sub>
+<sub>Bakgrunden till idén om en samlad administrationspanel för klient-ärenden har varit ett ökat behov av en bättre översikt och hantering av ärenden för de ansvariga hos Futurum Digital och deras kundklientel. Målet med projektet är att ta fram en administrationshantering för ärenden och kommunikation med klienter via mail, och det är vår uppgift att skapa en användarvänlig administrationsapplikation i syfte att skapa en god kommunikations- och hanteringskanal till nuvarande eller nya klienter. Vid ett nytt mail/ärende så ska sändaren kollas mot en lista av registrerade kunder, och även tillhandahålla en hantering för oregistrerade sändare eller oväntade fel.</sub>
 
 ## Förväntade användare
 
