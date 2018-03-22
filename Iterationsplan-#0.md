@@ -1,5 +1,7 @@
 # Iteration 0
 
+<sub>[Länk till issues för denna iteration](https://github.com/1dv611-futurum-project/futurum-project/labels/Iteration%200)</sub>
+
 ## Innan iterationen
 ### Föregående iteration
 <sub>Ingen föregående iteration.</sub>
