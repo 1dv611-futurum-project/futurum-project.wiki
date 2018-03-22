@@ -6,6 +6,7 @@
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R6</sub>|<sub>[DOCKER](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#DOCKER)</sub>|<sub>Problem med DOCKER som utvecklingplatform.</sub>|<sub>Hanteras löpande</sub>|<sub>30</sub>|
+|<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#Email-API)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
 
 
 
@@ -53,3 +54,11 @@
 <br/>**Sannolikhetsstrategi**: Generellt vara noga med att dokumentera det som sagts på möten, beslut kring teknik, och andra saker som bestämts internt.</sub>
 
 ## R6. DOCKER
+
+## R7. Email API
+<sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 30</sub>
+
+<sub>**Beskrivning**: Zoho:s API är svårhanterligt.
+<br/>**Bevakningsstrategi**: Vi testar integrationen mot API:t i ett tidigt stadie.
+<br/>**Konsekvensstrategi**: Svårt att minska konsekvensen - få syn på problemet tidigt så att om det finns har vi mer tid att skriva en skräddarsydd lösning för att hantera APIt.
+<br/>**Sannolikhetsstrategi**: Engagera oss alla i att förstå det för att öka sannolikheten att någon av oss som arbetat mot något liknande tidigare har lättare att hantera det. Inte delegera uppgiften till specifik person.</sub>
