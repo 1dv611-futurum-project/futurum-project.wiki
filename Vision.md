@@ -18,5 +18,5 @@
 * <sub>[ManageEngine](https://www.manageengine.com/)</sub>
 * <sub>[TeamSupport](https://www.teamsupport.com/)</sub>
 
-<sub>Styrkan hos de konkurrerande systemen är troligtvis en större utvecklings-erfarenhet och en större support- och användarbas. Eftersom vår lösning ska vara specifikt anpassat för Futurum Digital och deras ärendehantering, så ligger styrkan i vårt skräddarsdda program att det fyller de specifika behov som Futurum Digital kräver. Dessutom kan ett så brett utbud av administrationshantering som ex. Zendesk erbjuder framstå överdrivet i jämförelse med de behov som Futurum Digital faktiskt behöver.</sub>
+<sub>Styrkan hos de konkurrerande systemen är troligtvis en större utvecklings-erfarenhet och en större support- och användarbas. Eftersom vår lösning ska vara specifikt anpassat för Futurum Digital och deras ärendehantering, så ligger styrkan i vårt skräddarsydda program att det fyller de specifika behov som Futurum Digital kräver. Dessutom kan ett så brett utbud av administrationshantering som ex. Zendesk erbjuder framstå rörigt i jämförelse med de behov som Futurum Digital faktiskt behöver.</sub>
 
