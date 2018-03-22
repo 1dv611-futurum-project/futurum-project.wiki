@@ -18,3 +18,8 @@
 
 ### Logik
 * Vem har rättigheter att skicka mail till servern?
+
+### Tekniker
+* Node.js
+* React
+* eslint eller prettify
