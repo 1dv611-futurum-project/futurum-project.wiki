@@ -6,7 +6,8 @@
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 
 
-Riskspektrum 1-5
+***
+
 
 ## R1. Risknamn
 **Sannolikhet**: (1-5) | **Konsekvens**: (1-5) | **Prioritet**: (S * K)
