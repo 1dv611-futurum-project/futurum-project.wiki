@@ -5,7 +5,7 @@
 |<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Ej hanterad</sub>|<sub>4</sub>|
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
-|<sub>R6</sub>|<sub>[DOCKER](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#DOCKER)</sub>|<sub>Problem med DOCKER som utvecklingplatform.</sub>|<sub>Hanteras löpande</sub>|<sub>30</sub>|
+|<sub>R6</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#Docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanteras löpande</sub>|<sub>30</sub>|
 |<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#Email-API)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
 
 
@@ -53,7 +53,13 @@
 <br/>**Konsekvensstrategi**: Tydligt gå igenom det som ska göras/vem som ansvarar för vad och försäkra sig om att alla förstår och delar samma vision.
 <br/>**Sannolikhetsstrategi**: Generellt vara noga med att dokumentera det som sagts på möten, beslut kring teknik, och andra saker som bestämts internt.</sub>
 
-## R6. DOCKER
+## R6. Docker
+<sub>**Sannolikhet**: 5</sub> | <sub>**Konsekvens**: 4</sub> | <sub>**Prioritet**: 20</sub>
+
+<sub>**Beskrivning**:</sub> Docker är svårt/omöjligt att sätta upp som utvecklingsmiljö och få fungerande i alla operativsystem.
+<sub><br/>**Bevakningsstrategi**: De i gruppen som ansvarar för uppsättningen av Docker bevakar risken genom att hålla uppskatta svårighetsgraden under utvecklingens gång.</sub>
+<sub><br/>**Konsekvensstrategi**: Eventuellt lägga fram ett andra alternativ eller en plan B ifall Docker inte går att få upp ordentligt.</sub>
+<sub><br/>**Sannolikhetsstrategi**: Med tidig efterforskning kring vad som krävs för att sätta upp projektet i Docker och att ta sig an problemet i ett tidigt stadie av utvecklingen. Utförlig testning av Docker-miljön i alla operativsystem.</sub>
 
 ## R7. Email API
 <sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 30</sub>
