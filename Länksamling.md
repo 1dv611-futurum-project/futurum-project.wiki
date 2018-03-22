@@ -1,4 +1,4 @@
-[Exempel ärendekort, material.io](https://material.io/guidelines/components/cards.html)
+[Exempel support tickets, material.io](https://material.io/guidelines/components/cards.html)
 
 [Toggl](http://toggl.com/)
 
