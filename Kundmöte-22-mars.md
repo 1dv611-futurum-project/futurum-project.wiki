@@ -15,3 +15,6 @@
 * Reactapp – ärendehantering
 * Ett kort per ärende (material design card)
 * Felhantering
+
+### Logik
+* Vem har rättigheter att skicka mail till servern?
