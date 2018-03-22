@@ -8,7 +8,7 @@
 <sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutrapport)</sub><br>
 
 <sub>**Mötesanteckningar**</sub><br>
-<sub>[**Kundkontakt*](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
+<sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
 <sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
 
 <sub>**Testning**</sub><br>
