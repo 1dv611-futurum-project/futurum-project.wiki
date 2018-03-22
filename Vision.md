@@ -28,5 +28,5 @@
 * <sub>Databasmiljö: MongoDB</sub>
 * <sub>Konsekvent utveckling av kod</sub>
 * <sub>Hantering av inbox och nya mail från support-mailen</sub>
-* <sub>Ärendepresentation med delegerad status, befintlig klient samt innehåll</sub>
+* <sub>Ärendepresentation med delegerad status, befintlig kund samt innehåll</sub>
 * <sub>Hantering av icke-befintliga klienter</sub>
