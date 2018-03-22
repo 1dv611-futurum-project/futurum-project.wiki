@@ -2,7 +2,7 @@
 
 * Ärende system
 * support@futum digital
-* vem skickade
+
 
 ### Admingränssnitt
 * Mail.body (content)
@@ -18,6 +18,9 @@
 
 ### Logik
 * Vem har rättigheter att skicka mail till servern?
+* vem skickade
+* Statushantering
+* Redirect beroende vem ärendet gäller
 
 ### Tekniker
 * Node.js
