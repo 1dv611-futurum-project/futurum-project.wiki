@@ -2,7 +2,7 @@
 
 * Ärende system
 * support@futum digital
-
+* nuvarande mail soho mail
 
 ### Admingränssnitt
 * Mail.body (content)
