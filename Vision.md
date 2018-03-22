@@ -6,4 +6,9 @@
 
 ## Bakgrund
 
-<sub>Bakgrunden till idén om en samlad administrationspanel för klient-ärenden har varit ett ökat behov av en bättre översikt av ärenden mellan de ansvariga hos Futurum Digital.</sub>
+<sub>Bakgrunden till idén om en samlad administrationspanel för klient-ärenden har varit ett ökat behov av en bättre översikt och hantering av ärenden mellan de ansvariga hos Futurum Digital och deras kundklientel.</sub>
+
+## Förväntade användare
+
+
+
