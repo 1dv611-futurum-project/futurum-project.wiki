@@ -26,7 +26,7 @@
 ### Tekniker
 * Node.js
 * React
-* eslint eller prettify
+* tslint eller prettify
 * TypeScript
 
 ### Mina funderingar
