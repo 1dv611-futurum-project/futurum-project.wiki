@@ -9,6 +9,8 @@
 
 [app.asana](https://app.asana.com/0/603993561736582/list)
 
+[app.asana Lista](https://app.asana.com/0/603993561736582/f?du=603993561736580&invite=34493e709c75b3c0c5ed5d3090f0d7b2)
+
 ## Dokumentation och tidsrapportering
 
 [Toggl](http://toggl.com/)
