@@ -46,6 +46,7 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 
 ### Tidrapportering av faktiskt arbetad tid
 **Johan**
+
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Faktisk Tid(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub<Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
@@ -57,6 +58,7 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 ||||||<sub>10.5</sub>|
 
 **Molly**
+
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub<Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
@@ -70,6 +72,7 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 ||||||<sub>14.5</sub>|
 
 **Miranda**
+
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub<Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
@@ -81,6 +84,7 @@ Eftersom vi befinner oss i den första iterationen är alla uppgifter under denn
 ||||||<sub>10.5</sub>|
 
 **Jesper**
+
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub<Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>1.5</sub>|
