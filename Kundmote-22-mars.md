@@ -23,3 +23,4 @@
 * Node.js
 * React
 * eslint eller prettify
+* TypeScript
