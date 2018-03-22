@@ -9,3 +9,9 @@
 ## Förväntade användare
 
 <sub>De förväntade användarna av systemet är Futurum Digitals egna personal som hanterar ärenden gentemot klienter. Den typiska användaren av systemet är en ansvarig för klient-ärenden som vill hålla koll på nyinkomna ärenden, få en översikt av nuvarande ärenden samt på ett enkelt sätt kunna markera slutförda uppdrag. </sub>
+
+## Liknande system
+
+<sub>Eftersom lösningen är unik för Futurum Digital, så finns nog inget liknande system som korresponderar exakt med vårt system. Några tjänster som erbjuder liknande lösningar är:</sub>
+
+* <sub>[Zendesk](https://www.zendesk.com/)</sub>
