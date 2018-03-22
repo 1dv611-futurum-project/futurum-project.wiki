@@ -13,23 +13,23 @@
 **Sannolikhet**: (1-5) | **Konsekvens**: (1-5) | **Prioritet**: (S * K)
 
 **Beskrivning**:
-<br/>**Bevakningsstrategi**:
-<br/>**Konsekvensstrategi**:
-<br/>**Sannolikhetsstrategi**:
+<br/>**Bevakningsstrategi**: Hur kan vi bevaka denna risk, vem är ansvarig?
+<br/>**Konsekvensstrategi**: Kan vi på något sätt minska konsekvensen av risken?
+<br/>**Sannolikhetsstrategi**: Kan vi på något sätt minska sannolikheten att risken inträffar?
 
 ## R2. Bristande kundengagemang
 **Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
 
 **Beskrivning**: Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.
-<br/>**Bevakningsstrategi**:
-<br/>**Konsekvensstrategi**:
-<br/>**Sannolikhetsstrategi**:
+<br/>**Bevakningsstrategi**: Kundansvarig ansvarar i första hand för kontakt med kunden. Märker denne av att kund verkar oengagerad/svår att få tag i, informeras resten av gruppen snarast.
+<br/>**Konsekvensstrategi**: Försöka hålla regelbundna avstämningar med kund och på dessa ta upp allt oklart som uppkommit/vilken feedback som önskas. Samla så mycket som möjligt på en gång när man ändå har kunden på tråden.
+<br/>**Sannolikhetsstrategi**: Stämma av med kund vilken typ av kontakt som föredras och ställa mer specifika frågor kring feedback för att öka engagemanget. Boka in kundmöten/avstämningar i god tid.
 
 ## R3. Tidsbrist
 **Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
 
 **Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
-<br/>**Bevakningsstrategi**:
+<br/>**Bevakningsstrategi**: 
 <br/>**Konsekvensstrategi**:
 <br/>**Sannolikhetsstrategi**:
 
