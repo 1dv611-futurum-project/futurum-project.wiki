@@ -16,10 +16,10 @@
 ## R1. Risknamn
 <sub>**Sannolikhet**: (1-5)</sub> | <sub>**Konsekvens**: (1-5)</sub> | <sub>**Prioritet**: (S * K)</sub>
 
-<sub>**Beskrivning**:</sub>
-<sub><br/>**Bevakningsstrategi**: Hur kan vi bevaka denna risk, vem är ansvarig?</sub>
-<sub><br/>**Konsekvensstrategi**: Kan vi på något sätt minska konsekvensen av risken?</sub>
-<sub><br/>**Sannolikhetsstrategi**: Kan vi på något sätt minska sannolikheten att risken inträffar?</sub>
+<sub>**Beskrivning**:
+<br/>**Bevakningsstrategi**: Hur kan vi bevaka denna risk, vem är ansvarig?
+<br/>**Konsekvensstrategi**: Kan vi på något sätt minska konsekvensen av risken?
+<br/>**Sannolikhetsstrategi**: Kan vi på något sätt minska sannolikheten att risken inträffar?</sub>
 
 ## R2. Bristande kundengagemang
 <sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 9</sub>
@@ -56,10 +56,10 @@
 ## R6. Docker
 <sub>**Sannolikhet**: 5</sub> | <sub>**Konsekvens**: 4</sub> | <sub>**Prioritet**: 20</sub>
 
-<sub>**Beskrivning**:</sub> Docker är svårt/omöjligt att sätta upp som utvecklingsmiljö och få fungerande i alla operativsystem.
-<sub><br/>**Bevakningsstrategi**: De i gruppen som ansvarar för uppsättningen av Docker bevakar risken genom att hålla uppskatta svårighetsgraden under utvecklingens gång.</sub>
-<sub><br/>**Konsekvensstrategi**: Eventuellt lägga fram ett andra alternativ eller en plan B ifall Docker inte går att få upp ordentligt.</sub>
-<sub><br/>**Sannolikhetsstrategi**: Med tidig efterforskning kring vad som krävs för att sätta upp projektet i Docker och att ta sig an problemet i ett tidigt stadie av utvecklingen. Utförlig testning av Docker-miljön i alla operativsystem.</sub>
+<sub>**Beskrivning**: Docker är svårt/omöjligt att sätta upp som utvecklingsmiljö och få fungerande i alla operativsystem.
+<br/>**Bevakningsstrategi**: De i gruppen som ansvarar för uppsättningen av Docker bevakar risken genom att hålla uppskatta svårighetsgraden under utvecklingens gång.
+<br/>**Konsekvensstrategi**: Eventuellt lägga fram ett andra alternativ eller en plan B ifall Docker inte går att få upp ordentligt.
+<br/>**Sannolikhetsstrategi**: Med tidig efterforskning kring vad som krävs för att sätta upp projektet i Docker och att ta sig an problemet i ett tidigt stadie av utvecklingen. Utförlig testning av Docker-miljön i alla operativsystem.</sub>
 
 ## R7. Email API
 <sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 30</sub>
