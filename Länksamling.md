@@ -5,6 +5,8 @@
 
 [Futurum Digital](https://futurum.digital/)
 
+[app.asana](https://app.asana.com/0/603993561736582/list)
+
 ## Dokumentation och tidsrapportering
 
 [Toggl](http://toggl.com/)
