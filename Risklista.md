@@ -52,4 +52,4 @@
 <br/>**Konsekvensstrategi**: Tydligt gå igenom det som ska göras/vem som ansvarar för vad och försäkra sig om att alla förstår och delar samma vision.
 <br/>**Sannolikhetsstrategi**: Generellt vara noga med att dokumentera det som sagts på möten, beslut kring teknik, och andra saker som bestämts internt.
 
-## R3. DOCKER
+## R6. DOCKER
