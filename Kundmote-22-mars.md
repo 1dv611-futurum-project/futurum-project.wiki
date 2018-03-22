@@ -3,6 +3,7 @@
 * Ärende system
 * support@futum digital
 * nuvarande mail soho mail
+* Nästa möte onsdag kl 14:00.
 
 ### Admingränssnitt
 * Mail.body (content)
@@ -32,3 +33,4 @@
 * Lägger vi upp en egen smtp i node.js?
 * Vi måste fundera på hur mongodb schema ska se ut så tidigt som möjligt.
    1. Förenkla mot react eller mailet?
+   2. Ligger all ticket logik i react?
