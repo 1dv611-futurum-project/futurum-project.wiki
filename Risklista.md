@@ -1,6 +1,6 @@
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prioritet</sub>|
 |----|-----------|-----------|-----------|--:|
-|<sub>R1</sub>|<sub>User interface</sub>|<sub>User interfaces stability may differ from different browsers and hardware-platforms</sub>|<sub>Ej hanterad</sub>|<sub>2</sub>|
+|<sub>R1</sub>|<sub>[Risknamn](#)</sub>|<sub>Riskbeskrivning</sub>|<sub>Ej hanterad</sub>|<sub>0</sub>|
 |<sub>R2</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Ej hanterad</sub>|<sub>9</sub>|
 |<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Ej hanterad</sub>|<sub>4</sub>|
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
