@@ -1,10 +1,41 @@
-
-|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Strategier</sub>|<sub>Sannolikhet</sub>|<sub>Konsekvens</sub>|<sub>Prioritet</sub>|
-|----|-----------|-----------|-----------|--:|--:|--:|
-|<sub>R1</sub>|<sub>User interface</sub>|<sub>User interfaces stability may differ from different browsers and hardware-platforms</sub>|<sub>Read up on browser support and hardware-platform(Android) requirements</sub>|<sub>2</sub>|<sub>1</sub>|<sub>2</sub>|
-|<sub>R2</sub>|<sub>Bristande kundengagemang</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>**Bevakningsstrategi**: <br/>**Konsekvensstrategi**: <br/>**Sannolikhetsstrategi**: </sub>|<sub>3</sub>|<sub>3</sub>|<sub>9</sub>|
-|<sub>R3</sub>|<sub>Tidsbrist</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>**Bevakningsstrategi**: <br/>**Konsekvensstrategi**: <br/>**Sannolikhetsstrategi**: </sub>|<sub>4</sub>|<sub>5</sub>|<sub>20</sub>|
-|<sub>R4</sub>|<sub>Sjukdom/närvarobrist</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>**Bevakningsstrategi**: Ansvaret ligger hos hela gruppen att i god tid meddela eventuella aktiviteter, och så tidigt som möjligt gällande sjukdom. <br/>**Konsekvensstrategi**: <br/>**Sannolikhetsstrategi**: Ej tilldela för stora/isolerade ansvarsområden. Se till att alltid minst 1 till gruppmedlem har koll på/är insatt i ens eget arbete; vad som är gjort/ska göras/ej fungerat. </sub>|<sub>3</sub>|<sub>4</sub>|<sub>12</sub>|
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prioritet</sub>|
+|----|-----------|-----------|-----------|--:|
+|<sub>R1</sub>|<sub>User interface</sub>|<sub>User interfaces stability may differ from different browsers and hardware-platforms</sub>|<sub></sub>|<sub>2</sub>|
+|<sub>R2</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Ej hanterad</sub>|<sub>9</sub>|
+|<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista/_edit#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Ej hanterad</sub>|<sub>4</sub>|
+|<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 
 
 Riskspektrum 1-5
+
+## R1. Risknamn
+**Sannolikhet**: (1-5) | **Konsekvens**: (1-5) | **Prioritet**: (S * K)
+
+**Beskrivning**:
+<br/>**Bevakningsstrategi**:
+<br/>**Konsekvensstrategi**:
+<br/>**Sannolikhetsstrategi**:
+
+## R2. Bristande kundengagemang
+**Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
+
+**Beskrivning**: Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.
+<br/>**Bevakningsstrategi**:
+<br/>**Konsekvensstrategi**:
+<br/>**Sannolikhetsstrategi**:
+
+## R3. Tidsbrist
+**Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
+
+**Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
+<br/>**Bevakningsstrategi**:
+<br/>**Konsekvensstrategi**:
+<br/>**Sannolikhetsstrategi**:
+
+## R4. Sjukdom/närvarobrist
+**Sannolikhet**: 3 | **Konsekvens**: 4 | **Prioritet**: 12
+
+**Beskrivning**: Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.
+<br/>**Bevakningsstrategi**: Ansvaret ligger hos hela gruppen att i god tid meddela eventuella aktiviteter, och så tidigt som möjligt gällande sjukdom.
+<br/>**Konsekvensstrategi**:
+<br/>**Sannolikhetsstrategi**: Ej tilldela för stora/isolerade ansvarsområden. Se till att alltid minst 1 till gruppmedlem har koll på/är insatt i ens eget arbete; vad som är gjort/ska göras/ej fungerat.
