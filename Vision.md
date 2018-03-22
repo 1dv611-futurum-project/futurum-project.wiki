@@ -22,7 +22,7 @@
 
 ## Baskrav
 
-* <sub>Användning av följande verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub>
+* <sub>Föredragna verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub>
 * <sub>Konsekvent utveckling av kod</sub>
 * <sub>Hantering av inbox och nya mail från support-mailen</sub>
 * <sub>Ärendepresentation med delegerad status, registrerad kund samt innehåll</sub>
