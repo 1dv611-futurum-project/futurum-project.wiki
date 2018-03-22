@@ -15,7 +15,7 @@
 
 ## Dokumentation och tidsrapportering
 
-[Toggl](http://toggl.com/)
+[Toggl - Tidsrapportering](https://www.toggl.com/app/timer)
 
 [Open up](http://epf.eclipse.org/wikis/openup/)
 
