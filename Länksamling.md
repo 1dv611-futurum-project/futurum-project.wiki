@@ -24,3 +24,4 @@
 [Gliffy diagram tool](http://www.gliffy.com)
 
 ## Implementationslänkar
+[React med ES6 DOCS](https://reactjs.org/docs/react-without-es6.html)
