@@ -1,44 +1,44 @@
 # Futurum
 
 ## Kund med kontaktuppgifter
-Uppdragsgivare är *Futurum Digital*  
-*Kontaktperson:* Anton K. Myrberg, anton@futurum.digital
+<sub>Uppdragsgivare är *Futurum Digital*<br>
+*Kontaktperson:* Anton K. Myrberg, anton@futurum.digital</sub>
 
 ## Uppdragstagare med kontaktuppgifter
-Uppdragstagare är:  
-* Johan Söderlund js223zs@student.lnu.se
-* Miranda Hammarstedt mirandahammarstedt@gmail.com
-* Jesper Landmér Pedersen jp222vq@student.lnu.se
-* Molly Arhammar mopooy@gmail.com
+<sub>Uppdragstagare är: </sub>
+* <sub>Johan Söderlund js223zs@student.lnu.se</sub>
+* <sub>Miranda Hammarstedt mirandahammarstedt@gmail.com</sub>
+* <sub>Jesper Landmér Pedersen jp222vq@student.lnu.se</sub>
+* <sub>Molly Arhammar mopooy@gmail.com</sub>
 
 ## Bakgrund till projektets uppkomst
-Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.
+<sub>Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.</sub>
 
 ## Syfte och mål med projektet
-Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.
+<sub>Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.</sub>
 
-Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.
+<sub>Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.</sub>
 
 ## Resursplan
-Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
-Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. 
+<sub>Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
+Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. </sub>
 
 ## Tidsplan för projektet
-Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.
+<sub>Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.</sub>
 
-|Vecka|Milestones |Deliverables |
+|<sub>Vecka</sub>|<sub>Milestones</sub> |<sub>Deliverables</sub> |
 |----|-----------|--------------:|
-| 13 |  |<br> Tidrapporter|
-| 14 | **(End Inception)** <br> 1. Frameworks och tekniker bestämda. <br> 2. Huvudfunktionalitet och kravspecifikation bestämt <br> 3. Stora tekniska risker undanröjda <br> 4. Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser <br> 5. Skicka material till referentgrupp för Inception <br> 6. Presentation Inception| Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter |
-| 15 |        |<br> Tidrapporter|
-| 16 |   |<br> Tidrapporter|
-| 17 | **(End Elaboration)** <br>7. Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen. <br> 8. Alla tekniska risker undanröjda <br> 9. Rutiner för testning fastställda <br> 10. Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen. <br> 11.Skicka material till referentgrupp för Elaboration        |  Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter            |
-| 18 |       |<br> Tidrapporter|
-| 19 |   |               |<br> Tidrapporter|
-| 20 | **(End Construction)** <br> 12. Mjukvaran utvecklad och färdig för slutleverans. <br> 13. Tillvägagångssätt för slutleverans överrenskommen med kund. <br> 14. Maila referentgrupp material för Construction          |<br> Tidrapporter|
-| 21 |           |<br> Tidrapporter|
-| 22 ||<br> Tidrapporter|
-| 23 | **(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation|Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br>|
+| <sub>13</sub> |  |<br> <sub>Tidrapporter</sub>|
+| <sub>14</sub> | <sub>**(End Inception)** <br> 1. Frameworks och tekniker bestämda. <br> 2. Huvudfunktionalitet och kravspecifikation bestämt <br> 3. Stora tekniska risker undanröjda <br> 4. Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser <br> 5. Skicka material till referentgrupp för Inception <br> 6. Presentation Inception</sub>| <sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub> |
+| <sub>15</sub> |        |<sub><br> Tidrapporter</sub>|
+| <sub>16</sub> |   |<sub><br> Tidrapporter</sub>|
+| <sub>17</sub> | <sub>**(End Elaboration)** <br>7. Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen. <br> 8. Alla tekniska risker undanröjda <br> 9. Rutiner för testning fastställda <br> 10. Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen. <br> 11.Skicka material till referentgrupp för Elaboration</sub>        |  <sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>            |
+| <sub>18</sub> |       |<sub><br> Tidrapporter</sub>|
+| <sub>19</sub> |   |               |<sub><br> Tidrapporter</sub>|
+| <sub>20</sub> | <sub>**(End Construction)** <br> 12. Mjukvaran utvecklad och färdig för slutleverans. <br> 13. Tillvägagångssätt för slutleverans överrenskommen med kund. <br> 14. Maila referentgrupp material för Construction</sub>          |<sub><br> Tidrapporter</sub>|
+| <sub>21</sub> |           |<sub><br> Tidrapporter</sub>|
+| <sub>22</sub> ||<sub><br> Tidrapporter</sub>|
+| <sub>23</sub> | <sub>**(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation</sub>|<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
 ## Storleksuppskattningar av systemet
 Grundfunktionaliteten av systemet är uppskattad till [x] use cases.
