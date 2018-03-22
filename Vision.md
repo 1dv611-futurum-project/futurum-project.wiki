@@ -20,13 +20,14 @@
 
 <sub>Styrkan hos de konkurrerande systemen är troligtvis en större utvecklings-erfarenhet och en större support- och användarbas. Eftersom vår lösning ska vara specifikt anpassat för Futurum Digital och deras ärendehantering, så ligger styrkan i vårt skräddarsydda program att det fyller de specifika behov som Futurum Digital kräver. Dessutom kan ett så brett utbud av administrationshantering som ex. Zendesk erbjuder framstå rörigt i jämförelse med de behov som Futurum Digital faktiskt behöver.</sub>
 
+## Tekniker
+
+<sub>Systemet kommer utvecklas i plattformen Node.js med Typescript & Ecmascript som utvecklingsspråk.</sub>
+
 ## Baskrav
 
-* <sub>Föredragen utvecklingsmiljö hos klienten: ReactJS</sub>
-* <sub>Föredragen utvecklingsmiljö hos servern: Node.js</sub>
-* <sub>Kommunikationskanal mellan server och klient: WebSockets</sub>
-* <sub>Databasmiljö: MongoDB</sub>
+* <sub>Användning av följande verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub>
 * <sub>Konsekvent utveckling av kod</sub>
 * <sub>Hantering av inbox och nya mail från support-mailen</sub>
 * <sub>Ärendepresentation med delegerad status, registrerad kund samt innehåll</sub>
-* <sub>Hantering av ärenden från icke-registrerade kunder</sub>
+* <sub>Hantering av ärenden från icke-registrerade kunder eller oväntade fel</sub>
