@@ -13,43 +13,43 @@
 
 
 ## R1. Risknamn
-**Sannolikhet**: (1-5) | **Konsekvens**: (1-5) | **Prioritet**: (S * K)
+<sub>**Sannolikhet**: (1-5)</sub> | <sub>**Konsekvens**: (1-5)</sub> | <sub>**Prioritet**: (S * K)</sub>
 
-**Beskrivning**:
-<br/>**Bevakningsstrategi**: Hur kan vi bevaka denna risk, vem är ansvarig?
-<br/>**Konsekvensstrategi**: Kan vi på något sätt minska konsekvensen av risken?
-<br/>**Sannolikhetsstrategi**: Kan vi på något sätt minska sannolikheten att risken inträffar?
+<sub>**Beskrivning**:</sub>
+<sub><br/>**Bevakningsstrategi**: Hur kan vi bevaka denna risk, vem är ansvarig?</sub>
+<sub><br/>**Konsekvensstrategi**: Kan vi på något sätt minska konsekvensen av risken?</sub>
+<sub><br/>**Sannolikhetsstrategi**: Kan vi på något sätt minska sannolikheten att risken inträffar?</sub>
 
 ## R2. Bristande kundengagemang
-**Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 9</sub>
 
-**Beskrivning**: Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.
+<sub>**Beskrivning**: Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.
 <br/>**Bevakningsstrategi**: Kundansvarig ansvarar i första hand för kontakt med kunden. Märker denne av att kund verkar oengagerad/svår att få tag i, informeras resten av gruppen snarast.
 <br/>**Konsekvensstrategi**: Försöka hålla regelbundna avstämningar med kund och på dessa ta upp allt oklart som uppkommit/vilken feedback som önskas. Samla så mycket som möjligt på en gång när man ändå har kunden på tråden.
-<br/>**Sannolikhetsstrategi**: Stämma av med kund vilken typ av kontakt som föredras och ställa mer specifika frågor kring feedback för att öka engagemanget. Boka in kundmöten/avstämningar i god tid.
+<br/>**Sannolikhetsstrategi**: Stämma av med kund vilken typ av kontakt som föredras och ställa mer specifika frågor kring feedback för att öka engagemanget. Boka in kundmöten/avstämningar i god tid.</sub>
 
 ## R3. Tidsbrist
-**Sannolikhet**: 3 | **Konsekvens**: 3 | **Prioritet**: 9
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 9</sub>
 
-**Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
+<sub>**Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
 <br/>**Bevakningsstrategi**: 
 <br/>**Konsekvensstrategi**:
-<br/>**Sannolikhetsstrategi**:
+<br/>**Sannolikhetsstrategi**:</sub>
 
 ## R4. Sjukdom/närvarobrist
-**Sannolikhet**: 3 | **Konsekvens**: 4 | **Prioritet**: 12
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 4</sub> | <sub>**Prioritet**: 12</sub>
 
-**Beskrivning**: Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.
+<sub>**Beskrivning**: Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.
 <br/>**Bevakningsstrategi**: Ansvaret ligger hos hela gruppen att i god tid meddela eventuella aktiviteter, och så tidigt som möjligt gällande sjukdom.
 <br/>**Konsekvensstrategi**:
-<br/>**Sannolikhetsstrategi**: Ej tilldela för stora/isolerade ansvarsområden. Se till att alltid minst 1 till gruppmedlem har koll på/är insatt i ens eget arbete; vad som är gjort/ska göras/ej fungerat.
+<br/>**Sannolikhetsstrategi**: Ej tilldela för stora/isolerade ansvarsområden. Se till att alltid minst 1 till gruppmedlem har koll på/är insatt i ens eget arbete; vad som är gjort/ska göras/ej fungerat.</sub>
 
 ## R5. Dålig gruppkommunikation
-**Sannolikhet**: 3 | **Konsekvens**: 4 | **Prioritet**: 12
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 4</sub> | <sub>**Prioritet**: 12</sub>
 
-**Beskrivning**: Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.
+<sub>**Beskrivning**: Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.
 <br/>**Bevakningsstrategi**: Hela gruppen ansvarar för att försöka kommunicera tydligt med varandra och vid oklarheter ställa frågor eller reda ut problem.
 <br/>**Konsekvensstrategi**: Tydligt gå igenom det som ska göras/vem som ansvarar för vad och försäkra sig om att alla förstår och delar samma vision.
-<br/>**Sannolikhetsstrategi**: Generellt vara noga med att dokumentera det som sagts på möten, beslut kring teknik, och andra saker som bestämts internt.
+<br/>**Sannolikhetsstrategi**: Generellt vara noga med att dokumentera det som sagts på möten, beslut kring teknik, och andra saker som bestämts internt.</sub>
 
 ## R6. DOCKER
