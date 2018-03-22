@@ -12,7 +12,7 @@
 
 ## Liknande system
 
-<sub>Eftersom lösningen är unik för Futurum Digital, så finns nog inget liknande system som korresponderar exakt med vår lösning. Några ledande tjänster som erbjuder liknande system är:</sub>
+<sub>Eftersom lösningen är unik för Futurum Digital, så finns nog inget liknande system som korresponderar exakt med vår lösning. Generellt sätt kan man likna systemet med de olika "Support Ticket"-administrationssystem som finns tillgängliga., och några ledande tjänster som erbjuder ett sådant system är:</sub>
 
 * <sub>[Zendesk](https://www.zendesk.com/)</sub>
 * <sub>[ManageEngine](https://www.manageengine.com/)</sub>
@@ -25,7 +25,8 @@
 * <sub>Föredragen utvecklingsmiljö hos klienten: ReactJS</sub>
 * <sub>Föredragen utvecklingsmiljö hos servern: Node.js</sub>
 * <sub>Kommunikationskanal mellan server och klient: WebSockets</sub>
-* <sub>Konsekvent utveckling och kod</sub>
-* <sub>Läsa av och hämta inbox från support-mailen</sub>
-* <sub>Ärendepresentation med status och innehåll</sub>
-* <sub>Hantering av ärendestatus</sub>
+* <sub>Databasmiljö: MongoDB</sub>
+* <sub>Konsekvent utveckling av kod</sub>
+* <sub>Hantering av inbox och nya mail från support-mailen</sub>
+* <sub>Ärendepresentation med delegerad status, befintlig klient samt innehåll</sub>
+* <sub>Hantering av icke-befintliga klienter</sub>
