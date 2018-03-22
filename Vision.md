@@ -22,4 +22,10 @@
 
 ## Baskrav
 
-* <sub></sub>
+* <sub>Föredragen utvecklingsmiljö hos klienten: ReactJS</sub>
+* <sub>Föredragen utvecklingsmiljö hos servern: Node.js</sub>
+* <sub>Kommunikationskanal mellan server och klient: WebSockets</sub>
+* <sub>Konsekvent utveckling och kod</sub>
+* <sub>Läsa av och hämta inbox från support-mailen</sub>
+* <sub>Ärendepresentation med status och innehåll</sub>
+* <sub>Hantering av ärendestatus</sub>
