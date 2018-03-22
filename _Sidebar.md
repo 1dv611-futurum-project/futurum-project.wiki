@@ -12,8 +12,8 @@
 <sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
 
 <sub>**Testning**</sub><br>
-<sub>[**Testspecifikation**]()</sub><br>
-<sub>[**Testplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testplan)</sub>
+<sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testplan)</sub><br>
+<sub>[**Testrapporter**]()</sub>
 
 <sub>**Applikation**</sub><br>
 <sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
