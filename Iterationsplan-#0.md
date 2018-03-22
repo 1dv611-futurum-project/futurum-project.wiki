@@ -10,13 +10,11 @@ Ingen föregående iteration.
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Faktisk Tid(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>8</sub>|
+|<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>12</sub>|
+|<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja projektplan</sub>|<sub>Projektplanen klargör rollerna</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>|
 
 Tid anges här som total tid spenderqad av alla gruppmedlemmar - ett möte på fyra timmar som alla deltagit på uppskattas alltså ta fyra timmar.
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Total tid denna iteration (h)</sub>|
-|----|-----|------------|----------|-----|-----|-----|
-|<sub>Administration</sub>|<sub>-</sub>|<sub>Kunsintroduktion</sub>|<sub>Vi får inledande information om kursen kursen</sub>|<sub>-</sub>|<sub>8</sub>| |
-|<sub>Administration</sub>|<sub>-</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans och fördelar ansvar</sub>|<sub>Använd coursepress specen</sub>|<sub>12</sub>| |
-|<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja projektplan</sub>|<sub>Projektplanen klargör rollerna</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>| |
+
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja risklista</sub>|<sub>Risklistan reflekterar nuvarande risker</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>| |
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja vision</sub>|<sub>Visionen kan godkännas av kund.</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>| |
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Iterationsrapport iteration 0</sub>|<sub>Vi dokumenterar vad vi gjort denna iteration</sub>|<sub>Använd coursepress specen</sub>|<sub>1</sub>| |
