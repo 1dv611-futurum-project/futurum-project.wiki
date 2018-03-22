@@ -41,36 +41,36 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 | <sub>23</sub> | <sub>**(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation</sub>|<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
 ## Storleksuppskattningar av systemet
-Grundfunktionaliteten av systemet är uppskattad till [x] use cases.
+<sub>Grundfunktionaliteten av systemet är uppskattad till [x] use cases.</sub>
 
 ## Kommunikationsplan
 ### Mot kund
 #### Tid
-Kunden är tillgänglig för att svara på frågor samma dag som han kontatats, om problemet är litet. Större möten bör tidsbokas några dagar i förväg. Inga regelbundna möten är bestämda, men det är en målbild att bekräfta systemets status med kunden någon gång i veckan.
+<sub>Kunden är tillgänglig för att svara på frågor samma dag som han kontatats, om problemet är litet. Större möten bör tidsbokas några dagar i förväg. Inga regelbundna möten är bestämda, men det är en målbild att bekräfta systemets status med kunden någon gång i veckan.</sub>
 
 #### Plats
-Kunden är öppen för kommunikation över mail, telefon, Asana eller Google Hangouts.
+<sub>Kunden är öppen för kommunikation över mail, telefon, Asana eller Google Hangouts.</sub>
 
 #### Orsak
-Små problem och funderingar i relation till specifika krav tas över Asana, där man kan kommentera på kravet i fråga. Större möten med hela gruppen för del-leveranser av systemet tas över Google Hangouts. 
+<sub>Små problem och funderingar i relation till specifika krav tas över Asana, där man kan kommentera på kravet i fråga. Större möten med hela gruppen för del-leveranser av systemet tas över Google Hangouts. </sub>
 
 ### Inom utvecklingsgruppen
-Gruppen kommunicerar med Slack som diskussionsverktyg och Github Projects som planeringsverktyg. På måndagar har gruppen ett handledarmöte och utvärderar förra veckans arbete, och i slutet av varje vecka försöker gruppen ha ett samtal över Slack där man utvärderar status på projektet och planerar nästa veckas arbete.
+<sub>Gruppen kommunicerar med Slack som diskussionsverktyg och Github Projects som planeringsverktyg. På måndagar har gruppen ett handledarmöte och utvärderar förra veckans arbete, och i slutet av varje vecka försöker gruppen ha ett samtal över Slack där man utvärderar status på projektet och planerar nästa veckas arbete.</sub>
 
 ## Projektorganisation
 ### Ansvarsfördelning
-Projektet har en *projektledare*, en *testansvarig*, en *implementationsansvarig* och en *kund- och kravansvarig*. Det är ansvarigs uppgift att strukturera arbetet kring sitt eget ansvarsområde och se till att det är gjort i tid, och allas uppgift att bidra till slutförandet av de arbetsuppgifter som uppstår under varje område.
+<sub>Projektet har en *projektledare*, en *testansvarig*, en *implementationsansvarig* och en *kund- och kravansvarig*. Det är ansvarigs uppgift att strukturera arbetet kring sitt eget ansvarsområde och se till att det är gjort i tid, och allas uppgift att bidra till slutförandet av de arbetsuppgifter som uppstår under varje område.</sub>
 
-**Kund- och kravansvarig:** Jesper, Miranda.  
-**Implementationsansvarig:** Johan.  
-**Testansvarig:** Miranda.  
-**Projektledare:** Molly.    
+<sub>**Kund- och kravansvarig:** Jesper, Miranda. </sub> 
+<sub>**Implementationsansvarig:** Johan.  </sub>
+<sub>**Testansvarig:** Miranda.  </sub>
+<sub>**Projektledare:** Molly. </sub>   
 
-Dokumentationsansvaret är delat i gruppen, med varje områdesansvarig som huvudansvarstagande för dokumentationen som faller under det området, enligt följande:
+<sub>Dokumentationsansvaret är delat i gruppen, med varje områdesansvarig som huvudansvarstagande för dokumentationen som faller under det området, enligt följande:</sub>
 
-**Kundansvarig:** Ansvar för kravspecifikationen.  
-**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.  
-**Testansvarig:** Ansvarig för testspecifikation.  
-**Projektledare:** Ansvarig för projektplan + vision.  
+<sub>**Kundansvarig:** Ansvar för kravspecifikationen. </sub> 
+<sub>**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.</sub>  
+<sub>**Testansvarig:** Ansvarig för testspecifikation.</sub>  
+<sub>**Projektledare:** Ansvarig för projektplan + vision. </sub> 
   
-**Alla:** Ansvariga för risklista + testrapporter.  
+<sub>**Alla:** Ansvariga för risklista + testrapporter.</sub>  
