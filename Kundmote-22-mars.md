@@ -27,3 +27,6 @@
 * React
 * eslint eller prettify
 * TypeScript
+
+### Mina funderingar
+Lägger vi upp en egen smtp i node.js?
