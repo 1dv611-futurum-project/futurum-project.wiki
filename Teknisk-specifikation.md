@@ -6,7 +6,7 @@
 
 ## Noteringar
 
-Nodeserver som lyssnar på inkommande mail till support@futurum.digital. Vid nytt mail ska detta kollas mot en “white list”, som innehåller godkända e-postadresser.`br`
+Nodeserver som lyssnar på inkommande mail till support@futurum.digital. Vid nytt mail ska detta kollas mot en “white list”, som innehåller godkända e-postadresser. <br>
 
 Om adressen är i white list ska servern lagra mailets innehåll, subject och avsändare i MongoDB, samt passa det vidare ner till en React-app via WebSockets.
 
