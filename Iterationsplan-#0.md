@@ -19,6 +19,7 @@ Ingen föregående iteration.
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden</sub>|<sub>Vi får svar på vad projektet handlar om</sub>|<sub>-</sub>|<sub>4</sub>|
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Undersök Docker som utvecklingsmiljö</sub>|<sub>Vi kan utvecka på en gemensam miljö.</sub>|<sub>Lågprioriterat denna vecka, högprioriterat nästa</sub>|<sub>2</sub>|
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Påbörja arkitektur-mockup</sub>|<sub>Vi har en idé om hur vi ska lägga upp applikationen.</sub>|<sub>Nodejs + React</sub>|<sub>2</sub>|
+| | | | | | | |
 
 Tid anges här som total tid spenderqad av alla gruppmedlemmar - ett möte på fyra timmar som alla deltagit på uppskattas alltså ta fyra timmar.
 
