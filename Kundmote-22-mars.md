@@ -31,3 +31,4 @@
 ### Mina funderingar
 * Lägger vi upp en egen smtp i node.js?
 * Vi måste fundera på hur mongodb schema ska se ut så tidigt som möjligt.
+   1. Förenkla mot react eller mailet?
