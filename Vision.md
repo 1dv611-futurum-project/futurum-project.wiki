@@ -12,7 +12,8 @@
 
 ## Liknande system
 
-<sub>Eftersom lösningen är unik för Futurum Digital, så finns nog inget liknande system som korresponderar exakt med vårt system. Några tjänster som erbjuder liknande lösningar är:</sub>
+<sub>Eftersom lösningen är unik för Futurum Digital, så finns nog inget liknande system som korresponderar exakt med vårt system. Några ledande tjänster som erbjuder liknande lösningar är:</sub>
 
 * <sub>[Zendesk](https://www.zendesk.com/)</sub>
 * <sub>[ManageEngine](https://www.manageengine.com/)</sub>
+* <sub>[TeamSupport](https://www.teamsupport.com/)</sub>
