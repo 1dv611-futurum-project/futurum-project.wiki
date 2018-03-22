@@ -29,4 +29,5 @@
 * TypeScript
 
 ### Mina funderingar
-Lägger vi upp en egen smtp i node.js?
+* Lägger vi upp en egen smtp i node.js?
+* Vi måste fundera på hur mongodb schema ska se ut så tidigt som möjligt.
