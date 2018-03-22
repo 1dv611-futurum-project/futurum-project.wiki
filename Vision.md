@@ -26,5 +26,5 @@
 * <sub>Konsekvent utveckling av kod</sub>
 * <sub>Hantering av inbox och nya mail från support-mailen</sub>
 * <sub>Hantering av registrerade kunder</sub>
-* <sub>Ärendepresentation med delegerad status och innehåll gentemot registrerade kunder</sub>
+* <sub>Ärendepresentation med delegerad status och innehåll gentemot registrerade kunder baserat på mail</sub>
 * <sub>Hantering av ärenden från icke-registrerade kunder eller oväntade fel</sub>
