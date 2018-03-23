@@ -24,7 +24,6 @@
 
 #1 <sub>Föredragna verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub> <br>
 #2<sub> Konsekvent utveckling av kod</sub><br>
-#3<sub> Hantering av inbox och inkomna mail från support-mailen</sub><br>
-#4<sub> Hantering av registrerade kunder</sub><br>
-#5<sub> Ärendepresentation med delegerad status och innehåll gentemot registrerade kunder baserat på mail</sub><br>
-#6<sub> Hantering av ärenden från icke-registrerade kunder eller oväntade fel</sub>
+#3<sub> Systemet ska delegera inkomna mail</sub><br>
+#4<sub> Systemet ska ha en omfattande felhantering</sub>
+#5<sub> Användare ska kunna hantera ärenden från inkomna mail</sub><br>
