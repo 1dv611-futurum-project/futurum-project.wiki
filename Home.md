@@ -1,9 +1,18 @@
-Welcome to the futurum-project wiki!
+# Futurum
 
+**Made by** <br>
+Jesper Landmér Pedersen (jp222vq), <br>
+Molly Arhammar Andersson (ma222jp),<br>
+Miranda Hammarstedt (mh2223tt),<br>
+Johan Söderlund (XXXXXXX)<br>
 
-**Kommunikationskanaler**
-* Slack
-* Toggl
-* GitHub
-   1. Wiki
-   2. Projects
+Course 1DV430<br>
+Program WP Linneaus University
+
+----------------------------
+
+### Översikt
+
+Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här återfinns all dokumentation och möjligheter att följa processen. I menyn till vänster hittas all relevant information.
+
+----------------------------
