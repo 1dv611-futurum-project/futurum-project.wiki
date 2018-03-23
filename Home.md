@@ -6,7 +6,7 @@ Molly Arhammar Andersson (ma222jp),<br>
 Miranda Hammarstedt (mh2223tt),<br>
 Johan Söderlund (XXXXXXX)<br>
 
-**Uppdragsgivare**
+**Uppdragsgivare**<br>
 Futurum Digital
 
 Course 1DV430<br>
