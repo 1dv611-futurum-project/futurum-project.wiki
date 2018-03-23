@@ -13,6 +13,6 @@ Program WP Linneaus University
 
 ### Översikt
 
-Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här återfinns all dokumentation och möjligheter att följa processen. I menyn till vänster hittas all relevant information.
+Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här återfinns all dokumentation och möjligheter att följa processen. I menyn till höger hittas all relevant information.
 
 ----------------------------
