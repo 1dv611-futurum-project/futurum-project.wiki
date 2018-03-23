@@ -3,7 +3,7 @@
 <sub>**Dokumentation**</sub><br>
 <sub>[**Vision**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Vision)</sub><br>
 <sub>[**Projektplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Projektplan)</sub><br>
-<sub>[**Backlog**]()</sub><br>
+<sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
 <sub>[**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)</sub><br>
 <sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutrapport)</sub><br>
 
