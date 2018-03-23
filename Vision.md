@@ -6,7 +6,7 @@
 
 <sub>Bakgrunden till idén om en samlad administrationspanel för klient-ärenden har varit ett ökat behov av en bättre översikt och hantering av ärenden för de ansvariga hos Futurum Digital och deras kundklientel. Målet med projektet är att ta fram en administrationshantering för ärenden och kommunikation med klienter via mail, och det är vår uppgift att skapa en användarvänlig administrationsapplikation i syfte att skapa en god kommunikations- och hanteringskanal till nuvarande eller nya klienter. Applikationen ska spegla inboxen för mail-supporten och skapa ärenden i administrationspanelen baserat på innehållet av mailen. Vid ett nytt mail/ärende så ska sändaren kollas mot en lista av registrerade kunder, och även tillhandahålla en hantering för oregistrerade sändare eller hantering av oväntade fel.</sub>
 
-## Förväntade användare
+## Förväntade slutanvändare
 
 <sub>De förväntade användarna av systemet är Futurum Digitals egna personal som hanterar ärenden gentemot klienter. Den typiska användaren av systemet är en ansvarig för klient-ärenden som vill hålla koll på nyinkomna ärenden, få en översikt av nuvarande ärenden samt på ett enkelt sätt kunna markera slutförda uppdrag. </sub>
 
