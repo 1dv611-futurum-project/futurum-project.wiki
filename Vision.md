@@ -1,3 +1,5 @@
+# Futurum
+
 ## Introduktion
 
 <sub>Futurum Digital arbetar tillsammans med verksamhetsledare och affärsutvecklare för att digitalisera verksamheter och skapa nya möjligheter för produktutveckling. I takt med en ökad kundkrets har det vuxit fram ett allt större behov för en bättre administration och samverkan kring ärendehantering gentemot klienter.</sub>
