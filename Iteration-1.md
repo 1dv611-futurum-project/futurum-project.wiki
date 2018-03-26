@@ -22,22 +22,24 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 |<sub>Dokumentation</sub>|<sub>-</sub>|<sub>Påbörja testspecifikationen</sub>|<sub>Vi har en plan för hur saker ska testas</sub>|<sub>Använd coursepress specen</sub>|<sub>2</sub>|<sub>Miranda</sub>| 
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Möte med kunden om vision</sub>|<sub>Vi får visionen signerad</sub>|<sub>-</sub>|<sub>2</sub>|<sub>Alla</sub>| 
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Undersök Docker som utvecklingsmiljö</sub>|<sub>Vi kan utvecka på en gemensam miljö.</sub>|<sub></sub>|<sub>10</sub>|<sub>Miranda + Molly</sub>| 
-|<sub>Applikation</sub>|<sub>-</sub>|<sub>Färdigställ mockup över applikationens utseende</sub>|<sub>Vi kan godkänna utseendet med kunden.</sub>|<sub></sub>|<sub>10</sub>|<sub>?</sub>| 
+|<sub>Applikation</sub>|<sub>-</sub>|<sub>Färdigställ mockup över applikationens utseende</sub>|<sub>Vi kan godkänna utseendet med kunden.</sub>|<sub></sub>|<sub>10</sub>|<sub>Miranda</sub>| 
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Boka möte med kund för att godkänna mockup</sub>|<sub>Vi kan godkänna utseendet med kunden.</sub>|<sub></sub>|<sub>0.5</sub>|<sub>Jesper</sub>| 
 |<sub>Kundhantering</sub>|<sub>-</sub>|<sub>Se till att vi fått inloggningsuppgifter till emailservern av kunden</sub>|<sub>Vi kan godkänna utseendet med kunden.</sub>|<sub></sub>|<sub>0.5</sub>|<sub>Jesper</sub>| 
 |<sub>Applikation</sub>|<sub>-</sub>|<sub>Avsluta arkitektur-mockup</sub>|<sub>Vi har en idé om hur vi ska lägga upp applikationen.</sub>|<sub>Nodejs + React</sub>|<sub>4</sub>|<sub>Johan</sub>| 
-|<sub>Applikation</sub>|<sub>-</sub>|<sub>Påbörja tekninsk undersökning om hur email-API:et fungerar.</sub>|<sub>Minimera risken att vi får problem med APIt</sub>|<sub>Nodejs + React</sub>|<sub>20</sub>|<sub>Alla</sub>| 
-| | | | |<sub>Total tid i iterationen:</sub>| 76| |
+|<sub>Applikation</sub>|<sub>-</sub>|<sub>Påbörja tekninsk undersökning om hur email-API:et fungerar.</sub>|<sub>Minimera risken att vi får problem med APIt</sub>|<sub>Nodejs + React</sub>|<sub>20</sub>|<sub>Alla</sub>|
+|<sub>Applikation</sub>|<sub>-</sub>|<sub>Bare-bone boilerplate för klienten.</sub>|<sub>Har en gemensam struktur att utgå ifrån i utvecklingen.</sub>|<sub>Jespers React-typescript-starter?</sub>|<sub>4</sub>|<sub>Alla</sub>|
+|<sub>Applikation</sub>|<sub>-</sub>|<sub>Bare-bone boilerplate för servern.</sub>|<sub>Har en gemensam struktur att utgå ifrån i utvecklingen.</sub>|<sub></sub>|<sub>4</sub>|<sub>Alla</sub>| 
+| | | | |<sub>Total tid i iterationen:</sub>| 84| |
 
 ### Mål med iterationen
-Godkänna visionen med kunden så att vi kan komma igång, samt försöka designa en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Bekräfta att vi är på rätt spår med all dokumentation under handledarmötet. Se till att vi förstår hur integrationen mot Email-APIt ska fungera, eftersom det i nuläget är den största tekniska risken.
+Godkänna visionen med kunden så att vi kan komma igång, samt försöka designa en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Bekräfta att vi är på rätt spår med all dokumentation under handledarmötet. Se till att vi förstår hur integrationen mot Email-APIt ska fungera, eftersom det i nuläget är den största tekniska risken. Få upp en gemensam utvecklingsmiljö med Docker, samt ha satt upp en bare-bone boilerplate för både express-servern och React-klienten. Ha ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling.
 
 #### Risker som ska hanteras
-R2. Oengagerad kund.
-R3. Tidsbrist.
-R5. Dålig gruppkommunikation.
-R6. Docker.
-R7. Problem med email-API:t.
+R2. Oengagerad kund.  
+R3. Tidsbrist.  
+R5. Dålig gruppkommunikation.  
+R6. Docker.  
+R7. Problem med email-API:t.  
 
 #### Uppgifter för att hantera riskerna
 * Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
