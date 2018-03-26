@@ -1,5 +1,6 @@
 ## Produktion
 * NGIN-X, localhost
+* Automatisk omstart?
 
 ## Språk
 
