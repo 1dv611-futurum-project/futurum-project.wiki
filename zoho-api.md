@@ -1,3 +1,5 @@
+[Full guide to implement OAth2](https://www.zoho.com/mail/help/api/using-oauth-2.html)
+
 OAuth 2.0 Overview
 In OAuth 2.0, the user can authorize a third-party application to use Zoho Mail resources related to that particular user in a secure manner. 
 
