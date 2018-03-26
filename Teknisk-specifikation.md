@@ -1,3 +1,6 @@
+## Produktion
+* NGIN-X, localhost
+
 ## Språk
 
 ## Design
