@@ -45,8 +45,11 @@
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#19</sub>|<sub>Systemet ska ha skydd mot Cross-Site Scripting (XSS)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
- 
+
 #### Funktionella krav
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#20</sub>|<sub>[Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/15) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
+|<sub>#21</sub>|<sub>[Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/20) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
+|<sub>#22</sub>|<sub>[Användare ska kunna ändra status på ärenden](https://github.com/1dv611-futurum-project/futurum-project/projects/2) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
+|<sub>#23</sub>|<sub>[Användare ska kunna se meddelande-historik av ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/24) </sub>|<sub>nr.2,4</sub>|<sub>--</sub>|
