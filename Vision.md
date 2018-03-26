@@ -24,7 +24,8 @@
 
 ## Baskrav
 
-#1<sub> Föredragna verktyg och miljöer: Node.js, ReactJS, Websockets, MongoDB</sub><br>
-#2<sub> Systemet ska presentera en administrationspanel för hantering av support-ärenden</sub><br>
-#3<sub> Systemet ska hantera och skapa ärenden av inkomna & inkommande mail</sub><br>
-#4<sub> Systemet ska ha en omfattande felhantering</sub><br>
+<sub>1.</sub> <sub> Föredragna tekniker: Node.js, ReactJS, Websockets, MongoDB</sub><br>
+<sub>2.</sub> <sub> Systemet ska presentera en grafiskt tilltalande administrationspanel för hantering av support-ärenden</sub><br>
+<sub>3.</sub> <sub> Systemet ska skapa ärenden av inkomna mail från registrerade avsändare</sub><br>
+<sub>4.</sub> <sub> Användare ska kunna hantera, svara och ändra status på ärenden</sub><br>
+<sub>5.</sub> <sub> Systemet ska skicka vidare ärenden vid oväntade fel eller oregistrerade avsändare</sub><br>
