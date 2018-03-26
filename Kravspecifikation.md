@@ -35,16 +35,16 @@
 #### Kvalitetskrav
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
-|<sub>#14</sub>|<sub>[Systemet ska vara användarvänligt]()</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#15</sub>|<sub>[Systemet ska vara säkert]()</sub>|<sub>nr.3</sub>|<sub>--</sub>|
-|<sub>#16</sub>|<sub>[Systemet ska följa webbstandarder]()</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|
-|<sub>#17</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram]()</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#18</sub>|<sub>[Systemet ska erbjuda relevanta svar vid statusuppdatering]()</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#14</sub>|<sub>[Systemet ska vara användarvänligt](https://github.com/1dv611-futurum-project/futurum-project/issues/46)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#15</sub>|<sub>[Systemet ska vara säkert](https://github.com/1dv611-futurum-project/futurum-project/issues/47)</sub>|<sub>nr.3</sub>|<sub>--</sub>|
+|<sub>#16</sub>|<sub>[Systemet ska följa webbstandarder](https://github.com/1dv611-futurum-project/futurum-project/issues/48)</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|
+|<sub>#17</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram](https://github.com/1dv611-futurum-project/futurum-project/issues/49)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#18</sub>|<sub>[Systemet ska erbjuda relevanta svar vid statusuppdatering](https://github.com/1dv611-futurum-project/futurum-project/issues/50)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
 
 #### Säkerhetskrav
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
-|<sub>#19</sub>|<sub>[Systemet ska ha skydd mot Cross-Site Scripting (XSS)]()</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
+|<sub>#19</sub>|<sub>[Systemet ska ha skydd mot Cross-Site Scripting (XSS)](https://github.com/1dv611-futurum-project/futurum-project/issues/51)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
 
 #### Funktionella krav
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
