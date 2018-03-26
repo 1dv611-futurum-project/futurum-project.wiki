@@ -11,7 +11,7 @@
 ### Specifikationer
 
 #### Användarkrav
- * <sub>Systemet ska vara användarevänligt</sub>
+ * <sub>Systemet ska vara användarvänligt</sub>
 
 #### Systemkvalitetskrav
  * <sub>Systemet svarar i en acceptabel tidsram</sub>
