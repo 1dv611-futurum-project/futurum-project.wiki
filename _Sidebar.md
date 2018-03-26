@@ -19,6 +19,7 @@
 <sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
 <sub>[**Teknisk Specifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Teknisk-specifikation)</sub><br>
 <sub>[**Kravspecification**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub><br>
+<sub>[**Användarfall**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
 
 <sub>**Verktyg**</sub><br>
 <sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>
