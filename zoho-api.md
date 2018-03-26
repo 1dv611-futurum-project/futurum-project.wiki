@@ -18,7 +18,7 @@ Step 6: All the future actions of the user through the app will be done via the 
 ## Third-Party app - Get Client ID and Client Secret:
 You need to register the app with the Zoho Developer console to get the Client ID and Client Secret.  To register your application, follow the instructions below: 
 
-Access the Zoho Developer Console at https://accounts.zoho.com/developerconsole.
-In API Credentials page, click on Add Client ID to create a new Client ID and Client Secret. 
-Provide the Client Name, Client Domain and the Authorized redirect URIs. (The redirect URI is the callback entry point of the app and is different from the entry point of the app.)
-You will get a set of OAuth 2.0 details with the Client ID and Client Secret shared only between Zoho and the application.
+* Access the Zoho Developer Console at https://accounts.zoho.com/developerconsole.
+* In API Credentials page, click on Add Client ID to create a new Client ID and Client Secret. 
+* Provide the Client Name, Client Domain and the Authorized redirect URIs. (The redirect URI is the callback entry point of the app and is different from the entry point of the app.)
+* You will get a set of OAuth 2.0 details with the Client ID and Client Secret shared only between Zoho and the application.
