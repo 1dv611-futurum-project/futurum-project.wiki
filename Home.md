@@ -4,7 +4,7 @@
 Jesper Landmér Pedersen (jp222vq), <br>
 Molly Arhammar Andersson (ma222jp),<br>
 Miranda Hammarstedt (mh2223tt),<br>
-Johan Söderlund (XXXXXXX)<br>
+Johan Söderlund (js223zs)<br>
 
 **Uppdragsgivare**<br>
 Futurum Digital
