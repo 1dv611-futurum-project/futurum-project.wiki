@@ -9,7 +9,8 @@ Johan Söderlund (XXXXXXX)<br>
 **Uppdragsgivare**<br>
 Futurum Digital
 
-Course 1DV430<br>
+**Ämne**<br>
+Kurs 1DV611<br>
 Program WP Linneaus University
 
 ----------------------------
