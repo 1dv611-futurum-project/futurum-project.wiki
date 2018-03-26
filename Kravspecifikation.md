@@ -4,6 +4,10 @@
 
 <sub>Systemet erbjuder en administrationspanel för hantering av support-ärenden på webben. Systemet används av de ansvariga för support-ärenden hos Futurum Digital, och fungerar som en prototyp av företagets framtida support-hantering. Det är därför viktigt att systemet är riktat dels mot användaren men också programmeraren.</sub>
 
+### Process
+
+<sub>Processen och implementation av kraven [kan finnas här](https://github.com/1dv611-futurum-project/futurum-project/projects/2)</sub>
+
 ### Specifikationer
 
 #### Användarkrav
