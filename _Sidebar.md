@@ -11,11 +11,6 @@
 <sub>[**Iteration 0**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230)</sub><br>
 <sub>[**Iteration 1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1)<sub><br>
 
-<sub>**Mötesanteckningar**</sub><br>
-<sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
-<sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
-<sub>[**Kundmöte 22/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundmote-22-mars)</sub><br>
-
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testplan)</sub><br>
 <sub>[**Testrapporter**]()</sub>
@@ -32,3 +27,8 @@
 
 <sub>**Imlementation av moduler**</sub><br>
 <sub>[**Steg för steg - ZOHO**](https://github.com/1dv611-futurum-project/futurum-project/wiki/zoho-api)</sub>
+
+<sub>**Mötesanteckningar**</sub><br>
+<sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
+<sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
+<sub>[**Kundmöte 22/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundmote-22-mars)</sub><br>
