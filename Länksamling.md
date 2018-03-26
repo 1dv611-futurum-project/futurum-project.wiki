@@ -1,3 +1,7 @@
+## ZOHO mail API
+
+[OAuth 2 - ZOHO api](https://www.zoho.com/mail/help/api/using-oauth-2.html#alink3)
+
 ## Övrigt
 [BitBucket futurumproject](https://bitbucket.org/futurumproject/)
 
