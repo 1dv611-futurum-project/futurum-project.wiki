@@ -6,7 +6,7 @@
 
 ### Process
 
-<sub>Processen och implementation av kraven [kan hittas här](https://github.com/1dv611-futurum-project/futurum-project/projects/2)</sub>
+<sub>[Processen och statusen av kraven kan hittas här](https://github.com/1dv611-futurum-project/futurum-project/projects/2)</sub>
 
 ### Specifikationer
 
@@ -26,23 +26,27 @@
 |<sub>#6</sub>|<sub>Dokumentation ska innehålla en Projektplan</sub>|<sub>nr.6</sub>|<sub>--</sub>|
 |<sub>#7</sub>|<sub>Dokumentation ska innehålla en Risklista</sub>|<sub>nr.6</sub>|<sub>--</sub>|
 |<sub>#8</sub>|<sub>Dokumentation ska innehålla en Vision</sub>|<sub>nr.6</sub>|<sub>--</sub>|
-|<sub>#9</sub>|<sub>Dokumentation ska innehålla en Kravspecifikation</sub>|<sub>nr.6</sub>|<sub>#7</sub>|
+|<sub>#9</sub>|<sub>Dokumentation ska innehålla en Kravspecifikation</sub>|<sub>nr.6</sub>|<sub>#8</sub>|
 |<sub>#10</sub>|<sub>Dokumentation ska innehålla en Mjukvaruarkitektur/Teknisk Dokumentation</sub>|<sub>nr.6</sub>|<sub>--</sub>|
-|<sub>#11</sub>|<sub>Dokumentation ska innehålla en Testspecifikation </sub>|<sub>nr.6</sub>|<sub>#8</sub>|
-|<sub>#12</sub>|<sub>Dokumentation ska innehålla en Testrapport</sub>|<sub>nr.6</sub>|<sub>#10</sub>|
+|<sub>#11</sub>|<sub>Dokumentation ska innehålla en Testspecifikation </sub>|<sub>nr.6</sub>|<sub>#9</sub>|
+|<sub>#12</sub>|<sub>Dokumentation ska innehålla en Testrapport</sub>|<sub>nr.6</sub>|<sub>#11</sub>|
 |<sub>#13</sub>|<sub>Dokumentation ska innehålla en Tidsrapport</sub>|<sub>nr.6</sub>|<sub>--</sub>|
 
 #### Kvalitetskrav
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#14</sub>|<sub>Systemet ska vara användarvänligt</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#15</sub>|<sub>Systemet ska vara säkert</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#16</sub>|<sub>Systemet ska följa webbstandarder</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#15</sub>|<sub>Systemet ska vara säkert</sub>|<sub>nr.3</sub>|<sub>--</sub>|
+|<sub>#16</sub>|<sub>Systemet ska följa webbstandarder</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|
 |<sub>#17</sub>|<sub>Systemet ska svara på ny data inom en acceptabel tidsram</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#18</sub>|<sub>Systemet ska erbjuda bra svar vid statusuppdatering</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#18</sub>|<sub>Systemet ska erbjuda relevanta svar vid statusuppdatering</sub>|<sub>nr.2</sub>|<sub>--</sub>|
 
 #### Säkerhetskrav
- * <sub>Skydd mot Cross-Site Scripting (XSS)</sub>
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
+|----|-----|------------|-----|
+|<sub>#19</sub>|<sub>Systemet ska ha skydd mot Cross-Site Scripting (XSS)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
  
 #### Funktionella krav
- * <sub>Systemet ska använda teknikerna: Node.js, ReactJS, Websockets, MongoDB</sub>
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
+|----|-----|------------|-----|
+|<sub>#20</sub>|<sub>[Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/15) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
