@@ -40,7 +40,7 @@
 |----|-----|------------|-----|
 |<sub>#19</sub>|<sub>[Systemet ska ha skydd mot Cross-Site Scripting (XSS)](https://github.com/1dv611-futurum-project/futurum-project/issues/51)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
 
-#### Funktionella krav([Se processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/2))
+#### Funktionella krav ([Se processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/2))
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#20</sub>|<sub>[Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/15) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
