@@ -19,6 +19,8 @@
 
 [app.asana, kontakt med Futurum Digital](https://app.asana.com/0/603993561736582/list?du=603993561736580&invite=34493e709c75b3c0c5ed5d3090f0d7b2)
 
+[Git för NOOBs](https://backlog.com/git-tutorial/stepup/stepup2_1.html)
+
 ## Dokumentation och tidsrapportering
 
 [Toggl - Tidsrapportering](https://www.toggl.com/app/timer)
