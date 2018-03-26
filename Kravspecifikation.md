@@ -1,5 +1,3 @@
-# Kravspecifikation v1.0 2018
-
 ## Administrationspanel för hantering av support-ärenden via mail
 
 <sub>Systemet erbjuder en administrationspanel för hantering av support-ärenden på webben. Systemet används av de ansvariga för support-ärenden hos Futurum Digital, och fungerar som en prototyp av företagets framtida support-hantering. Det är därför viktigt att systemet är riktat dels mot användaren men också programmeraren.</sub>
