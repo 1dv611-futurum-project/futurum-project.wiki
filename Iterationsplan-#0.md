@@ -7,7 +7,7 @@
 ### Tidsuppskattad sprint backlog för denna iteration
 <sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+0%22+) som planerats för denna iteration med tidsuppskattningar finns som issues.</sub>
 
-<sub>Tid anges här som total tid spenderqad av alla gruppmedlemmar - ett möte på fyra timmar som alla deltagit på uppskattas alltså ta fyra timmar.</sub>
+<sub>Tid anges här som total tid spenderqad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.</sub>
 
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Faktisk Tid(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
