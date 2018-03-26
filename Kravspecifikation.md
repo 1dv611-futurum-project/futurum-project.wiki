@@ -41,6 +41,9 @@
 |<sub>#19</sub>|<sub>[Systemet ska ha skydd mot Cross-Site Scripting (XSS)](https://github.com/1dv611-futurum-project/futurum-project/issues/51)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
 
 #### Funktionella krav ([Följ processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/2))
+
+<sub>För utförligare förklaring av de funktionella kraven, [kolla in användarfallen här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
+
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#20</sub>|<sub>[Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/15) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
@@ -52,5 +55,3 @@
 |<sub>#26</sub>|<sub>[Användare ska kunna skicka statusuppdateringen till avsändaren](https://github.com/1dv611-futurum-project/futurum-project/issues/18) </sub>|<sub>nr.4</sub>|<sub>#25</sub>|
 |<sub>#27</sub>|<sub>[Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/21) </sub>|<sub>nr.5</sub>|<sub>#24</sub>|
 |<sub>#28</sub>|<sub>[Vid oväntade fel ska mail vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/22) </sub>|<sub>nr.5</sub>|<sub>--</sub>|
-
-<sub>För utförligare förklaring av de funktionella kraven, [kolla in användarfallen här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub>
