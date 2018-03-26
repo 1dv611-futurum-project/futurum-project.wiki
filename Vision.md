@@ -29,3 +29,4 @@
 <sub>3.</sub> <sub> Systemet ska skapa ärenden av inkomna mail från registrerade avsändare</sub><br>
 <sub>4.</sub> <sub> Användare ska kunna hantera, svara och ändra status på ärenden</sub><br>
 <sub>5.</sub> <sub> Systemet ska skicka vidare ärenden till en extern mailserver vid oväntade fel eller oregistrerade avsändare</sub><br>
+<sub>6.</sub> <sub> Systemet ska erbjuda en omfattande dokumentation</sub><br>
