@@ -6,20 +6,27 @@
 
 ### Process
 
-<sub>Processen och implementation av kraven [kan finnas här](https://github.com/1dv611-futurum-project/futurum-project/projects/2)</sub>
+<sub>Processen och implementation av kraven [kan hittas här](https://github.com/1dv611-futurum-project/futurum-project/projects/2)</sub>
 
 ### Specifikationer
 
-#### Användarkrav
- * <sub>Systemet ska vara användarvänligt</sub>
+#### Begränsningar
 
-#### Systemkvalitetskrav
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|
+|----|-----|------------|
+|<sub>#1</sub>|<sub>Klient - ReactJS</sub>|<sub>#1</sub>|
+|<sub>#2</sub>|<sub>Klient/Server - Websockets|<sub>#1</sub>|
+
+#### Projektkrav
  * <sub>Systemet svarar i en acceptabel tidsram</sub>
  * <sub>Systemet ska vara säkert</sub>
  * <sub>Systemet ska följa webbstandards</sub>
 
-#### Säkerhetsåtgärder
- * <sub>Cross-Site Scripting (XSS)</sub>
+#### Kvalitetskrav
+ * <sub>Systemet ska vara användarvänligt</sub>
+
+#### Säkerhetskrav
+ * <sub>Skydd mot Cross-Site Scripting (XSS)</sub>
  
-#### Andra överväganden
+#### Funktionella krav
  * <sub>Systemet ska använda teknikerna: Node.js, ReactJS, Websockets, MongoDB</sub>
