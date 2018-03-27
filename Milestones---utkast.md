@@ -10,6 +10,7 @@
 <sub>**Mot kunden:**  </sub>  
 <sub> * Färdigställ visionsdokument och få det bekräftat av kund</sub>  
 <sub> * Gör en mockup för utseendet av react-appen och bekräfta med kund</sub>  
+<sub> * Visa arkitektur-diagram över systemet, få bekräftat av kund</sub>  
 
 #### MILESTONE 2. Project Phase - Elaboration (Skeleton) 
 
