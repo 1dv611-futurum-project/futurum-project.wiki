@@ -4,7 +4,7 @@
 
 ### Specifikationer
 
-#### Begränsningar
+#### Tekniska Begränsningar
 
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
