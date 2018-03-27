@@ -96,28 +96,28 @@
 
 <sub>**Mål med milstenen:** Slutleverans av sysstem till kund. Presentation hålls på universitetet.</sub> 
 
-<sub>**Inom gruppen:**  </sub> 
-<sub> * Städa upp i koden</sub>  
-<sub> * Städa upp i dokumentation</sub>  
+<sub>**Inom gruppen:**  </sub>   
+<sub> * Städa upp i koden</sub>    
+<sub> * Städa upp i dokumentation</sub>    
 
-<sub>**Mot universitetet:**  </sub> 
-<sub> * Förbered och håll slutpresentation</sub>  
+<sub>**Mot universitetet:**  </sub>    
+<sub> * Förbered och håll slutpresentation</sub>    
 
-<sub>**Mot kunden:**  </sub> 
-<sub> * Slutleverans av systemet, sista feedback</sub>  
+<sub>**Mot kunden:**  </sub>   
+<sub> * Slutleverans av systemet, sista feedback</sub>    
 
 #### MILESTONE 7. Final Approval - Transition (Phase 2)
-<sub>**Deadline: 12 juni**</sub>
+<sub>**Deadline: 12 juni**</sub>  
 
 <sub>**Mål med milstenen:** All dokumentation klar, inlämnad, systemet överlämnat till kund.</sub> 
 
 <sub>**Inom gruppen:**  </sub> 
-<sub> * Skriv slutrapport</sub>  
-<sub> * Städa upp i dokumentation för inlämning</sub> 
-<sub> * Skriv personliga reflektioner</sub>  
+<sub> * Skriv slutrapport</sub>    
+<sub> * Städa upp i dokumentation för inlämning</sub>   
+<sub> * Skriv personliga reflektioner</sub>    
 
-<sub>**Mot kunden:**  </sub> 
-<sub> * Ev. sista leverans av systemet om det fanns tidigare feedback</sub>   
+<sub>**Mot kunden:**  </sub>   
+<sub> * Ev. sista leverans av systemet om det fanns tidigare feedback</sub>     
 
-<sub>**Mot universitetet:**  </sub> 
-<sub> * Bekräfta inlämning</sub>  
+<sub>**Mot universitetet:**  </sub>   
+<sub> * Bekräfta inlämning</sub>    
