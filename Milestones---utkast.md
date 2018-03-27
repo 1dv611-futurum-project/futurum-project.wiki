@@ -11,13 +11,20 @@
 <sub> * Färdigställ visionsdokument och få det bekräftat av kund</sub>  
 <sub> * Gör en mockup för utseendet av react-appen och bekräfta med kund</sub>  
 
-### MILESTONE 2. Skeleton (Mail tas emot på zoho, servern notifieras, clienten notifieras via websocket.)
-* Sätta upp vår server som en OAuth-client till Zoho
-* Komma åt inkorgen på support@futurum.digital från vår server
-* Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital
-* Sätt upp en websocket-kontakt mellan React-appen och servern
-* Skicka meddelande genom Websocket när ett mail kommer in på servern
-* Uppdatera state i React-appen när ett websocketmeddelande kommer in
+#### MILESTONE 2. Project Phase - Elaboration (Skeleton) 
+
+**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten notifieras via websocket.
+
+<sub>**Inom gruppen:**  </sub>  
+<sub> * Sätta upp vår server som en OAuth-client till Zoho</sub>  
+<sub> * Komma åt inkorgen på support@futurum.digital från vår server</sub>  
+<sub> * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital</sub>  
+<sub> * Sätt upp en websocket-kontakt mellan React-appen och servern</sub>  
+<sub> * Skicka meddelande genom Websocket när ett mail kommer in på servern</sub>  
+<sub> * Uppdatera state i React-appen när ett websocketmeddelande kommer in</sub>  
+
+<sub>**Mot kunden:**  </sub>  
+<sub> * Del-leverans av systemet, bekräfta att vi är på rätt spår</sub>  
 
 ### MILESTONE 3. Expanderad funtionalitet (Ärenden kan filtreras på status på klienten. Status på ärenden kan ändras på klienten, uppdateras då på servern. Mail kan skickas mellan klient, via server, ut till kund.)
 * Ha satt upp en MongoDB-databas med dokument för mail
