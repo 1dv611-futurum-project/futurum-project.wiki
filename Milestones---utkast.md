@@ -25,9 +25,9 @@
 <sub> * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital</sub>  
 
 <sub>**Mot kunden:**  </sub> 
-<sub> * - </sub>   
+<sub> - </sub>   
 
-<sub>**Mot universitetet:**  </sub> 
+<sub>**Mot universitetet:**  </sub>   
 <sub> * Skicka in material till referentgrupp</sub>  
 <sub> * Granska referentgrupps material</sub>  
 <sub> * Förbered 10 minuters presentation av projektet</sub>  
@@ -63,7 +63,7 @@
 <sub>**Mot kunden:**  </sub>  
 <sub> * Del-leverans av systemet, bekräfta att vi är på rätt spår</sub> 
 
-<sub>**Mot universitetet:**  </sub> 
+<sub>**Mot universitetet:**  </sub>   
 <sub> * Skicka in material till referentgrupp</sub>  
 <sub> * Granska referentgrupps material</sub>  
 <sub> * Förbered 10 minuters presentation av projektet</sub>  
@@ -86,7 +86,7 @@
 <sub> * Del-leverans av systemet</sub>   
 <sub> * Tillvägagångssätt samt datum för slutleverans överenskommet</sub> 
 
-<sub>**Mot universitetet:**  </sub> 
+<sub>**Mot universitetet:**  </sub>   
 <sub> * Skicka in material till referentgrupp</sub>  
 <sub> * Granska referentgrupps material</sub>  
 <sub> * Förbered 10 minuters presentation av projektet</sub>  
@@ -96,11 +96,11 @@
 
 <sub>**Mål med milstenen:** Slutleverans av sysstem till kund. Presentation hålls på universitetet.</sub> 
 
-<sub>**Inom gruppen:**  </sub>   
+<sub>**Inom gruppen:**  </sub>     
 <sub> * Städa upp i koden</sub>    
 <sub> * Städa upp i dokumentation</sub>    
 
-<sub>**Mot universitetet:**  </sub>    
+<sub>**Mot universitetet:**  </sub>       
 <sub> * Förbered och håll slutpresentation</sub>    
 
 <sub>**Mot kunden:**  </sub>   
@@ -111,7 +111,7 @@
 
 <sub>**Mål med milstenen:** All dokumentation klar, inlämnad, systemet överlämnat till kund.</sub> 
 
-<sub>**Inom gruppen:**  </sub> 
+<sub>**Inom gruppen:**  </sub>   
 <sub> * Skriv slutrapport</sub>    
 <sub> * Städa upp i dokumentation för inlämning</sub>   
 <sub> * Skriv personliga reflektioner</sub>    
