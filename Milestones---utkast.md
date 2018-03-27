@@ -17,7 +17,7 @@
 #### MILESTONE 2. Project Approval - Inception (Big technical hurdles gone)
 <sub>**Deadline: 8 April**</sub>
 
-<sub>**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten notifieras via websocket.</sub>
+<sub>**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten-skelett finns.</sub>
 
 <sub>**Inom gruppen:**  </sub>   
 <sub> * Sätta upp vår server som en OAuth-client till Zoho</sub>  
@@ -36,7 +36,7 @@
 #### MILESTONE 3. Project Phase - Elaboration (Skeleton) 
 <sub>**Deadline: 18 april**</sub>
 
-<sub>**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten notifieras via websocket.</sub>
+<sub>**Mål med milestone:** Klienten notifieras via websocket när mail inkommer.</sub>
 
 <sub>**Inom gruppen:**  </sub>  
 <sub> * Sätt upp en websocket-kontakt mellan React-appen och servern</sub>  
@@ -55,10 +55,10 @@
 <sub> * Ha satt upp en MongoDB-databas med dokument för mail</sub>  
 <sub> * Spara mail i databasen när de kommer in till servern (titel + body + kund + status + vem som har hand om ärendet)</sub>  
 <sub> * Ha klientsidor som visar ärenden baserat på status</sub>  
-<sub> * API-endpoints på server som returnerar ärenden baserat på status</sub>  
+<sub> * Server kan returnera ärenden baserat på status (genom websocket?)</sub>  
 <sub> * Kunna skicka mail från vår server, från support@futurum.digital, till andra mailaddresser, via Zoho API</sub>  
-<sub> * API-endpont för att skicka sådana mail</sub>  
-<sub> * Klientvy som visar ett enskilt ärende, där ansvarig för, och status på, ärendet kan ändras och en mailkonversion visas, samtmail kan skickas</sub>  
+<sub> * Klientvy som visar ett enskilt ärende, där ansvarig för, och status på, ärendet kan ändras och en mailkonversion visas, samt mail kan skickas</sub>  
+<sub> * System (websocket?) för att notifiera servern om att mail ska skickas och vart, med vilket innehåll.</sub>  
 <sub> * Uppdatera databasen när status på ett ärende ändras</sub>  
 
 <sub>**Mot kunden:**  </sub>  
@@ -77,7 +77,7 @@
 <sub>**Inom gruppen:**  </sub>  
 <sub> * Identifiera hur vi ska spara undan whitelisten. Också MongoDB?</sub>  
 <sub> * Sätta upp databashantering för whitelisten</sub>  
-<sub> * Sätta upp API-endpoints för att lägga till och ta bort mail från whitelisten</sub>  
+<sub> * Sätta upp kommunikationsväg client-server för att lägga till och ta bort mail från whitelisten</sub>  
 <sub> * React-gränssnitt för att lägga till och ta bort mailadresser från whitelist</sub>  
 <sub> * Skicka meddelande till servern när whitelisten uppdateras på klienten</sub>  
 <sub> * Enbart skicka mailet vidare från servern till klienten beroende på om avsändaradressen på inkommande mail från finns i whitelist</sub>  
