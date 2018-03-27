@@ -1,12 +1,18 @@
-## MILESTONE 1. Inledande vision
+### MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)
+<sub>**Mål med milestone:** En gemensam fungerande utvecklingsmiljö finns. En struktur för hur vi arbetar med olika features finns. Vi är överens om utseendet på front-end av applikationen och har bekräftat med kunden. Vi har en gemensam vision för projektet som är bekräftad med kunden.
+
+**Inom gruppen:**  
 * Sätt upp gemensam utvecklings-(och produktions-?)miljö med Docker
-* Färdigställ visionsdokument och få det bekräftat av kund
-* Gör en mockup för utseendet av react-appen
 * Färdigställ en arkitektur för hela systemet
 * Ha ett buildsystem som fungerar med React och Webpack
 * Ha identifierat vilka olika components och containers vi behöver
 
-## MILESTONE 2. Skeleton (Mail tas emot på zoho, servern notifieras, clienten notifieras via websocket.)
+**Mot kunden:**  
+* Färdigställ visionsdokument och få det bekräftat av kund
+* Gör en mockup för utseendet av react-appen och bekräfta med kund
+</sub>
+
+### MILESTONE 2. Skeleton (Mail tas emot på zoho, servern notifieras, clienten notifieras via websocket.)
 * Sätta upp vår server som en OAuth-client till Zoho
 * Komma åt inkorgen på support@futurum.digital från vår server
 * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital
@@ -14,7 +20,7 @@
 * Skicka meddelande genom Websocket när ett mail kommer in på servern
 * Uppdatera state i React-appen när ett websocketmeddelande kommer in
 
-## MILESTONE 3. Expanderad funtionalitet (Ärenden kan filtreras på status på klienten. Status på ärenden kan ändras på klienten, uppdateras då på servern. Mail kan skickas mellan klient, via server, ut till kund.)
+### MILESTONE 3. Expanderad funtionalitet (Ärenden kan filtreras på status på klienten. Status på ärenden kan ändras på klienten, uppdateras då på servern. Mail kan skickas mellan klient, via server, ut till kund.)
 * Ha satt upp en MongoDB-databas med dokument för mail
 * Spara mail i databasen när de kommer in till servern (titel + body + kund + status + vem som har hand om ärendet)
 * Ha klientsidor som visar ärenden baserat på status
