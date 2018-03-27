@@ -9,4 +9,5 @@ Första övergripande mockup, [kommentera](https://go.gliffy.com/go/share/s88e9h
 
 ## Klasdiagram
 
+Första klass mockup, [kommentera](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu)
 ![Klass mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
