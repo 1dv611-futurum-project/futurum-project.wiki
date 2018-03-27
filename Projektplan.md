@@ -28,7 +28,7 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 
 |<sub>Vecka</sub>|<sub>Milestones</sub> |<sub>Deliverables</sub> |
 |----|-----------|--------------:|
-| <sub>13</sub> |[MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>|<br> <sub>Tidrapporter</sub>|
+| <sub>13</sub> |<sub>[MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>|<br> <sub>Tidrapporter</sub>|
 | <sub>14</sub> | <sub>**(End Inception)** <br> [MILESTONE 2. Project Approval - Inception (Big technical hurdles gone)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>| <sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub> |
 | <sub>15</sub> |        |<sub><br> Tidrapporter</sub>|
 | <sub>16</sub> |<sub>[MILESTONE 3. Project Phase - Elaboration (Skeleton)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub><br><sub>Presentation av Inception</sub><br><sub>Skicka material till kursledning för Inception</sub>   |<sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub>|
