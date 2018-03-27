@@ -33,7 +33,8 @@ Kunna skicka mail från vår server, från support@futurum.digital, till andra m
 * Enbart skicka mailet vidare från servern till klienten beroende på om avsändaradressen på inkommande mail från finns i whitelist
 * Vidarebefodra mail som inte finns i listan till en annan mailaddress
 
-Senare requirements
-Paginering av ärenden
-Sida med inställningar
-Ev statistik på klienten?
+### Senare requirements
+* Paginering av ärenden
+* Ta bort ärenden
+* Sida med inställningar
+* Ev statistik på klienten?
