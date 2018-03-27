@@ -1,15 +1,15 @@
 #### MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)
 <sub>**Mål med milestone:** En gemensam fungerande utvecklingsmiljö finns. En struktur för hur vi arbetar med olika features finns. Vi är överens om utseendet på front-end av applikationen och har bekräftat med kunden. Vi har en gemensam vision för projektet som är bekräftad med kunden.</sub>
 
-<sub>**Inom gruppen:**  </sub>
-<sub>* Sätt upp gemensam utvecklings-(och produktions-?)miljö med Docker</sub>
-<sub>* Färdigställ en arkitektur för hela systemet</sub>
-<sub>* Ha ett buildsystem som fungerar med React och Webpack</sub>
-<sub>* Ha identifierat vilka olika components och containers vi behöver</sub>
+<sub>**Inom gruppen:**  </sub>  
+<sub> * Sätt upp gemensam utvecklings-(och produktions-?)miljö med Docker</sub>  
+<sub> * Färdigställ en arkitektur för hela systemet</sub>  
+<sub> * Ha ett buildsystem som fungerar med React och Webpack</sub>  
+<sub> * Ha identifierat vilka olika components och containers vi behöver</sub>  
 
-<sub>**Mot kunden:**  </sub>
-<sub>* Färdigställ visionsdokument och få det bekräftat av kund</sub>
-<sub>* Gör en mockup för utseendet av react-appen och bekräfta med kund</sub>
+<sub>**Mot kunden:**  </sub>  
+<sub> * Färdigställ visionsdokument och få det bekräftat av kund</sub>  
+<sub> * Gör en mockup för utseendet av react-appen och bekräfta med kund</sub>  
 
 ### MILESTONE 2. Skeleton (Mail tas emot på zoho, servern notifieras, clienten notifieras via websocket.)
 * Sätta upp vår server som en OAuth-client till Zoho
