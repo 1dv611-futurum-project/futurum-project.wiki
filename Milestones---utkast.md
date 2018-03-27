@@ -19,7 +19,7 @@
 
 <sub>**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten notifieras via websocket.</sub>
 
-<sub>**Inom gruppen:**  </sub> 
+<sub>**Inom gruppen:**  </sub>   
 <sub> * Sätta upp vår server som en OAuth-client till Zoho</sub>  
 <sub> * Komma åt inkorgen på support@futurum.digital från vår server</sub>  
 <sub> * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital</sub>  
