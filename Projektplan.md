@@ -28,17 +28,17 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 
 |<sub>Vecka</sub>|<sub>Milestones</sub> |<sub>Deliverables</sub> |
 |----|-----------|--------------:|
-| <sub>13</sub> |  |<br> <sub>Tidrapporter</sub>|
-| <sub>14</sub> | <sub>**(End Inception)** <br> 1. Frameworks och tekniker bestämda. <br> 2. Huvudfunktionalitet och kravspecifikation bestämt <br> 3. Stora tekniska risker undanröjda <br> 4. Projektet verkar i storlek/tid uppskattas att vara genomförbart med tillgängliga resurser <br> 5. Skicka material till referentgrupp för Inception <br> 6. Presentation Inception</sub>| <sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub> |
+| <sub>13</sub> |[MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>|<br> <sub>Tidrapporter</sub>|
+| <sub>14</sub> | <sub>**(End Inception)** <br> [MILESTONE 2. Project Approval - Inception (Big technical hurdles gone)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>| <sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub> |
 | <sub>15</sub> |        |<sub><br> Tidrapporter</sub>|
-| <sub>16</sub> |   |<sub><br> Tidrapporter</sub>|
-| <sub>17</sub> | <sub>**(End Elaboration)** <br>7. Mjukvaruarkitekur fastställd och levererad, alla projektdeltagare är medvetna och förstår arkitekturen. <br> 8. Alla tekniska risker undanröjda <br> 9. Rutiner för testning fastställda <br> 10. Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen. <br> 11.Skicka material till referentgrupp för Elaboration</sub>        |  <sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>            |
-| <sub>18</sub> |       |<sub><br> Tidrapporter</sub>|
+| <sub>16</sub> |<sub>[MILESTONE 3. Project Phase - Elaboration (Skeleton)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub><br><sub>Presentation av Inception</sub><br><sub>Skicka material till kursledning för Inception</sub>   |<sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub>|
+| <sub>17</sub> | <sub>**(End Elaboration)** <br> [MILESTONE 4. Project Phase - Elaboration (Expanded functionality))](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |  <sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>            |
+| <sub>18</sub> |  <sub>Presentation Elaboration<br>Skicka material till kursledningen för Elaboration</sub>     |<sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>|
 | <sub>19</sub> |   |               |<sub><br> Tidrapporter</sub>|
-| <sub>20</sub> | <sub>**(End Construction)** <br> 12. Mjukvaran utvecklad och färdig för slutleverans. <br> 13. Tillvägagångssätt för slutleverans överrenskommen med kund. <br> 14. Maila referentgrupp material för Construction</sub>          |<sub><br> Tidrapporter</sub>|
+| <sub>20</sub> | <sub>**(End Construction)** <br>[MILESTONE 5. Project Phase - Construction (Whitelist management)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>          |<sub>Source code <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 | <sub>21</sub> |           |<sub><br> Tidrapporter</sub>|
-| <sub>22</sub> ||<sub><br> Tidrapporter</sub>|
-| <sub>23</sub> | <sub>**(End Transition)** <br> 15. Slutleverans avklarad. <br> 16. Dokumentation färdigställd. <br> 17. Slutrapport färdigställd <br> 18. Presentation</sub>|<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Pojektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
+| <sub>22</sub> |<sub>[MILESTONE 6. Final Approval - Transition (Phase 1)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>Slutpresentation av projekt</sub>|<sub>Färdig programvara till kund<br> Tidrapporter</sub>|
+| <sub>23</sub> | <sub>**(End Transition)** <br>[MILESTONE 7. Final Approval - Transition (Phase 2)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
 ## Storleksuppskattningar av systemet
 <sub>Grundfunktionaliteten av systemet är uppskattad till [x] use cases.</sub>
