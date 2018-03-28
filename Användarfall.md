@@ -19,7 +19,7 @@ Användaren är autentiserad ex. UC1
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
  <sub>2. Systemet frågar om status på ärende/ärenden</sub><br>
- <sub>3. Användare väljer att uppdatera status på ett ärende</sub><br>
+ <sub>3. Användaren väljer att uppdatera status på ett ärende</sub><br>
  <sub>4. Systemet visar en popup-ruta och frågar om användaren vill skicka ärendeuppdateringen till avsändaren</sub><br>
  <sub>5. Användaren väljer att skicka statusuppdateringen till avsändaren</sub><br>
  <sub>6. Systemet stänger popup-rutan och visar ett meddelande om att statusuppdateringen skickats</sub><br>
@@ -40,9 +40,23 @@ Användaren är autentiserad ex. UC1
 ## Huvudscenario
  <sub>1. Börjar när en användare vill skicka ett meddelande till avsändaren av ett ärende</sub><br>
  <sub>2. Systemet frågar om meddelande</sub><br>
- <sub>3. Användare skriver och skickar ett meddelande</sub><br>
+ <sub>3. Användaren förser ett meddelande</sub><br>
  <sub>4. Systemet skickar meddelandet och visar det skickade meddelandet i meddelandehistoriken</sub>
 
 ## Alternativa scenarion
 <sub>4a. Meddelandet kunde inte skickas</sub><br>
+* <sub>I. Systemet visar ett felmeddelande/sub><br>
+
+# UC4 Lägga till registrerade avsändare
+## Förutsättningar
+Användaren är autentiserad ex. UC1
+
+## Huvudscenario
+ <sub>1. Börjar när en användare lägga till en registrerad avsändare</sub><br>
+ <sub>2. Systemet frågar om mailadress och företagsnamn till avsändaren</sub><br>
+ <sub>3. Användare förser mailadress och företagsnamn</sub><br>
+ <sub>4. Systemet registrerar avsändaren och visar ett meddelande om att avsändaren sparats</sub>
+
+## Alternativa scenarion
+<sub>4a. Systemet kunde inte registrera avsändaren (adress finns redan, fel format på mailadress, fel format på företagsnamn)</sub><br>
 * <sub>I. Systemet visar ett felmeddelande/sub><br>
