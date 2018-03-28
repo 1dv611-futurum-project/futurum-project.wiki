@@ -8,7 +8,7 @@
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R6</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
-|<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-email-api)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras löpande</sub>|<sub>30</sub>|
+|<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-email-api)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
 
 
 
@@ -64,7 +64,7 @@
 <br/>**Sannolikhetsstrategi**: Med tidig efterforskning kring vad som krävs för att sätta upp projektet i Docker och att ta sig an problemet i ett tidigt stadie av utvecklingen. Utförlig testning av Docker-miljön i alla operativsystem.</sub>
 
 ## R7. Email API
-<sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 30</sub>
+<sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 20</sub>
 
 <sub>**Beskrivning**: Zoho:s API är svårhanterligt.
 <br/>**Bevakningsstrategi**: Vi testar integrationen mot API:t i ett tidigt stadie.
