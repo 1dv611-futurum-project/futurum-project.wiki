@@ -7,8 +7,10 @@
 |<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Ej hanterad</sub>|<sub>4</sub>|
 |<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|
-|<sub>R6</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
-|<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-email-api)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras löpande</sub>|<sub>20</sub>|
+|<sub>R6</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanteras innan slutet av Inception-fasen</sub>|<sub>20</sub>|
+|<sub>R7</sub>|<sub>[Email-API](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-email-api)</sub>|<sub>API:t för kundens Email-klient är svårt att integrera mot.</sub>|<sub>Hanteras inna slutet av Inception-fasen</sub>|<sub>20</sub>|
+|<sub>R8</sub>|<sub>[Databas](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r8-databas)</sub>|<sub>Problem med integration mot databas.</sub>|<sub>Hanteras innan slutet av Elaboration-fasen</sub>|<sub>15</sub>|
+|<sub>R9</sub>|<sub>[Websocket](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r9-websocket)</sub>|<sub>Problem med att få upp fungerande websocket mellan klient och server.</sub>|<sub>Hanteras innan slutet av Elaboration-fasen</sub>|<sub>15</sub>|
 
 
 
@@ -70,3 +72,19 @@
 <br/>**Bevakningsstrategi**: Vi testar integrationen mot API:t i ett tidigt stadie.
 <br/>**Konsekvensstrategi**: Svårt att minska konsekvensen - få syn på problemet tidigt så att om det finns har vi mer tid att skriva en skräddarsydd lösning för att hantera APIt.
 <br/>**Sannolikhetsstrategi**: Engagera oss alla i att förstå det för att öka sannolikheten att någon av oss som arbetat mot något liknande tidigare har lättare att hantera det. Inte delegera uppgiften till specifik person.</sub>
+
+## R8. Databas
+<sub>**Sannolikhet**: 2</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 10</sub>
+
+<sub>**Beskrivning**: Databasintegration genom Docker fungerar inte.
+<br/>**Bevakningsstrategi**: Vi sätter upp produktionsmiljön med Docker även som utvecklingsmiljö och testar tidigt.
+<br/>**Konsekvensstrategi**: Vi kan titta på att ha databasen i samma Dockercontainer som servern istället för i en separat container.
+<br/>**Sannolikhetsstrategi**: Vi sätter upp produktionsmiljön med Docker även som utvecklingsmiljö och testar tidigt. Vi tar hjälp av utomstpende vid problem.</sub>
+
+## R9. Websocket
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 15</sub>
+
+<sub>**Beskrivning**: Svårt att få en fungerande Websocket-kommunikation mellan klient och server..
+<br/>**Bevakningsstrategi**: Vi får upp websocketen innan Elaboration-fasen är slut.
+<br/>**Konsekvensstrategi**: Vi kan titta på olika alternativa Websocket-lösnigar om det inte fungerar med den första vi försöker oss på.
+<br/>**Sannolikhetsstrategi**: Ta tag i problemet tidigt. Delegera till dem som har eftarenhet av Websockets. Ge oss själva tid att prova olika lösningar.</sub>
