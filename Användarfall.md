@@ -14,7 +14,7 @@
 
 # UC2 Ändra status på ärende
 ## Förutsättningar
-Användaren är autentiserad ex. UC1
+<sub>Användaren är autentiserad ex. UC1</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
@@ -35,7 +35,7 @@ Användaren är autentiserad ex. UC1
 
 # UC3 Skicka meddelande till ärende
 ## Förutsättningar
-Användaren är autentiserad ex. UC1
+<sub>Användaren är autentiserad ex. UC1</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill skicka ett meddelande till avsändaren av ett ärende</sub><br>
@@ -49,7 +49,7 @@ Användaren är autentiserad ex. UC1
 
 # UC4 Lägga till registrerad avsändare
 ## Förutsättningar
-Användaren är autentiserad ex. UC1
+<sub>Användaren är autentiserad ex. UC1</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare lägga till en registrerad avsändare</sub><br>
