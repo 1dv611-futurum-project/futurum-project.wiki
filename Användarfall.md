@@ -28,7 +28,7 @@
 
 # UC3 Ändra status på ärende
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC1</sub>
+<sub>Användaren är autentiserad ex. UC1</sub><br>
 <sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
 
 ## Huvudscenario
@@ -50,7 +50,7 @@
 
 # UC4 Skicka meddelande till ärende
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC1</sub>
+<sub>Användaren är autentiserad ex. UC1</sub><br>
 <sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
 
 ## Huvudscenario
