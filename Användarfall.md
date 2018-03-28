@@ -47,7 +47,7 @@ Användaren är autentiserad ex. UC1
 <sub>4a. Meddelandet kunde inte skickas</sub><br>
 * <sub>I. Systemet visar ett felmeddelande/sub><br>
 
-# UC4 Lägga till registrerade avsändare
+# UC4 Lägga till registrerad avsändare
 ## Förutsättningar
 Användaren är autentiserad ex. UC1
 
