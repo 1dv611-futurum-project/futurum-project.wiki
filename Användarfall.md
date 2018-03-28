@@ -11,3 +11,18 @@
 * <sub>I. IMAP dirigerar tillbaks användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
+
+# UC2 Ändra status på ärende
+## Huvudscenario
+ <sub>1. Börjar när en användare ändra status på ett ärende</sub><br>
+ <sub>2. Systemet frågar om status på ärende</sub><br>
+ <sub>3. Användare väljer uppdaterad status på ärende</sub><br>
+ <sub>4. Systemet visar en popup-ruta och frågar om användaren vill skicka ärendeuppdateringen till avsändaren</sub><br>
+ <sub>5. Användaren väljer att skicka statusuppdateringen till avsändaren</sub><br>
+ <sub>6. Systemet stänger popup-rutan och visar ett meddelande om att statusuppdateringen skickats</sub><br>
+ <sub>7. Systemet uppdaterar status på ärendet</sub>
+
+## Alternativa scenarion
+<sub>5a. Användaren väljer att inte skicka statusuppdateringen till avsändaren</sub><br>
+* <sub>I. Systemet stänger popup-rutan</sub><br>
+* <sub>II. Systemet uppdaterar status på ärendet</sub>
