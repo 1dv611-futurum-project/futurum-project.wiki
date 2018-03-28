@@ -15,8 +15,8 @@
 # UC2 Ändra status på ärende
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
- <sub>2. Systemet frågar om status på ärende</sub><br>
- <sub>3. Användare väljer uppdaterad status på ärende</sub><br>
+ <sub>2. Systemet frågar om status på ärende/ärenden</sub><br>
+ <sub>3. Användare väljer att uppdatera status på ett ärende</sub><br>
  <sub>4. Systemet visar en popup-ruta och frågar om användaren vill skicka ärendeuppdateringen till avsändaren</sub><br>
  <sub>5. Användaren väljer att skicka statusuppdateringen till avsändaren</sub><br>
  <sub>6. Systemet stänger popup-rutan och visar ett meddelande om att statusuppdateringen skickats</sub><br>
