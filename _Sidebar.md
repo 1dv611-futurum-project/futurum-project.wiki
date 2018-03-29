@@ -38,6 +38,6 @@
 <sub>**Mötesanteckningar**</sub><br>
 <sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
 <sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
-<sub>[**Kundmöte 22/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundmote-22-mars)</sub>
+<sub>[**Kundmöte 22/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundmote-22-mars)</sub><br>
 <sub>[**Kundmöte 28/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundm%C3%B6te-28-mars)</sub>
 <br>
