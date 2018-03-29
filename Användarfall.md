@@ -61,4 +61,4 @@
 
 ## Alternativa scenarion
 <sub>4a. Meddelandet kunde inte skickas</sub><br>
-* <sub>I. Systemet visar ett felmeddelande/sub>
+* <sub>I. Systemet visar ett felmeddelande</sub>
