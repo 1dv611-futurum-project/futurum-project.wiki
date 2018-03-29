@@ -10,9 +10,10 @@
 
 <sub>**Sprint Backlogs**</sub><br>
 <sub>[**Iteration 0**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230)</sub><br>
-<sub>[**Iteration 1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1)<sub><br>
+<sub>[**Iteration 1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1)<sub>
 <br>
-<sub>[**Iteration 2**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2)<sub><br>
+<sub>[**Iteration 2**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2)<sub>
+<br>
 
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testplan)</sub><br>
