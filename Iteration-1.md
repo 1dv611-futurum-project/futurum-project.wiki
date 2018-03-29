@@ -2,7 +2,17 @@
 
 ## Innan iterationen
 ### Föregående iteration
-Föregående iteration var en uppstartsiteration och därför något kortare och mindre specifik. Ingen burndown-chart har därmed upprättats. Det är en förhoppning att upprätta en sådan efter denna iteration.
+Föregående iteration var en uppstartsiteration och därför något kortare och mindre specifik. Vi kom igång bra i kommunikationen och bokade samt hade möte med kund.
+
+### Faktiskt arbetad tid under föregående iteration
+För en nedbruten genomgång av den faktiskt arbetade tiden i föregående iteration, se Iterationsrapport 0. Inför den här iterationen har vi gått över till att tidsrapportera med Toggle, och hädanefter kommer arbetad tid presenteras genom en Toggle-rapport.
+
+### Totalt arbetad tid i projektet
+
+|<sub>Iteration</sub>|<sub>Miranda</sub>|<sub>Johan</sub>|<sub>Jesper</sub>|<sub>Molly</sub>|<sub>Totalt</sub>|
+|----|----|-----|------------|----------|----|
+|<sub>0</sub>|<sub>10.5</sub>|<sub>10.5</sub>|<sub>11</sub>|<sub>14.5</sub>|<sub>46.5</sub>|
+|<sub>Total tid</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>46.5</sub>|
 
 ### Tidsuppskattad sprint backlog för denna iteration
 [Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+1%22+) som planerats för denna iteration med tidsuppskattningar finns som issues.
@@ -47,31 +57,3 @@ R7. Problem med email-API:t.
 * Komma igång snabbt med de svårare delarna av projektet för att minska risken för tidsbrist.
 * Ta hjälp av externa resurser för att sätta upp en bra utvecklingsmiljö med Docker.
 * Ägna veckan åt att bli bekväm med email-API:t.
-
-## Efter iterationen
-
-### Nya risker som uppstått under iterationen
-
-### Tidrapportering av faktiskt arbetad tid
-**Johan**
-
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
-|----|-----|------------|----------|-----|-----|
-
-**Molly**
-
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
-|----|-----|------------|----------|-----|-----|
-
-**Miranda**
-
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk Tid(h)</sub>|
-|----|-----|------------|----------|-----|-----|
-
-**Jesper**
-
-|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Jag vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Faktisk tid Tid(h)</sub>|
-|----|-----|------------|----------|-----|-----|
-
-
-### Sammanfattning av iterationen
