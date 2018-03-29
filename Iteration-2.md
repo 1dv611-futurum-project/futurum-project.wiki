@@ -5,6 +5,9 @@
 ### Föregående iteration
 Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Vi har börjat titta på hur vi ska lösa de största tekniska riskerna. Vi har fått upp en gemensam utvecklingsmiljö med Docker, samt har satt upp en bare-bone boilerplate för både express-servern och React-klienten. Vi har ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling. Detta betyder att vi har åstadkommit vad vi ville göra under iterationen och känner oss redo att gå vidare in i nästa iteration.
 
+### Faktiskt arbetad tid under föregående iteration
+[Länk till toggle-rapport som den ser ut på söndag]
+
 ### Tidsuppskattad sprint backlog för denna iteration
 [Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.
 
@@ -23,26 +26,15 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 | | | | |<sub>Total tid i iterationen:</sub>| 80.5| |
 
 ### Mål med iterationen
+Vi vill bli klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi vill vara säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna. Vi vill bli bekväma med Typescript.
 
-
-#### Risker som ska hanteras
-R2. Oengagerad kund.  
-R3. Tidsbrist.  
-R5. Dålig gruppkommunikation.  
-R6. Docker.  
+#### Risker som ska hanteras 
+R5. Dålig gruppkommunikation.   
 R7. Problem med email-API:t.  
+R8. Databas.
 
 #### Uppgifter för att hantera riskerna
 * Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
-* Komma igång snabbt med de svårare delarna av projektet för att minska risken för tidsbrist.
-* Ta hjälp av externa resurser för att sätta upp en bra utvecklingsmiljö med Docker.
-* Ägna veckan åt att bli bekväm med email-API:t.
-
-## Efter iterationen
-
-### Nya risker som uppstått under iterationen
-
-### Tidrapportering av faktiskt arbetad tid
-
-
-### Sammanfattning av iterationen
+* Få upp ett skelett till en fungerande klientapplikation.
+* Få upp en integration mot email-servern.
+* Få upp en integration med databasen.
