@@ -29,7 +29,7 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Få upp ett skelett av React-sidorna</sub>|<sub>Vi kan visa upp en prototyp av systemet</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
 |<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Få igång serverns och databasens kommunikation</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Johan</sub>| 
 |<sub>Applikation</sub>|<sub>13, 14, 18</sub>|<sub>Få igång Imap-integrationen</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Molly</sub>| 
-|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom dokumentation med avseende på detta dokument: https://docs.google.com/document/d/17VSkMh0qtJXRLYmKUrHXy33qiVWww5ud1nT1suggTlk/edit</sub>|<sub>Vi kan lämna in Inception-dokumentationen</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Alla</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom dokumentation med avseende på detta dokument: [Referentgranskning](https://docs.google.com/document/d/17VSkMh0qtJXRLYmKUrHXy33qiVWww5ud1nT1suggTlk/edit)</sub>|<sub>Vi kan lämna in Inception-dokumentationen</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 3</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
 | | | | |<sub>Total tid i iterationen:</sub>| 80.5| |
 
