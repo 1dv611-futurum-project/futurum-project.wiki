@@ -19,7 +19,7 @@ Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur kl
 ### Tidsuppskattad sprint backlog för denna iteration
 [Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.
 
-Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.
+Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar. Tiduppskattningen är mer generell än förra veckan eftersom den specifika tidsuppskattningen tar alldeles för lång tid i anspråk i ett gruppprojekt där vi inte vet exakt vem som kommer att utföra vilka uppgifter eller hur vi kommer att bryta ner de uppgifter som behöver utföras.
  
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
