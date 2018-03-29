@@ -13,7 +13,6 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi bekräftar att vi är på rätt spår</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
-
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans</sub>|<sub>-</sub>|<sub>16</sub>|<sub>Alla</sub>| 
 |<sub>Applikation</sub>|<sub>13, 19</sub>|<sub>Få upp React med React Router</sub>|<sub>Vi kan sköta navigering på klienten</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper</sub>| 
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Få upp ett skelett av React-sidorna</sub>|<sub>Vi kan visa upp en prototyp av systemet</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
