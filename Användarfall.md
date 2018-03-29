@@ -44,6 +44,7 @@
 <sub>5a. Användaren väljer att inte skicka statusuppdateringen till avsändaren</sub><br>
 * <sub>I. Systemet stänger popup-rutan</sub><br>
 * <sub>II. Systemet uppdaterar status på ärendet</sub>
+
 <sub>6a. Meddelandet kunde inte skickas</sub><br>
 * <sub>I. Systemet stänger popup-rutan och visar ett felmeddelande</sub><br>
 * <sub>II. Systemet uppdaterar inte status på ärendet</sub>
