@@ -17,10 +17,10 @@
 #### MILESTONE 2. Project Approval - Inception (Big technical hurdles gone)
 <sub>**Deadline: 8 April**</sub>
 
-<sub>**Mål med milestone:** Mail tas emot på Zoho, servern notifieras, klienten-skelett finns.</sub>
+<sub>**Mål med milestone:** Mail tas emot på mailserver, vår server notifieras, klienten-skelett finns.</sub>
 
 <sub>**Inom gruppen:**  </sub>   
-<sub> * Sätta upp vår server med Imap-connection till Zoho</sub>  
+<sub> * Sätta upp vår server med Imap-connection till futurum-mailen</sub>  
 <sub> * Komma åt inkorgen på support@futurum.digital från vår server</sub>  
 <sub> * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital</sub>  
 <sub> * Skelett för React-klienten färdigt med en fungerande React-router och placeholders för relevanta sidor.</sub>  
@@ -30,8 +30,6 @@
 
 <sub>**Mot universitetet:**  </sub>   
 <sub> * Skicka in material till referentgrupp</sub>  
-<sub> * Granska referentgrupps material</sub>  
-<sub> * Förbered 10 minuters presentation av projektet</sub>  
 
 #### MILESTONE 3. Project Phase - Elaboration (Skeleton) 
 <sub>**Deadline: 18 april**</sub>
@@ -45,6 +43,10 @@
 
 <sub>**Mot kunden:**  </sub>  
 <sub> * Del-leverans av systemet, bekräfta att vi är på rätt spår</sub>  
+
+<sub>**Mot universitetet:**</sub>  
+<sub> * Granska referentgrupps material</sub>  
+<sub> * Förbered 10 minuters presentation av projektet</sub>  
 
 #### MILESTONE 4. Project Phase - Elaboration (Expanded functionality)
 <sub>**Deadline: 29 April**</sub>
