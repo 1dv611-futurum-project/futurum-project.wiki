@@ -10,7 +10,7 @@ Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur kl
 
 Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.
 
-Övergripande uppskattad tidsplan:
+Övergripande uppskattad tidsplan:  
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
 |<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi bekräftar att vi är på rätt spår</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
