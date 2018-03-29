@@ -1,0 +1,49 @@
+# Iteration 2
+
+## Innan iterationen
+
+### Föregående iteration
+Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Vi har börjat titta på hur vi ska lösa de största tekniska riskerna. Vi har fått upp en gemensam utvecklingsmiljö med Docker, samt har satt upp en bare-bone boilerplate för både express-servern och React-klienten. Vi har ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling. Detta betyder att vi har åstadkommit vad vi ville göra under iterationen och känner oss redo att gå vidare in i nästa iteration.
+
+### Tidsuppskattad sprint backlog för denna iteration
+[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.
+
+Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.
+
+Övergripande uppskattad tidsplan:
+|<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
+|----|-----|------------|----------|-----|-----|-----|
+|<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi bekräftar att vi är på rätt spår</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
+|<sub>Möte</sub>|<sub>Alla</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans</sub>|<sub>-</sub>|<sub>16</sub>|<sub>Alla</sub>| 
+|<sub>Applikation</sub>|<sub>13, 19</sub>|<sub>Få upp React med React Router</sub>|<sub>Vi kan sköta navigering på klienten</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper</sub>| 
+|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Få upp ett skelett av React-sidorna</sub>|<sub>Vi kan visa upp en prototyp av systemet</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Få igång serverns och databasens kommunikation</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Johan</sub>| 
+|<sub>Applikation</sub>|<sub>13, 14, 18</sub>|<sub>Få igång Imap-integrationen</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Molly</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom dokumentation med avseende på detta dokument: https://docs.google.com/document/d/17VSkMh0qtJXRLYmKUrHXy33qiVWww5ud1nT1suggTlk/edit</sub>|<sub>Vi kan lämna in Inception-dokumentationen</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Alla</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 3</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
+| | | | |<sub>Total tid i iterationen:</sub>| 80.5| |
+
+### Mål med iterationen
+
+
+#### Risker som ska hanteras
+R2. Oengagerad kund.  
+R3. Tidsbrist.  
+R5. Dålig gruppkommunikation.  
+R6. Docker.  
+R7. Problem med email-API:t.  
+
+#### Uppgifter för att hantera riskerna
+* Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
+* Komma igång snabbt med de svårare delarna av projektet för att minska risken för tidsbrist.
+* Ta hjälp av externa resurser för att sätta upp en bra utvecklingsmiljö med Docker.
+* Ägna veckan åt att bli bekväm med email-API:t.
+
+## Efter iterationen
+
+### Nya risker som uppstått under iterationen
+
+### Tidrapportering av faktiskt arbetad tid
+
+
+### Sammanfattning av iterationen
