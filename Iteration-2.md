@@ -8,6 +8,14 @@ Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur kl
 ### Faktiskt arbetad tid under föregående iteration
 [Länk till toggle-rapport som den ser ut på söndag]
 
+### Totalt arbetad tid i projektet
+
+|<sub>Iteration</sub>|<sub>Miranda</sub>|<sub>Johan</sub>|<sub>Jesper</sub>|<sub>Molly</sub>|<sub>Totalt</sub>|
+|----|----|-----|------------|----------|----|
+|<sub>0</sub>|<sub>10.5</sub>|<sub>10.5</sub>|<sub>11</sub>|<sub>14.5</sub>|<sub>46.5</sub>|
+|<sub>1</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
+|<sub>Total tid</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>46.5</sub>|
+
 ### Tidsuppskattad sprint backlog för denna iteration
 [Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.
 
