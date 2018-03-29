@@ -1,5 +1,3 @@
-## Mirandas anteckningar
-
 ### Generellt
 * **Använd IMAP för att prata med inkorgen, ej Zohos api**
 * Använd något slags OAuth system som begränsar användare av applikationen, OAuth mot Google-konton
