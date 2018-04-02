@@ -17,7 +17,6 @@
 
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)</sub><br>
-<sub>[**Testplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)</sub><br>
 <sub>[**Testrapporter**]()</sub>
 
 <sub>**Applikation**</sub><br>
