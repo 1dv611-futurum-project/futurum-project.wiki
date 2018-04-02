@@ -6,7 +6,7 @@
 Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Vi har börjat titta på hur vi ska lösa de största tekniska riskerna. Vi har fått upp en gemensam utvecklingsmiljö med Docker, samt har satt upp en bare-bone boilerplate för både express-servern och React-klienten. Vi har ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling. Detta betyder att vi har åstadkommit vad vi ville göra under iterationen och känner oss redo att gå vidare in i nästa iteration.
 
 ### Faktiskt arbetad tid under föregående iteration
-[Toggle-rapport Iteration 1](reports/toggl_iteration_1)
+[Toggle-rapport Iteration 1](reports/toggl_iteration_1.pdf)
 
 ### Totalt arbetad tid i projektet
 
