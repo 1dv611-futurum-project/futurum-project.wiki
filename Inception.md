@@ -8,12 +8,12 @@
 ***Presentationsupplägg***
 * Gå igenom vision
    * Kort beskrivning av futurum
-* presentera arbetssätt
+* Presentera arbetssätt
 * Visa prototyper för arkitektur
 * Gå igenom risker
-   * kopplat mot krav
-   * kopplat mot kundnytta
-   * prioritetlista
+   * Kopplat mot krav
+   * Kopplat mot kundnytta
+   * Prioritetlista
 * Test?
 
 ***Fundeingar***
