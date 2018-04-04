@@ -11,6 +11,9 @@
 * presentera arbetssätt
 * Visa prototyper för arkitektur
 * Gå igenom risker
+   * kopplat mot krav
+   * kopplat mot kundnytta
+   * prioritetlista
 * Test?
 
 ***Fundeingar***
