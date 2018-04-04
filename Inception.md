@@ -11,3 +11,7 @@
 * presentera arbetssätt
 * Visa prototyper för arkitektur
 * Gå igenom risker
+* Test?
+
+***Fundeingar***
+* Vem håller i presentationen?
