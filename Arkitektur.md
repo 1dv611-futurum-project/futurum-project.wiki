@@ -9,8 +9,3 @@ Första klass mockup, [kommentera](https://go.gliffy.com/go/share/slhwa5vns09dme
 ![Klass mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
 
 
-
-
-## Arkitektur för Node server
-
-## Arkitektur för React klient
