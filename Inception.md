@@ -7,6 +7,7 @@
 
 ***Presentationsupplägg***
 * Gå igenom vision
+   * projektplan
    * Kort beskrivning av futurum
 * Presentera arbetssätt
 * Visa prototyper för arkitektur
