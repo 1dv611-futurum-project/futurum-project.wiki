@@ -15,7 +15,7 @@
    * Kopplat mot krav
    * Kopplat mot kundnytta
    * Prioritetlista
-* Test?
+* Om tid gå igenom testspec
 
 ***Fundeingar***
 * Johan och Jesper Team-J&J
