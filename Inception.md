@@ -18,4 +18,4 @@
 * Test?
 
 ***Fundeingar***
-* Vem håller i presentationen?
+* Johan och Jesper
