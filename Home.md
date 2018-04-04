@@ -20,3 +20,7 @@ Program WP Linneaus University
 Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här återfinns all dokumentation och möjligheter att följa projektförloppet. I menyn till höger hittas all relevant information.
 
 ----------------------------
+
+### Inception
+
+----------------------------
