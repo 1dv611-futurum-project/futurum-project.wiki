@@ -14,6 +14,8 @@
 <br>
 <sub>[**Iteration 2**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2)</sub>
 <br>
+<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception)</sub>
+<br>
 
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)</sub><br>
