@@ -27,7 +27,10 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [**Projektplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Projektplan)<br>
 [**Milestones**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>
 [**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)<br>
-[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)
+[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)<br>
+[**Kravspecification**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)<br>
+[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)<br>
+[**Design-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)
 
 
 ----------------------------
