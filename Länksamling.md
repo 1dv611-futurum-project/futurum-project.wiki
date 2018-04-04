@@ -29,6 +29,8 @@
 
 [Gliffy diagram tool](http://www.gliffy.com)
 
+[Referentgranskning](https://docs.google.com/document/d/17VSkMh0qtJXRLYmKUrHXy33qiVWww5ud1nT1suggTlk/edit)
+
 ## Implementationslänkar
 
 [React med ES6 DOCS](https://reactjs.org/docs/react-without-es6.html)
