@@ -23,4 +23,11 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 
 ### Inception
 
+[**Vision**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Vision)
+[**Projektplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Projektplan)
+[**Milestones**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)
+[**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)
+[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)
+
+
 ----------------------------
