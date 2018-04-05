@@ -18,6 +18,9 @@
 
 ## Risk
 
+<sub>För tabellen:</sub><br>
+|<sub>R1</sub>|<sub>[Risknamn](#)</sub>|<sub>Riskbeskrivning</sub>|<sub>Ej hanterad</sub>|<sub>0</sub>|<sub>-</sub>|
+
 ## R1. Risknamn
 <sub>**Sannolikhet**: (1-5)</sub> | <sub>**Konsekvens**: (1-5)</sub> | <sub>**Prioritet**: (S * K)</sub>
 
