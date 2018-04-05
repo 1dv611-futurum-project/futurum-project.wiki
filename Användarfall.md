@@ -67,8 +67,8 @@
 * <sub>I. Systemet visar ett felmeddelande/sub><br>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-* #17
-* #20
+* <sub> #17</sub>
+* <sub> #18</sub>
 
 # UC4 Ändra status på ärende
 ## Förutsättningar
@@ -95,8 +95,8 @@
 * <sub>II. Systemet uppdaterar inte status på ärendet</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-* #15
-* #19
+* <sub> #15</sub>
+* <sub> #19</sub>
 
 # UC5 Skicka meddelande till ärende
 ## Förutsättningar
@@ -115,5 +115,5 @@
 * <sub>I. Systemet visar ett felmeddelande</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-* #16
-* #18
+* <sub> #16</sub>
+* <sub> #18</sub>
