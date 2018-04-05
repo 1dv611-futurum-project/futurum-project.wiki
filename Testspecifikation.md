@@ -1,5 +1,5 @@
 ### Syfte och målsättning
-<sub>Det slutgiltiga målet med testningen är att vara säkra på att applikationen som levereras i första hand har en fungerande grundfunktionalitet. Prioritering kommer främst att ligga på att leverera den basfunktionalitet som har efterfrågats av kund. Meningen är att testprocessen ska säkerställa att systemet lever upp till de förväntade kraven. Den basfunktionalitet som har efterfrågats av kund är att applikationen ska kunna hantera inkommande mail, att den ska kunna spara mailen på ett korrekt sätt i databasen, och även kommunicera via en websocket till klienten som sedan renderar ut inkomna meddelanden som ärenden.</sub>
+<sub>Syftet med testningen är att kunna säkerställa kvalitén kontinuerligt under utvecklingens gång på den applikation som i slutskedet ska levereras till kund. Det slutgiltiga målet är i sin tur att få bekräftat att det som levereras har en fungerande grundfunktionalitet. Prioritering kommer främst att ligga på att leverera de [funktionella krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation#funktionella-krav-f%C3%B6lj-processen-h%C3%A4r) som har efterfrågats av kund.  Testningen kommer också delvis att rikta sig mot de [kvalitetskrav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation#kvalitetskrav-f%C3%B6lj-processen-h%C3%A4r) som finns. Det här gäller endast kvalitetskraven gällande säkerhet, användarvänlighet, webbstandarder och svarstid. Testprocessen ska med andra ord se till så att systemet lever upp till de förväntade kraven.</sub>
 
 ### Verktyg
 <sub>För att genomföra olika tester kommer vi att använda oss av följande verktyg:</sub>
@@ -7,13 +7,13 @@
 * <sub>**Mocha, Chai och Karma**, för att kunna testa specifika funktioner eller block av kod. För att kunna köra testerna behöver man gå in i en specific Docker container och där i köra `npm run test`.</sub>
 
 ### Strategi
-<sub>Automatiska tester kommer att användas för att testa basfunktionaliteten beskriven i målsättningen för systemet. Dessa tester kan ses som unit tests och kan testa både mindre, isolerade funktioner eller hela klasser. De automatiserade testerna bör köras varje gång server- eller klientapplikationen startas.</sub>
+<sub>Automatiska tester kommer att användas för att testa de funktionella kraven som beskrivs i kravspecifikationen. Dessa tester kan ses som unit tests och kan testa både mindre, isolerade funktioner eller hela klasser. De automatiserade testerna bör köras varje gång server- eller klientapplikationen startas.</sub>
 
 <sub>Manuella tester genomförs löpande under arbetets gång inom gruppen. Varje gång ny funktionalitet läggs till testas denna först manuellt kontinuerligt under utvecklingens gång innan den anses vara helt färdigställd. Flertalet manuella tester kommer även att behöva genomföras för att kunna simulera att mail inkommer till applikationen.</sub>
 
-<sub>User interface tester genomförs också löpande under utveckling av klienten för att säkerställa att användargränssnittet håller sig tydligt och användarvänligt i enlighet med de kvalitetskrav som har satts upp.</sub>
+<sub>Även user interface tester genomförs löpande under utveckling av klienten för att säkerställa att användargränssnittet är tydligt och användarvänligt i enlighet med de kvalitetskrav som har satts upp.</sub>
 
-<sub>Ett begränsat antal användartester kommer att genomföras av kund för att få feedback av de tilltänkta slutanvändarna av systemet. Dessa användartester kommer endast att genomföras vid varje delleverans till kund, och genomförs i den mängd som kunden önskar och hinner med. Resultat från användartester bör prioriteras då de kommer direkt från slutanvändaren.</sub>
+<sub>Ett begränsat antal explorativa användartester kommer att genomföras av kund för att få feedback av de tilltänkta slutanvändarna av systemet. Dessa användartester kommer endast att genomföras vid varje delleverans till kund, och genomförs i den mängd som kunden önskar och hinner med. Resultat från användartester bör prioriteras då de kommer direkt från slutanvändaren.</sub>
 
 
 ### Ansvarsfördelning
