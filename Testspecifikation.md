@@ -59,17 +59,6 @@
 
 ## Testfall - Server
 
-#### Testfall N - Testnamn
-<sub>**Krav som testas**: K1</sub><br>
-<sub>**Förkrav**: (ev)</sub><br>
-<sub>**Indata**: Vilken indata skall användas?</sub><br>
-<sub>**Utdata**: Vilken utdata förväntas?</sub><br>
-<sub>**Kontroll av efterkrav**: (ev)</sub><br>
-<sub>**Genomförande**:</sub><br>
-<sub>1. Först en sak.</sub><br>
-<sub>2. Sen en annan.</sub><br><br>
-
-
 ### Manuella tester
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
 <sub>**Krav som testas**: #8, #13-#21</sub><br>
