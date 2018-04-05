@@ -1,6 +1,6 @@
 # Futurum
 
-|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prioritet</sub>|<sub>[Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub>|
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prio</sub>|<sub>[Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub>|
 |----|-----------|-----------|-----------|--|--:|
 |<sub>R2</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Hanteras löpande</sub>|<sub>6</sub>|<sub>Alla</sub>|
 |<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Hanteras löpande</sub>|<sub>4</sub>|<sub>Alla</sub>|
