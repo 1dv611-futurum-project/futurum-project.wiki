@@ -12,7 +12,7 @@
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
-<sub>5a. Användaren blir inte autentiserad</sub><br>
+<sub>5b. Användaren blir inte autentiserad</sub><br>
 * <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
