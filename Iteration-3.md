@@ -3,11 +3,11 @@
 ## Innan iterationen
 
 ### Föregående iteration
-Vi har blivit klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi har blivit säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna, vilket i detta fall betyder att vi fått Docker att fungera för samtliga gruppmedlemmar, har fått igång uppkopplingen mot kundens mail, och fått upp ett skelett till React-applikationen. Vi har blivit mer bekväma med Typescript. Vi har också kommit igång med tester och testrapporter. Johan har haft stora problem med Docker och köpt tre nya datorer, så av nödvändighet har han gjort färre timmar den här iteration medan Molly har gjort fler. Detta planeras att utjämna sig under kommande iterationer.
+<sub>Vi har blivit klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi har blivit säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna, vilket i detta fall betyder att vi fått Docker att fungera för samtliga gruppmedlemmar, har fått igång uppkopplingen mot kundens mail, och fått upp ett skelett till React-applikationen. Vi har blivit mer bekväma med Typescript. Vi har också kommit igång med tester och testrapporter. Johan har haft stora problem med Docker och köpt tre nya datorer, så av nödvändighet har han gjort färre timmar den här iteration medan Molly har gjort fler. Detta planeras att utjämna sig under kommande iterationer.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-Uppdateras söndag den 8/4 när iterationen är över:  
-[Toggle-rapport Iteration 2](reports/toggl_iteration_2.pdf)
+<sub>Uppdateras söndag den 8/4 när iterationen är över:  
+[Toggle-rapport Iteration 2](reports/toggl_iteration_2.pdf)</sub>
 
 ### Totalt arbetad tid i projektet
 
@@ -19,9 +19,9 @@ Uppdateras söndag den 8/4 när iterationen är över:
 |<sub>Total tid</sub>|<sub>32.5</sub>|<sub>27</sub>|<sub>30.5</sub>|<sub>39.5</sub>|<sub>129.5</sub>|
 
 ### Tidsuppskattad sprint backlog för denna iteration
-[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+3%22+) som planerats för denna iteration finns som issues.
+<sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+3%22+) som planerats för denna iteration finns som issues.</sub>
 
-Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar. Tiduppskattningen äfortsätter på förra veckans spår efter att ha bekräftat med handledaren att vara av det mer generella slaget, eftersom den specifika tidsuppskattningen tar alldeles för lång tid i anspråk i ett gruppprojekt där vi inte vet exakt vem som kommer att utföra vilka uppgifter eller hur vi kommer att bryta ner de uppgifter som behöver utföras.
+<sub>Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar. Tiduppskattningen fortsätter på förra veckans spår efter att ha bekräftat med handledaren att vara av det mer generella slaget, eftersom den specifika tidsuppskattningen tar alldeles för lång tid i anspråk i ett grupprojekt där vi inte vet exakt vem som kommer att utföra vilka uppgifter eller hur vi kommer att bryta ner de uppgifter som behöver utföras.</sub>
  
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
@@ -38,19 +38,19 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 | | | | |<sub>Total tid i iterationen:</sub>| 82.5| |
 
 ### Mål med iterationen
-Målet med iterationen är att utforska de sista tekniska riskerna i form av Databasen och Websocketen. Förhoppningen är att vi efter iterationen ska ha en färdig prototyp av systemet att produktionspacketera i Docker och del-leverera till kunden. Resterande veckor under Elaboration kan då ägnas åt att lägga till saknade funktioner kring den teknik vi redan har, medan det tidigt satta målet att ha undanröjt de tekniska riskerna ger oss gott om tid att lösa eventuella problem som kan (kommer?) uppstå. Vi vill fortsätta med testning samt få upp vår Oauth-autentiering mot användaren så att kunden tydligt kan se att systemet kommer att vara säkert. 
+<sub>Målet med iterationen är att utforska de sista tekniska riskerna i form av Databasen och Websocketen. Förhoppningen är att vi efter iterationen ska ha en färdig prototyp av systemet att produktionspacketera i Docker och del-leverera till kunden. Resterande veckor under Elaboration kan då ägnas åt att lägga till saknade funktioner kring den teknik vi redan har, medan det tidigt satta målet att ha undanröjt de tekniska riskerna ger oss gott om tid att lösa eventuella problem som kan (kommer?) uppstå. Vi vill fortsätta med testning samt få upp vår Oauth-autentiering mot användaren så att kunden tydligt kan se att systemet kommer att vara säkert.</sub>
 
 #### Risker som ska hanteras 
-R2. Dåligt kundengagemang.  
+<sub>R2. Dåligt kundengagemang.  
 R3. Tidsbrist.  
 R5. Dålig gruppkommunikation.      
-R8. Databas.    
-R9. Websocket.     
+R8. Databasproblem.    
+R9. Websocket.  </sub>   
 
 #### Uppgifter för att hantera riskerna
-* Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
-* Få färdigt skelettet till en fungerande klientapplikation.
-* Få upp en integration mellan klienten och servern genom en websocket.
-* Få upp en integration med databasen.
-* Det tidigt satta målet att ha undanröjt de tekniska riskerna ger oss gott om tid att lösa eventuella problem som kan (kommer?) uppstå, vilket hjälper mot tidsbristen.
-* Att sikta mot tidig delleverans mot kund är också bra för kundengagemanget.
+* <sub>Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.</sub>
+* <sub>Få färdigt skelettet till en fungerande klientapplikation.</sub>
+* <sub>Få upp en integration mellan klienten och servern genom en websocket.</sub>
+* <sub>Få upp en integration med databasen.</sub>
+* <sub>Det tidigt satta målet att ha undanröjt de tekniska riskerna ger oss gott om tid att lösa eventuella problem som kan (kommer?) uppstå, vilket hjälper mot tidsbristen.</sub>
+* <sub>Att sikta mot tidig delleverans mot kund är också bra för kundengagemanget.</sub>
