@@ -3,10 +3,10 @@
 ## Innan iterationen
 
 ### Föregående iteration
-Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Vi har börjat titta på hur vi ska lösa de största tekniska riskerna. Vi har fått upp en gemensam utvecklingsmiljö med Docker, samt har satt upp en bare-bone boilerplate för både express-servern och React-klienten. Vi har ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling. Detta betyder att vi har åstadkommit vad vi ville göra under iterationen och känner oss redo att gå vidare in i nästa iteration.
+<sub>Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Vi har börjat titta på hur vi ska lösa de största tekniska riskerna. Vi har fått upp en gemensam utvecklingsmiljö med Docker, samt har satt upp en bare-bone boilerplate för både express-servern och React-klienten. Vi har ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling. Detta betyder att vi har åstadkommit vad vi ville göra under iterationen och känner oss redo att gå vidare in i nästa iteration.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-[Toggle-rapport Iteration 1](reports/toggl_iteration_1.pdf)
+<sub>[Toggle-rapport Iteration 1](reports/toggl_iteration_1.pdf)</sub>
 
 ### Totalt arbetad tid i projektet
 
@@ -17,9 +17,9 @@ Vi har fått vår vision godkänd av kunden, samt designat en mockup för hur kl
 |<sub>Total tid</sub>|<sub>32.5</sub>|<sub>27</sub>|<sub>30.5</sub>|<sub>39.5</sub>|<sub>129.5</sub>|
 
 ### Tidsuppskattad sprint backlog för denna iteration
-[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.
+<sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+2%22+) som planerats för denna iteration finns som issues.</sub>
 
-Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar. Tiduppskattningen är mer generell än förra veckan eftersom den specifika tidsuppskattningen tar alldeles för lång tid i anspråk i ett gruppprojekt där vi inte vet exakt vem som kommer att utföra vilka uppgifter eller hur vi kommer att bryta ner de uppgifter som behöver utföras.
+<sub>Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar. Tiduppskattningen är mer generell än förra veckan eftersom den specifika tidsuppskattningen tar alldeles för lång tid i anspråk i ett gruppprojekt där vi inte vet exakt vem som kommer att utföra vilka uppgifter eller hur vi kommer att bryta ner de uppgifter som behöver utföras.</sub>
  
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
@@ -34,15 +34,15 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 | | | | |<sub>Total tid i iterationen:</sub>| 80.5| |
 
 ### Mål med iterationen
-Vi vill bli klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi vill vara säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna. Vi vill bli bekväma med Typescript.
+<sub>Vi vill bli klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi vill vara säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna. Vi vill bli bekväma med Typescript.</sub>
 
 #### Risker som ska hanteras 
-R5. Dålig gruppkommunikation.   
-R7. Problem med email-API:t.  
-R8. Databas.
+<sub>R5. Dålig gruppkommunikation.   
+R7. Problem med email-API:t. (risken har efter detta bytt namn till IMAP)<br> 
+R8. Databasproblem.</sub>
 
 #### Uppgifter för att hantera riskerna
-* Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
-* Få upp ett skelett till en fungerande klientapplikation.
-* Få upp en integration mot email-servern.
-* Få upp en integration med databasen.
+* <sub>Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.</sub>
+* <sub>Få upp ett skelett till en fungerande klientapplikation.</sub>
+* <sub>Få upp en integration mot email-servern.</sub>
+* <sub>Få upp en integration med databasen.</sub>
