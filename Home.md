@@ -3,7 +3,7 @@
 **Gruppmedlemmar** <br>
 Jesper Landmér Pedersen (jp222vq), <br>
 Molly Arhammar Andersson (ma222jp),<br>
-Miranda Hammarstedt (mh2223tt),<br>
+Miranda Hammarstedt (mh223tt),<br>
 Johan Söderlund (js223zs)<br>
 
 **Uppdragsgivare**<br>
