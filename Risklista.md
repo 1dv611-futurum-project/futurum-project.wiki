@@ -1,6 +1,6 @@
 # Futurum
 
-|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prioritet</sub>|<sub>Krav</sub>|
+|<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prioritet</sub>|<sub>[Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub>|
 |----|-----------|-----------|-----------|--|--:|
 |<sub>R1</sub>|<sub>[Risknamn](#)</sub>|<sub>Riskbeskrivning</sub>|<sub>Ej hanterad</sub>|<sub>0</sub>|<sub>-</sub>|
 |<sub>R2</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Hanteras löpande</sub>|<sub>6</sub>|<sub>Alla</sub>|
