@@ -17,6 +17,14 @@
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation#Funktionella-krav) som relaterar till detta scenario
+* #13
+* #14
+* #18
+* #19
+* #20
+* #21
+
 # UC2 Lägga till registrerad avsändare
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC1</sub>
