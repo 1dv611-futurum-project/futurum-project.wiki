@@ -19,6 +19,17 @@
 
 <sub>Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.</sub>
 
+## Begränsningar av projektet
+Tekniker som ska användas:
+* NodeJS
+* React
+* Websockets
+* MongoDB
+
+Den färdiga applikationen ska kunna deployas på kontorets Ubuntu 17.10 OS.  
+
+Övriga begränsningar är den tid som finns tillgänglig under resursplan, samt att baskrav ska uppfyllas.
+
 ## Resursplan
 <sub>Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
 Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. </sub>
