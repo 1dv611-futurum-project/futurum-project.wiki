@@ -40,9 +40,6 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 | <sub>22</sub> |<sub>[MILESTONE 6. Final Approval - Transition (Phase 1)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>Slutpresentation av projekt</sub>|<sub>Färdig programvara till kund<br> Tidrapporter</sub>|
 | <sub>23</sub> | <sub>**(End Transition)** <br>[MILESTONE 7. Final Approval - Transition (Phase 2)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
-## Storleksuppskattningar av systemet
-<sub>Grundfunktionaliteten av systemet är uppskattad till [x] use cases.</sub>
-
 ## Kommunikationsplan
 ### Mot kund
 #### Tid
