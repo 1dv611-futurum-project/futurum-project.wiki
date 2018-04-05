@@ -40,7 +40,7 @@
 * <sub>III. Steg 2 i huvudscenario</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-* #7
+<sub>* #7
 * #8
 * #13
 * #14
@@ -51,7 +51,7 @@
 * #19
 * #20
 * #21
-
+</sub>
 # UC3 Lägga till registrerad avsändare
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC2</sub>
