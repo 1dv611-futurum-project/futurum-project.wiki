@@ -20,7 +20,7 @@
 * <sub>[ManageEngine](https://www.manageengine.com/)</sub>
 * <sub>[TeamSupport](https://www.teamsupport.com/)</sub>
 
-<sub>Styrkan hos de konkurrerande systemen är troligtvis en större utvecklings-erfarenhet och en större support- och användarbas. Eftersom vår lösning ska vara specifikt anpassat för Futurum Digital och deras ärendehantering, så ligger styrkan i vårt skräddarsydda program att det fyller de specifika behov som Futurum Digital kräver. Dessutom kan ett så brett utbud av administrationshantering som ex. Zendesk erbjuder framstå rörigt i jämförelse med de behov som Futurum Digital faktiskt behöver.</sub>
+<sub>Styrkan hos de konkurrerande systemen är troligtvis en större utvecklings-erfarenhet och en större support- och användarbas. Eftersom vår lösning ska vara specifikt anpassat för Futurum Digital och deras ärendehantering, så ligger styrkan i vårt skräddarsydda program att det fyller de specifika behov som Futurum Digital kräver. Dessutom kan ett så brett utbud av administrationshantering som till exempel Zendesk erbjuder framstå rörigt i jämförelse med de behov som Futurum Digital faktiskt behöver.</sub>
 
 ## Baskrav
 
@@ -29,3 +29,5 @@
 <sub>3.</sub> <sub> Systemet ska skapa ärenden av inkomna mail från registrerade avsändare</sub><br>
 <sub>4.</sub> <sub> Användare ska kunna hantera, svara och ändra status på ärenden</sub><br>
 <sub>5.</sub> <sub> Systemet ska skicka vidare ärenden till en extern mailserver vid oväntade fel eller oregistrerade avsändare</sub>
+
+<br><sub>_Godkänd av kund 28/3._</sub>
