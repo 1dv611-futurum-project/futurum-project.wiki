@@ -35,6 +35,6 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Workflow-guidelines)<br>
 [Iteration 0](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230) | 
 [Iteration 1](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1) | 
-[Iteration 2](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2)
+[Iteration 2](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2) | [Iteration 3](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-3)
 
 ----------------------------
