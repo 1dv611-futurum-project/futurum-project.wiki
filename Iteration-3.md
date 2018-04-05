@@ -34,7 +34,7 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 3</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Förbered 10 minuters presentation av Inception-fasen.</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>2</sub>|<sub>Johan + Jesper</sub>|
-|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom annan grupps Inception-material och skriv rapport.</sub>|<sub>Vi följer utvecklingprocessen.</sub>||<sub>-</sub>|<sub>2</sub>|<sub>Miranda + Molly</sub>|
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom annan grupps Inception-material och skriv rapport.</sub>|<sub>Vi följer utvecklingprocessen.</sub>|<sub>-</sub>|<sub>2</sub>|<sub>Miranda + Molly</sub>|
 | | | | |<sub>Total tid i iterationen:</sub>| 82.5| |
 
 ### Mål med iterationen
