@@ -46,4 +46,4 @@
 |<sub>#21</sub>|<sub>[Vid oväntade fel ska mail vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/22) </sub>|<sub>nr.5</sub>|<sub>--</sub>|
 
 ### Tester
-<sub>För en lista över systemtester och testfall som testar kraven, se [testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)</sub>
+<sub>För en lista över systemtester och testfall som testar kraven, se [testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>
