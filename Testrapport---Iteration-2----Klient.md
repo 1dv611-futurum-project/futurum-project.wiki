@@ -16,11 +16,11 @@
 <sub>**Tekniker:**  Karma, PhantomJS, Mocha, Chai, Enzyme</sub>  
 <sub>**Paket:**  Components</sub>
 
-|<sub>Testfall</sub>|<sub>Status</sub>|<sub>Kommentar</sub>|
+|<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
 |----|--------|------------|
-|<sub>[header.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/header.test.tsx)</sub>|<sub>Pass</sub>|<sub>--</sub>|
-|<sub>[ticket.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/ticket.test.tsx)</sub>|<sub>Pass</sub>|<sub>--</sub>|
-|<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>Pass</sub>|<sub>--</sub>|
+|<sub>[header.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/header.test.tsx)</sub>|<sub>--</sub>|<sub>Pass</sub>|
+|<sub>[ticket.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/ticket.test.tsx)</sub>|<sub>Pass</sub>|<sub>Pass</sub>|
+|<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>Pass</sub>|<sub>Pass</sub>|
 
 ### Otestade delar av systemet
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
