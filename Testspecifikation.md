@@ -43,7 +43,7 @@
 |<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 4: Hantering av inkommande mail — Funktionellt krav #14, #20, #21
+### Systemtest 4: Inkomna mail — Funktionellt krav #14, #20, #21
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
