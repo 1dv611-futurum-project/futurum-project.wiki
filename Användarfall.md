@@ -1,4 +1,7 @@
 # UC1 Autentisera servern mot mailadressen som ska bevakas
+## Förutsättningar
+<sub>Användaren är autentiserad ex. UC2</sub>
+
 ## Huvudscenario
  <sub>1. Börjar när en användare vill tillåta applikationen åtkomst till mailen</sub><br>
  <sub>2. Systemet frågar om användaren vill tillåta applikationen åtkomst till mailen</sub><br>
@@ -17,17 +20,41 @@
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
-## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation#Funktionella-krav) som relaterar till detta scenario
+# UC2 Autentisera en användare
+## Huvudscenario
+ <sub>1. Börjar när en användare vill komma åt applikationen</sub><br>
+ <sub>2. Systemet frågar om användaren vill autentiera</sub><br>
+ <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
+ <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
+ <sub>5. Google autentiserar användaren och dirigerar tillbaks användaren till systemet</sub>
+
+## Alternativa scenarion
+<sub>2b. Användaren tillåter inte autentiering</sub><br>
+* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+* <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
+* <sub>III. Steg 2 i huvudscenario</sub>
+
+<sub>5b. Användaren blir inte autentiserad</sub><br>
+* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+* <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
+* <sub>III. Steg 2 i huvudscenario</sub>
+
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* #7
+* #8
 * #13
 * #14
+* #15
+* #16
+* #17
 * #18
 * #19
 * #20
 * #21
 
-# UC2 Lägga till registrerad avsändare
+# UC3 Lägga till registrerad avsändare
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC1</sub>
+<sub>Användaren är autentiserad ex. UC2</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare lägga till en registrerad avsändare</sub><br>
@@ -39,10 +66,15 @@
 <sub>4a. Systemet kunde inte registrera avsändaren (adress finns redan, fel format på mailadress, fel format på företagsnamn)</sub><br>
 * <sub>I. Systemet visar ett felmeddelande/sub><br>
 
-# UC3 Ändra status på ärende
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* #17
+* #20
+
+# UC4 Ändra status på ärende
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC1</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
+<sub>Applikationen är tillåten åtkomst ex. UC1</sub><br>
+<sub>Användaren är autentiserad ex. UC2</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC3</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
@@ -62,10 +94,15 @@
 * <sub>I. Systemet stänger popup-rutan och visar ett felmeddelande</sub><br>
 * <sub>II. Systemet uppdaterar inte status på ärendet</sub>
 
-# UC4 Skicka meddelande till ärende
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* #15
+* #19
+
+# UC5 Skicka meddelande till ärende
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC1</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
+<sub>Applikationen är tillåten åtkomst ex. UC1</sub><br>
+<sub>Användaren är autentiserad ex. UC2</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC1</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill skicka ett meddelande till avsändaren av ett ärende</sub><br>
@@ -76,3 +113,7 @@
 ## Alternativa scenarion
 <sub>4a. Meddelandet kunde inte skickas</sub><br>
 * <sub>I. Systemet visar ett felmeddelande</sub>
+
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* #16
+* #18
