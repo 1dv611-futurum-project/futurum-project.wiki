@@ -40,17 +40,17 @@
 * <sub>III. Steg 2 i huvudscenario</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-*<sub> #7</sub>
-*<sub> #8</sub>
-*<sub> #13</sub>
-*<sub> #14</sub>
-*<sub> #15</sub>
-*<sub> #16</sub>
-*<sub> #17</sub>
-*<sub> #18</sub>
-*<sub> #19</sub>
-*<sub> #20</sub>
-*<sub> #21</sub>
+* <sub> #7</sub>
+* <sub> #8</sub>
+* <sub> #13</sub>
+* <sub> #14</sub>
+* <sub> #15</sub>
+* <sub> #16</sub>
+* <sub> #17</sub>
+* <sub> #18</sub>
+* <sub> #19</sub>
+* <sub> #20</sub>
+* <sub> #21</sub>
 
 # UC3 Lägga till registrerad avsändare
 ## Förutsättningar
