@@ -1,10 +1,17 @@
+## Branches
+<sub>Sammanställda riktlinjer för användning av issues i projektet.</sub>
+<br>
+* <sub>All utveckling av klienten sker i `client` branchen. All utveckling av servern sker i `server` branchen.</sub>
+* <sub>Utveckling av specific funktionalitet eller features bryts ut i egna sub-branches. T.ex. uppsättningen av websocket görs i `server-socket` respektive `client-socket` branchen. Generellt arbetar endast en person åt gången i varje branch. När funktionaliteten anses vara färdigställd mergas den sedan in i `client` eller `server` branchen.</sub>
+* <sub>När `client` eller `server` branchen anses vara färdigutvecklad för pågående iteration mergas denna in i `master` branchen.</sub>
+* <sub>Vid slutet av varje iteration görs en release av `master` branchen och taggas med ett versionsnummer. Versionsnumret ska återspegla nuvarande iteration (iteration 2 -> v.0.2). Finns det behov att göra flera releases under samma iteration bygger detta vidare på det ursprungliga versionsnumret (v.0.2.1, v.0.2.2 osv).</sub>
+
+
 ## Issues
-<sub>
-Sammanställda riktlinjer för användning av issues i projektet.
-<br/>
-<br/>— Ett och samma issue kan sträcka sig över flera iterationer, och taggas då med respektive iterationslabel.
-<br/>— Issues ska taggas med prioritet High, Medium eller Low och hanteras därefter.
-<br/>— Prioritetstaggar för ett issue kan uppdateras löpande, både under och mellan olika iterationer.
-<br/>— När ett issue är avslutat så ska prioritetstaggen tas bort för att göra det enklare att filtrera på till exempel brådskande, ej avslutade issues.
-<br/>— Viktigt när man arbetar med ett issue är att man anger issue number i Toggl för att enkelt kunna koppla ihop ärende med arbetad tid.
-</sub>
+<sub>Sammanställda riktlinjer för användning av issues i projektet.</sub>
+<br>
+* <sub>Ett och samma issue kan sträcka sig över flera iterationer, och taggas då med respektive iterationslabel.</sub>
+* <sub>Issues ska taggas med prioritet High, Medium eller Low och hanteras därefter.</sub>
+* <sub>Prioritetstaggar för ett issue kan uppdateras löpande, både under och mellan olika iterationer.</sub>
+* <sub>När ett issue är avslutat så ska prioritetstaggen tas bort för att göra det enklare att filtrera på till exempel brådskande, ej avslutade issues.</sub>
+* <sub>Viktigt när man arbetar med ett issue är att man anger issue number i Toggl för att enkelt kunna koppla ihop ärende med arbetad tid.</sub>
