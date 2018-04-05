@@ -1,4 +1,4 @@
-### Målsättning
+### Syfte och målsättning
 <sub>Det slutgiltiga målet med testningen är att vara säkra på att applikationen som levereras i första hand har en fungerande grundfunktionalitet. Prioritering kommer främst att ligga på att leverera den basfunktionalitet som har efterfrågats av kund. Meningen är att testprocessen ska säkerställa att systemet lever upp till de förväntade kraven. Den basfunktionalitet som har efterfrågats av kund är att applikationen ska kunna hantera inkommande mail, att den ska kunna spara mailen på ett korrekt sätt i databasen, och även kommunicera via en websocket till klienten som sedan renderar ut inkomna meddelanden som ärenden.</sub>
 
 ### Verktyg
