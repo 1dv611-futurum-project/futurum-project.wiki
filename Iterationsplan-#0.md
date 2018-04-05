@@ -7,7 +7,7 @@
 ### Tidsuppskattad sprint backlog för denna iteration
 <sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+0%22+) som planerats för denna iteration med tidsuppskattningar finns som issues.</sub>
 
-<sub>Tid anges här som total tid spenderqad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.</sub>
+<sub>Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.</sub>
 
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Faktisk Tid(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
@@ -43,6 +43,7 @@
 ## Efter iterationen
 
 ### Nya risker som uppstått under iterationen
+—
 
 ### Tidrapportering av faktiskt arbetad tid
 <sub>**Johan**</sub>
@@ -96,4 +97,4 @@
 |||||<sub>Total tid denna iteration:</sub>|<sub>11</sub>|
 
 ### Sammanfattning av iterationen
-<sub>Vi har uppnått de mål vi satte upp för iterationen. Vi har haft ett kundmöte och vet vilket system vi förväntas bygga, vi har en idé om vilka tekniker och vilken arkitektur vi ska använda, vi har påbörjat den dokumentation vi är redo att påbörja, och vi har systematiserat vårt gemensamma arbete mot github.</sub>
+<sub>Vi har uppnått de mål vi satte upp för iterationen. Vi har haft ett kundmöte och vet vilket system vi förväntas bygga, vi har en idé om vilka tekniker och vilken arkitektur vi ska använda, vi har påbörjat den dokumentation vi är redo att påbörja, och vi har systematiserat vårt gemensamma arbete mot Github.</sub>
