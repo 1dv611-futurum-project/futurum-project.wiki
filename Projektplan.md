@@ -14,10 +14,18 @@
 ## Bakgrund till projektets uppkomst
 <sub>Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.</sub>
 
-## Syfte och mål med projektet
+## Syfte med projektet
 <sub>Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.</sub>
 
-<sub>Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.</sub>
+## Mål med projektet
+<sub>Målet med applikationen är att 
+* Ha en nodejs-server som:
+   * Reagerar på mail som skickas till en specifik futurum-adress
+   * Sparar dessa i en databas
+   * Kommunicerar, via en websocket, med en React-app
+* Ha en React-client som
+   * Visar Futurum inkomna ärenden så snart de kommer in
+* Ett mail ska skickas tillbaka ut till kunden när statusen på något av de inkomna ärendena ändras.</sub>
 
 ## Begränsningar av projektet
 Tekniker som ska användas:
