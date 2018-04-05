@@ -1,3 +1,5 @@
+<sub>Följ arbetet med milestones [här](https://github.com/1dv611-futurum-project/futurum-project/milestones)</sub>
+
 #### MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)
 <sub>**Deadline: 1 April**</sub>
 
