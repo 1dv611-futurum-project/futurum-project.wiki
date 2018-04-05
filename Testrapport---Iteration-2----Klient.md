@@ -23,7 +23,7 @@
 |<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>Pass</sub>|<sub>--</sub>|
 
 ### Otestade delar av systemet
-* <sub>Postman eller manuella tester bör användas för att testa de APIet.</sub>  
+* <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
 ### Analys
 <sub>De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Enhetstesterna är till för att skapa en ram och grundstomme för fortsatt utveckling.</sub>
