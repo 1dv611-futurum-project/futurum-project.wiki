@@ -7,7 +7,7 @@
  <sub>2. Systemet frågar om användaren vill tillåta applikationen åtkomst till mailen</sub><br>
  <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
  <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
- <sub>5. Google autentiserar användaren och dirigerar tillbaks användaren till systemet</sub>
+ <sub>5. Google autentierar användaren och dirigerar tillbaks användaren till systemet</sub>
 
 ## Alternativa scenarion
 <sub>2b. Användaren tillåter inte åtkomst</sub><br>
@@ -36,19 +36,19 @@
 # UC2 Autentisera en användare
 ## Huvudscenario
  <sub>1. Börjar när en användare vill komma åt applikationen</sub><br>
- <sub>2. Systemet frågar om användaren vill autentiera</sub><br>
+ <sub>2. Systemet frågar om användaren vill autentisera</sub><br>
  <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
  <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
- <sub>5. Google autentiserar användaren och dirigerar tillbaks användaren till systemet</sub>
+ <sub>5. Google autentierar användaren och dirigerar tillbaka användaren till systemet</sub>
 
 ## Alternativa scenarion
 <sub>2b. Användaren tillåter inte autentiering</sub><br>
-* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
 <sub>5b. Användaren blir inte autentiserad</sub><br>
-* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
@@ -57,7 +57,7 @@
 <sub>Användaren är autentiserad ex. UC2</sub>
 
 ## Huvudscenario
- <sub>1. Börjar när en användare lägga till en registrerad avsändare</sub><br>
+ <sub>1. Börjar när en användare vill lägga till en registrerad avsändare</sub><br>
  <sub>2. Systemet frågar om mailadress och företagsnamn till avsändaren</sub><br>
  <sub>3. Användare förser mailadress och företagsnamn</sub><br>
  <sub>4. Systemet registrerar avsändaren och visar ett meddelande om att avsändaren sparats</sub>
