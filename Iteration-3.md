@@ -41,11 +41,11 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 Målet med iterationen är att utforska de sista tekniska riskerna i form av Databasen och Websocketen. Förhoppningen är att vi efter iterationen ska ha en färdig prototyp av systemet att produktionspacketera i Docker och del-leverera till kunden. Resterande veckor under Elaboration kan då ägnas åt att lägga till saknade funktioner kring den teknik vi redan har, medan det tidigt satta målet att ha undanröjt de tekniska riskerna ger oss gott om tid att lösa eventuella problem som kan (kommer?) uppstå. Vi vill fortsätta med testning samt få upp vår Oauth-autentiering mot användaren så att kunden tydligt kan se att systemet kommer att vara säkert. 
 
 #### Risker som ska hanteras 
-R2. Dåligt kundengagemang.
-R3. Tidsbrist.
-R5. Dålig gruppkommunikation.    
-R8. Databas.  
-R9. Websocket.   
+R2. Dåligt kundengagemang.  
+R3. Tidsbrist.  
+R5. Dålig gruppkommunikation.      
+R8. Databas.    
+R9. Websocket.     
 
 #### Uppgifter för att hantera riskerna
 * Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
