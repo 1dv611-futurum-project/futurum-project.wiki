@@ -3,7 +3,7 @@
 
 _Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar organisationens befintliga system i tekniker liksom utseende. Kunden får det då enkelt att följa utvecklingsprocessen och därmed en möjlighet till kontinuerligt inflytande. Det förenklar även framtida vidareutveckling och integration av systemet._
 
-En layered arkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör subsystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i teamet har vi valt att isolera server från klient i separata dockerkontainrar, där klienten har fullt ansvar det grafiska gränssnittet medans servern sköter autentisering, hantering av inkomna mail och datapersistens. Samverkan mellan dessa två subsystemen sker genom websocket vilket möjliggör att i realtid leverera nyinkomna mail upp till klienten för snabb administration. 
+En layered arkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör subsystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i teamet har vi valt att isolera server från klient i separata dockerkontainrar, där klienten har fullt ansvar för det grafiska gränssnittet medans servern sköter autentisering, hantering av inkomna mail och datapersistens. Samverkan mellan dessa två subsystemen sker genom websocket vilket möjliggör att i realtid leverera nyinkomna mail upp till klienten för snabb administration. 
 
 För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi valt att använda tslint för genomgående stylistisk/syntaktisk kvalitet. 
 
