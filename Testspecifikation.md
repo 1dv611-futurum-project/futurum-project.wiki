@@ -43,7 +43,7 @@
 |<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T4</sub>|<sub>[Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
-|<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 
 ### Systemtest 4: Inkomna mail — Funktionellt krav #14, #20, #21
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
@@ -168,18 +168,18 @@
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 
-#### Testfall 5 - Ändra status på ärende - enskild kortvy, uppdatering till kund
+#### Testfall 5 - Ändra status på ärende - enskild kortvy, utan uppdatering till kund
 <sub>**Krav som testas**: #11, #15, #19</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
 <sub>**Indata**: -</sub><br>
-<sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad och vidarebefodrat till kund.**"</sub><br>
-<sub>**Kontroll av efterkrav**: Ärendet har uppdaterats med den nya statusen och statusfärgen. Kunden har fått ett mail om statusuppdateringen.</sub><br>
+<sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad.**"</sub><br>
+<sub>**Kontroll av efterkrav**: Ärendet har uppdaterats med den nya statusen och statusfärgen. Kunden har *inte* fått något mail om statusuppdateringen.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till Alla ärenden i menyn.</sub><br>
 <sub>2. Välj ett kort med status "Ej påbörjad" och röd statusfärg. Klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
 <sub>3. Vid "STATUS:", tryck på statustexten för att öppna en dropdown-meny.</sub><br>
 <sub>4. Välj status "Påbörjad".</sub><br>
-<sub>5. En pop-up ruta visas och frågar om statusuppdateringen ska skickas till kund. Välj "Ja".</sub><br>
+<sub>5. En pop-up ruta visas och frågar om statusuppdateringen ska skickas till kund. Välj "Nej".</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 
