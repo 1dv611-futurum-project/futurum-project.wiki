@@ -56,6 +56,10 @@
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T1</sub>|<sub>[Lägga till ny mailadress](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---l%C3%A4gga-till-ny-mailadress)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T2</sub>|<sub>[Lägga till ny mailadress - felaktig input](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---l%C3%A4gga-till-ny-mailadress---felaktig-input)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T3</sub>|<sub>[Lägga till ny mailadress - redan registrerad mailadress](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---l%C3%A4gga-till-ny-mailadress---redan-registrerad-mailadress)</sub>|<sub>Manuellt</sub>|
+
 
 ## Testfall - Server
 
@@ -109,5 +113,44 @@
 ## Testfall - Klient
 
 ### Manuella tester
+#### Testfall 1 - Lägga till ny mailadress
+<sub>**Krav som testas**: #17</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: foretaget@foretaget.se</sub><br>
+<sub>**Utdata**: Rutan för inmatning stängs och systemet bekräftar med — "**Mailadressen har lagts till i listan.**"</sub><br>
+<sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har lagts till i kundlistan.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till /clients eller Kundlista i menyn.</sub><br>
+<sub>2. Tryck på knappen "Lägg till kund" för att öppna rutan för att lägga till en ny mailadress.</sub><br>
+<sub>3. Fyll i företagsnamn och mailadress. Tryck "Spara".</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 2 - Lägga till ny mailadress - felaktig input
+<sub>**Krav som testas**: #17</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: abc</sub><br>
+<sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Felaktigt format på mailadressen.**"</sub><br>
+<sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har *inte* lagts till i kundlistan.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till /clients eller Kundlista i menyn.</sub><br>
+<sub>2. Tryck på knappen "Lägg till kund" för att öppna rutan för att lägga till en ny mailadress.</sub><br>
+<sub>3. Fyll i företagsnamn och mailadress. Tryck "Spara".</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 3 - Lägga till ny mailadress - redan registrerad mailadress
+<sub>**Krav som testas**: #17</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad. Kund med mailadress kund@kunden.se finns redan registrerad.</sub><br>
+<sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Kunden AB. Mailadress: kund@kunden.se</sub><br>
+<sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Mailadressen finns redan registrerad.**"</sub><br>
+<sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har *inte* lagts till i kundlistan.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till /clients eller Kundlista i menyn.</sub><br>
+<sub>2. Tryck på knappen "Lägg till kund" för att öppna rutan för att lägga till en ny mailadress.</sub><br>
+<sub>3. Fyll i företagsnamn och mailadress. Tryck "Spara".</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
 
 ### Användartester
