@@ -8,7 +8,7 @@
 <sub>För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi valt att använda tslint för genomgående stylistisk/syntaktisk kvalitet.</sub>
 
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
-[***kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva)
+<sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva)</sub>
 
 ## Klasdiagram
 
