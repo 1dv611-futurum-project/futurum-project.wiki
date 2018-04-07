@@ -37,7 +37,7 @@
 <sub>[**Länksamling**](https://github.com/1dv611-futurum-project/futurum-project/wiki/L%C3%A4nksamling)</sub>
 
 <sub>**Imlementation av moduler**</sub><br>
-<sub>[**Imap**](https://github.com/1dv611-futurum-project/futurum-project/wiki/zoho-api)</sub>
+<sub>[**Imap**](https://github.com/1dv611-futurum-project/futurum-project/wiki/imap)</sub>
 
 <sub>**Mötesanteckningar**</sub><br>
 <sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
