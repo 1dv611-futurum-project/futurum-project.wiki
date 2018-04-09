@@ -10,8 +10,8 @@
 
 |<sub>Testfall</sub>|<sub>Namn</sub>|<sub>Status</sub>|
 |----|--------|------------|
-|<sub>T4.1-3</sub>|<sub>[Testfall 4 - Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Pass</sub>|
-|<sub>T5.1-4</sub>|<sub>[Testfall 5 - Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Pass</sub>|
+|<sub>T4.1-3</sub>|<sub>[Testfall 4 - Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>T5.1-4</sub>|<sub>[Testfall 5 - Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Enhetstester
 <sub>**Tekniker:**  Karma, PhantomJS, Mocha, Chai, Enzyme</sub>  
@@ -19,9 +19,9 @@
 
 |<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
 |----|--------|------------|
-|<sub>[header.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/header.test.tsx)</sub>|<sub>#7</sub>|<sub>Pass</sub>|
-|<sub>[ticket.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/ticket.test.tsx)</sub>|<sub>#13</sub>|<sub>Pass</sub>|
-|<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>#15</sub>|<sub>Pass</sub>|
+|<sub>[header.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/header.test.tsx)</sub>|<sub>#7</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>[ticket.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/ticket.test.tsx)</sub>|<sub>#13</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>#15</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Otestade delar av systemet
 * <sub>Testfall 1-3 & hela Testfall 4-5</sub> 
