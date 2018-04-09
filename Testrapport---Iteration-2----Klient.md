@@ -24,6 +24,7 @@
 |<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>#15</sub>|<sub>Pass</sub>|
 
 ### Otestade delar av systemet
+* <sub>Testfall 1-3 & hela Testfall 4-5</sub>  
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
 ### Analys
