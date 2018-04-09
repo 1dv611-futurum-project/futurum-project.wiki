@@ -1,22 +1,19 @@
-# UC1 Autentisera servern mot mailadressen som ska bevakas
-## Förutsättningar
-<sub>Användaren är autentiserad ex. UC2</sub>
-
+# UC1 Autentisera en användare och autentisera servern mot mailadressen som ska bevakas
 ## Huvudscenario
- <sub>1. Börjar när en användare vill tillåta applikationen åtkomst till mailen</sub><br>
- <sub>2. Systemet frågar om användaren vill tillåta applikationen åtkomst till mailen</sub><br>
+ <sub>1. Börjar när en användare vill komma åt applikationen</sub><br>
+ <sub>2. Systemet frågar om användaren vill autentisera och tillåta applikationen åtkomst till mailen</sub><br>
  <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
  <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
- <sub>5. Google autentierar användaren och dirigerar tillbaks användaren till systemet</sub>
+ <sub>5. Google autentierar användaren och dirigerar tillbaka användaren till systemet</sub>
 
 ## Alternativa scenarion
-<sub>2b. Användaren tillåter inte åtkomst</sub><br>
-* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+<sub>2b. Användaren tillåter inte autentiering</sub><br>
+* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
 <sub>5b. Användaren blir inte autentiserad</sub><br>
-* <sub>I. Google dirigerar tillbaks användaren till systemet</sub><br>
+* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
 
@@ -33,28 +30,9 @@
 * <sub> #20</sub>
 * <sub> #21</sub>
 
-# UC2 Autentisera en användare
-## Huvudscenario
- <sub>1. Börjar när en användare vill komma åt applikationen</sub><br>
- <sub>2. Systemet frågar om användaren vill autentisera</sub><br>
- <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
- <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
- <sub>5. Google autentierar användaren och dirigerar tillbaka användaren till systemet</sub>
-
-## Alternativa scenarion
-<sub>2b. Användaren tillåter inte autentiering</sub><br>
-* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
-* <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
-* <sub>III. Steg 2 i huvudscenario</sub>
-
-<sub>5b. Användaren blir inte autentiserad</sub><br>
-* <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
-* <sub>II. Systemet visar ett felmeddelande om att autentiseringen misslyckades</sub><br>
-* <sub>III. Steg 2 i huvudscenario</sub>
-
-# UC3 Lägga till registrerad avsändare
+# UC2 Lägga till registrerad avsändare
 ## Förutsättningar
-<sub>Användaren är autentiserad ex. UC2</sub>
+<sub>Användaren är autentiserad ex. UC1</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill lägga till en registrerad avsändare</sub><br>
@@ -70,11 +48,10 @@
 * <sub> #17</sub>
 * <sub> #18</sub>
 
-# UC4 Ändra status på ärende
+# UC3 Ändra status på ärende
 ## Förutsättningar
-<sub>Applikationen är tillåten åtkomst ex. UC1</sub><br>
-<sub>Användaren är autentiserad ex. UC2</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC3</sub>
+<sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
@@ -98,11 +75,10 @@
 * <sub> #15</sub>
 * <sub> #19</sub>
 
-# UC5 Skicka meddelande till ärende
+# UC4 Skicka meddelande till ärende
 ## Förutsättningar
-<sub>Applikationen är tillåten åtkomst ex. UC1</sub><br>
-<sub>Användaren är autentiserad ex. UC2</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC1</sub>
+<sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill skicka ett meddelande till avsändaren av ett ärende</sub><br>
