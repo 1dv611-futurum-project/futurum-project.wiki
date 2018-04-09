@@ -39,4 +39,4 @@
 
 [Going real time with Socket.IO, Node.Js and React](https://www.valentinog.com/blog/socket-io-node-js-react/)
 
-[react-ws exempel](https://github.com/jskz/react-websocket-chat/blob/master/components/app.js)
+[react-ws exempel](https://github.com/mehmetkose/react-websocket/blob/master/example/component.jsx)
