@@ -15,8 +15,8 @@
 |----|----|-----|------------|----------|----|
 |<sub>0</sub>|<sub>10.5</sub>|<sub>10.5</sub>|<sub>11</sub>|<sub>14.5</sub>|<sub>46.5</sub>|
 |<sub>1</sub>|<sub>22</sub>|<sub>16.5</sub>|<sub>19.5</sub>|<sub>25</sub>|<sub>83</sub>|
-|<sub>2</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>32.5</sub>|<sub>27</sub>|<sub>30.5</sub>|<sub>39.5</sub>|<sub>129.5</sub>|
+|<sub>2</sub>|<sub>20.5</sub>|<sub>13.5</sub>|<sub>21.5</sub>|<sub>31.5</sub>|<sub>87</sub>|
+|<sub>Total tid</sub>|<sub>53</sub>|<sub>40.5</sub>|<sub>52</sub>|<sub>71</sub>|<sub>216.5</sub>|
 
 ### Tidsuppskattad sprint backlog för denna iteration
 <sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+3%22+) som planerats för denna iteration finns som issues.</sub>
