@@ -24,8 +24,9 @@
 |<sub>[statusSelect.test.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/client/test/components/statusSelect.test.tsx)</sub>|<sub>#15</sub>|<sub>Pass</sub>|
 
 ### Otestade delar av systemet
-* <sub>Testfall 1-3 & hela Testfall 4-5</sub>  
+* <sub>Testfall 1-3 & hela Testfall 4-5</sub> 
+* <sub>Enhetstester för Addbutton.tsx, ClientList.tsx, Message.tsx, MessageInput.tsx, Modal.tsx, TicketOverview.tsx, TicketsList.tsx</sub>  
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
 ### Analys
-<sub>De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Enhetstesterna är till för att skapa en ram och grundstomme för fortsatt utveckling.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Enhetstesterna är till för att skapa en ram och grundstomme för fortsatt utveckling.</sub>
