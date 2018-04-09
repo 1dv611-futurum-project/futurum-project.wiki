@@ -14,10 +14,29 @@
 ## Bakgrund till projektets uppkomst
 <sub>Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.</sub>
 
-## Syfte och mål med projektet
+## Syfte med projektet
 <sub>Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.</sub>
 
-<sub>Målet med applikationen är att ha en nodejs-server som reagerar på mail som skickas till en specifik futurum-adress, sparar dessa i en databas, och kommunicerar med en React-app med ett admin-gränssnitt där Futurum kan se inkomna ärenden så snart de kommer in. Målet är också att ett mail ska skickas tillbaka ut till kunden när statusen på något av dessa ärenden ändras.</sub>
+## Mål med projektet
+<sub>Målet med applikationen är att </sub>
+* <sub>Ha en nodejs-server som:</sub>
+   * <sub>Reagerar på mail som skickas till en specifik Futurum-adress</sub>
+   * <sub>Sparar dessa i en databas</sub>
+   * <sub>Kommunicerar, via en websocket, med en React-app</sub>
+* <sub>Ha en React-klient som</sub>
+   * <sub>Visar Futurum inkomna ärenden så snart de kommer in</sub>
+* <sub>Ett mail ska skickas tillbaka ut till kunden när statusen på något av de inkomna ärendena ändras.</sub>
+
+## Begränsningar av projektet
+<sub>Tekniker som ska användas:</sub>
+* <sub>NodeJS</sub>
+* <sub>React</sub>
+* <sub>Websockets</sub>
+* <sub>MongoDB</sub>
+
+<sub>Den färdiga applikationen ska kunna deployas på kontorets Ubuntu 17.10 OS.</sub>
+
+<sub>Övriga begränsningar är den tid som finns tillgänglig under resursplan, samt att baskrav ska uppfyllas.</sub>
 
 ## Resursplan
 <sub>Projektets tidsresurs är **180** arbetstimmar per projektdeltagare, till en summa av totalt **720** timmar.
@@ -40,13 +59,10 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 | <sub>22</sub> |<sub>[MILESTONE 6. Final Approval - Transition (Phase 1)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>Slutpresentation av projekt</sub>|<sub>Färdig programvara till kund<br> Tidrapporter</sub>|
 | <sub>23</sub> | <sub>**(End Transition)** <br>[MILESTONE 7. Final Approval - Transition (Phase 2)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
-## Storleksuppskattningar av systemet
-<sub>Grundfunktionaliteten av systemet är uppskattad till [x] use cases.</sub>
-
 ## Kommunikationsplan
 ### Mot kund
 #### Tid
-<sub>Kunden är tillgänglig för att svara på frågor samma dag som han kontatats, om problemet är litet. Större möten bör tidsbokas några dagar i förväg. Inga regelbundna möten är bestämda, men det är en målbild att bekräfta systemets status med kunden någon gång i veckan.</sub>
+<sub>Kunden är tillgänglig för att svara på frågor samma dag som han kontaktats, om problemet är litet. Större möten bör tidsbokas några dagar i förväg. Inga regelbundna möten är bestämda, men det är en målbild att bekräfta systemets status med kunden någon gång i veckan.</sub>
 
 #### Plats
 <sub>Kunden är öppen för kommunikation över mail, telefon, Asana eller Google Hangouts.</sub>
@@ -68,7 +84,7 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 
 <sub>Dokumentationsansvaret är delat i gruppen, med varje områdesansvarig som huvudansvarstagande för dokumentationen som faller under det området, enligt följande:</sub>
 
-<sub>**Kundansvarig:** Ansvar för kravspecifikationen. </sub> 
+<sub>**Kundansvarig:** Ansvar för kravspecifikationen. </sub> <br>
 <sub>**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.</sub>  
 <sub>**Testansvarig:** Ansvarig för testspecifikation.</sub>  
 <sub>**Projektledare:** Ansvarig för projektplan + vision. </sub> 

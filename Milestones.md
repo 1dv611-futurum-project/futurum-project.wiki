@@ -1,3 +1,5 @@
+<sub>Följ arbetet med milestones [här](https://github.com/1dv611-futurum-project/futurum-project/milestones)</sub>
+
 #### MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)
 <sub>**Deadline: 1 April**</sub>
 
@@ -21,8 +23,8 @@
 
 <sub>**Inom gruppen:**  </sub>   
 <sub> * Sätta upp vår server med Imap-connection till futurum-mailen</sub>  
-<sub> * Komma åt inkorgen på support@futurum.digital från vår server</sub>  
-<sub> * Bli notifierade på vår server när något händer i inkorgen på support@futurum.digital</sub>  
+<sub> * Komma åt inkorgen på dev@futurumdigital.se från vår server</sub>  
+<sub> * Bli notifierade på vår server när något händer i inkorgen på dev@futurumdigital.se</sub>  
 <sub> * Skelett för React-klienten färdigt med en fungerande React-router och placeholders för relevanta sidor.</sub>  
 
 <sub>**Mot kunden:**  </sub> 
@@ -58,8 +60,8 @@
 <sub> * Spara mail i databasen när de kommer in till servern (titel + body + kund + status + vem som har hand om ärendet)</sub>  
 <sub> * Ha klientsidor som visar ärenden baserat på status</sub>  
 <sub> * Server kan returnera ärenden baserat på status (genom websocket?)</sub>  
-<sub> * Kunna skicka mail från vår server, från support@futurum.digital, till andra mailaddresser, via Zoho API</sub>  
-<sub> * Klientvy som visar ett enskilt ärende, där ansvarig för, och status på, ärendet kan ändras och en mailkonversion visas, samt mail kan skickas</sub>  
+<sub> * Kunna skicka mail från vår server, från dev@futurumdigital.se, till andra mailaddresser, via Zoho API</sub>  
+<sub> * Klientvy som visar ett enskilt ärende, där ansvarig för, och status på, ärendet kan ändras och en mailkonversation visas, samt mail kan skickas</sub>  
 <sub> * System (websocket?) för att notifiera servern om att mail ska skickas och vart, med vilket innehåll.</sub>  
 <sub> * Uppdatera databasen när status på ett ärende ändras</sub>  
 

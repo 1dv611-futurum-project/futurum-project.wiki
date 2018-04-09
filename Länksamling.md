@@ -29,6 +29,8 @@
 
 [Gliffy diagram tool](http://www.gliffy.com)
 
+[Referentgranskning](https://docs.google.com/document/d/17VSkMh0qtJXRLYmKUrHXy33qiVWww5ud1nT1suggTlk/edit)
+
 ## Implementationslänkar
 
 [React med ES6 DOCS](https://reactjs.org/docs/react-without-es6.html)
@@ -36,3 +38,5 @@
 [MAKING REACT REALTIME WITH WEBSOCKETS](https://pusher.com/tutorials/react-websockets/)
 
 [Going real time with Socket.IO, Node.Js and React](https://www.valentinog.com/blog/socket-io-node-js-react/)
+
+[react-ws exempel](https://github.com/mehmetkose/react-websocket/blob/master/example/component.jsx)

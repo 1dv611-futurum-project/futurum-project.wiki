@@ -14,10 +14,14 @@
 <br>
 <sub>[**Iteration 2**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2)</sub>
 <br>
+<sub>[**Iteration 3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-3)</sub>
+<br>
+<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception)</sub>
+<br>
 
 <sub>**Testning**</sub><br>
 <sub>[**Testspecifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)</sub><br>
-<sub>[**Testrapporter**]()</sub>
+<sub>[**Testrapporter**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)</sub>
 
 <sub>**Applikation**</sub><br>
 <sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
@@ -33,7 +37,7 @@
 <sub>[**Länksamling**](https://github.com/1dv611-futurum-project/futurum-project/wiki/L%C3%A4nksamling)</sub>
 
 <sub>**Imlementation av moduler**</sub><br>
-<sub>[**Steg för steg - ZOHO**](https://github.com/1dv611-futurum-project/futurum-project/wiki/zoho-api)</sub>
+<sub>[**Imap**](https://github.com/1dv611-futurum-project/futurum-project/wiki/imap)</sub>
 
 <sub>**Mötesanteckningar**</sub><br>
 <sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>

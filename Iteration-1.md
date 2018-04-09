@@ -2,10 +2,10 @@
 
 ## Innan iterationen
 ### Föregående iteration
-Föregående iteration var en uppstartsiteration och därför något kortare och mindre specifik. Vi kom igång bra i kommunikationen och bokade samt hade möte med kund.
+<sub>Föregående iteration var en uppstartsiteration och därför något kortare och mindre specifik. Vi kom igång bra i kommunikationen och bokade samt hade möte med kund.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-För en nedbruten genomgång av den faktiskt arbetade tiden i föregående iteration, se Iterationsrapport 0. Inför den här iterationen har vi gått över till att tidsrapportera med Toggle, och hädanefter kommer arbetad tid presenteras genom en Toggle-rapport.
+<sub>För en nedbruten genomgång av den faktiskt arbetade tiden i föregående iteration, se Iterationsrapport 0. Inför den här iterationen har vi gått över till att tidsrapportera med Toggl, och hädanefter kommer arbetad tid presenteras genom en Toggl-rapport.</sub>
 
 ### Totalt arbetad tid i projektet
 
@@ -15,9 +15,9 @@ För en nedbruten genomgång av den faktiskt arbetade tiden i föregående itera
 |<sub>Total tid</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>46.5</sub>|
 
 ### Tidsuppskattad sprint backlog för denna iteration
-[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+1%22+) som planerats för denna iteration med tidsuppskattningar finns som issues.
+<sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+1%22+) som planerats för denna iteration med tidsuppskattningar finns som issues.</sub>
 
-Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.
+<sub>Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en timme som alla deltagit på uppskattas alltså ta fyra timmar.</sub>
 
 |<sub>Område</sub>|<sub>Requirement ID</sub>|<sub>Vi vill...</sub>|<sub>Så att...</sub>|<sub>Noteringar</sub>|<sub>Appr. Tid(h)</sub>|<sub>Ansvarig(h)</sub>|
 |----|-----|------------|----------|-----|-----|-----|
@@ -43,17 +43,17 @@ Tid anges här som total tid spenderad av alla gruppmedlemmar - ett möte på en
 | | | | |<sub>Total tid i iterationen:</sub>| 84| |
 
 ### Mål med iterationen
-Godkänna visionen med kunden så att vi kan komma igång, samt försöka designa en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Bekräfta att vi är på rätt spår med all dokumentation under handledarmötet. Se till att vi förstår hur integrationen mot Email-APIt ska fungera, eftersom det i nuläget är den största tekniska risken. Få upp en gemensam utvecklingsmiljö med Docker, samt ha satt upp en bare-bone boilerplate för både express-servern och React-klienten. Ha ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling.
+<sub>Godkänna visionen med kunden så att vi kan komma igång, samt försöka designa en mockup för hur klientapplikationen ska se ut så att vi känner oss bekväma med att gå vidare. Bekräfta att vi är på rätt spår med all dokumentation under handledarmötet. Se till att vi förstår hur integrationen mot Email-APIt ska fungera, eftersom det i nuläget är den största tekniska risken. Få upp en gemensam utvecklingsmiljö med Docker, samt ha satt upp en bare-bone boilerplate för både express-servern och React-klienten. Ha ett system för hur vi delar upp uppgifter och använder branches för feature-utveckling.</sub>
 
 #### Risker som ska hanteras
-R2. Oengagerad kund.  
+<sub>R2. Oengagerad kund.  
 R3. Tidsbrist.  
 R5. Dålig gruppkommunikation.  
 R6. Docker.  
-R7. Problem med email-API:t.  
+R7. Problem med email-API:t. (risken har efter detta bytt namn till IMAP) </sub>
 
 #### Uppgifter för att hantera riskerna
-* Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.
-* Komma igång snabbt med de svårare delarna av projektet för att minska risken för tidsbrist.
-* Ta hjälp av externa resurser för att sätta upp en bra utvecklingsmiljö med Docker.
-* Ägna veckan åt att bli bekväm med email-API:t.
+* <sub>Ha flera gruppmöten där vi diskuterar vårt samarbete och hur vi fördelar uppgifterna.</sub>
+* <sub>Komma igång snabbt med de svårare delarna av projektet för att minska risken för tidsbrist.</sub>
+* <sub>Ta hjälp av externa resurser för att sätta upp en bra utvecklingsmiljö med Docker.</sub>
+* <sub>Ägna veckan åt att bli bekväm med email-API:t.</sub>
