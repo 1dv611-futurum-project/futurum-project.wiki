@@ -31,6 +31,9 @@
 <sub>[**Design-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
 <br>
 
+<sub>**Snapshots**</sub><br>
+<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception-Snapshot)</sub><br>
+
 <sub>**Verktyg**</sub><br>
 <sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>
 <sub>[**Workflow guidelines**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Workflow-guidelines)</sub><br>
