@@ -1,6 +1,6 @@
 ### Info
 <sub>**Datum:** 5/4 -18</sub>  
-<sub>**Version av systemet:** [v0.2]()</sub>  
+<sub>**Version av systemet:** [v0.2](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.2)</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10, Chrome 65 x64</sub>
 
 ### Testfall och status
