@@ -15,7 +15,7 @@
 
 ***
 
-
+<sub>Prioriteten hos en risk räknas fram genom att gångra sannolikheten med konsekvensen. Den risk med högst prioritet prioriteras högst.</sub>
 
 ## R2. Bristande kundengagemang
 <sub>**Sannolikhet**: 2</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 6</sub>
