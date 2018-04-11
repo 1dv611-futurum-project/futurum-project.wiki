@@ -74,6 +74,9 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 <sub>Gruppen kommunicerar med Slack som diskussionsverktyg och Github Projects som planeringsverktyg. På måndagar har gruppen ett handledarmöte och utvärderar förra veckans arbete, och i slutet av varje vecka försöker gruppen ha ett samtal över Slack där man utvärderar status på projektet och planerar nästa veckas arbete.</sub>
 
 ## Projektorganisation
+### Arbetsmetoder
+<sub>Projektet genomförs genom en blandning av OpenUP och Kanban som projektmetodik. OpenUP kan bland annat ses i valet och kategoriseringen av milstenar, och Kanban i hur uppgifter konkretiseras i form av issues och fördelas över samt rör sig genom de olika [Projects](https://github.com/1dv611-futurum-project/futurum-project/projects) som skapats för projektet.</sub> 
+
 ### Ansvarsfördelning
 <sub>Projektet har en *projektledare*, en *testansvarig*, en *implementationsansvarig* och en *kund- och kravansvarig*. Det är ansvarigs uppgift att strukturera arbetet kring sitt eget ansvarsområde och se till att det är gjort i tid, och allas uppgift att bidra till slutförandet av de arbetsuppgifter som uppstår under varje område.</sub>
 
