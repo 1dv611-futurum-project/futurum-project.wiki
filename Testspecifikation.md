@@ -26,22 +26,27 @@
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-behöver-ej-upprepas)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T5</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T6</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 
 ### Systemtest 2: Visning av ärenden — Funktionellt krav #13, #16
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-behöver-ej-upprepas)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 
 ### Systemtest 3: Ärendehantering — Funktionellt krav #15, #18, #19
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-behöver-ej-upprepas)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T4</sub>|<sub>[Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 
@@ -49,15 +54,13 @@
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-behöver-ej-upprepas)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 
 ### Systemtest 5: Registrerade mailadresser — Funktionellt krav #17
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
-|<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
-|<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T1</sub>|<sub>[Lägga till ny mailadress](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---l%C3%A4gga-till-ny-mailadress)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T2</sub>|<sub>[Lägga till ny mailadress - felaktig input](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---l%C3%A4gga-till-ny-mailadress---felaktig-input)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T3</sub>|<sub>[Lägga till ny mailadress - redan registrerad mailadress](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---l%C3%A4gga-till-ny-mailadress---redan-registrerad-mailadress)</sub>|<sub>Manuellt</sub>|
@@ -67,22 +70,58 @@
 
 ### Manuella tester
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
-<sub>**Krav som testas**: #8, #13-#21</sub><br>
-<sub>**Förkrav**: -</sub><br>
+<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Förkrav**: Rensa webbläsaren från cookies.</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /</sub><br>
-<sub>**Kontroll av efterkrav**: -</sub><br>
+<sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Starta applikationen med docker-compose.</sub><br>
 <sub>2. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
-<sub>3. Öppna adressen /node/auth/google i valfri webbläsare.</sub><br>
-<sub>4. Välj mailen dev@futurumdigital.se.</sub><br>
-<sub>5. Uppge det korrekta lösenordet.</sub><br>
-<sub>6. Tillåt applikationen åtkomst till mailadressen.</sub><br>
-<sub>7. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<sub>3. Öppna adressen / i valfri webbläsare.</sub><br>
+<sub>4. Bli redirectad till googles oauth-tjänst..</sub><br>
+<sub>5. Välj mailen dev@futurumdigital.se.</sub><br>
+<sub>6. Uppge det korrekta lösenordet.</sub><br>
+<sub>7. Tillåt applikationen åtkomst till mailadressen.</sub><br>
+<sub>8. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
-#### Testfall 2 - Autentisera servern mot mailadressen som ska bevakas - misslyckad autentisering
-<sub>**Krav som testas**: #8, #13-#21</sub><br>
+#### Testfall 2 - Autentisera servern mot mailadressen som ska bevakas - autentiering behöver ej upprepas
+<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
+<sub>**Indata**: -</sub><br>
+<sub>**Utdata**: Reactapp visas.</sub><br>
+<sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Testfall 1.</sub><br>
+<sub>3. Ladda om sidan på path /.</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+#### Testfall 3 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om cookie tas bort
+<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
+<sub>**Indata**: -</sub><br>
+<sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
+<sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Testfall 1.</sub><br>
+<sub>2. Rensa webbläsarens cookies.</sub><br>
+<sub>3. Ladda om sidan på path /.</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+#### Testfall 4 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om server startas om
+<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
+<sub>**Indata**: -</sub><br>
+<sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
+<sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Testfall 1.</sub><br>
+<sub>2. Starta om servern.</sub><br>
+<sub>3. Ladda om sidan på path /.</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+#### Testfall 5 - Autentisera servern mot mailadressen som ska bevakas - misslyckad autentisering
+<sub>**Krav som testas**: #8</sub><br>
 <sub>**Förkrav**: -</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
@@ -96,8 +135,8 @@
 <sub>6. Tillåt applikationen åtkomst till mailadressen.</sub><br>
 <sub>7. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
-#### Testfall 3 - Autentisera servern mot mailadressen som ska bevakas - nekad autentisering
-<sub>**Krav som testas**: #8, #13-#21</sub><br>
+#### Testfall 6 - Autentisera servern mot mailadressen som ska bevakas - nekad autentisering
+<sub>**Krav som testas**: #8</sub><br>
 <sub>**Förkrav**: -</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
