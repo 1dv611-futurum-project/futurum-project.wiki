@@ -6,7 +6,6 @@
 <sub>Vi har blivit klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi har blivit säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna, vilket i detta fall betyder att vi fått Docker att fungera för samtliga gruppmedlemmar, har fått igång uppkopplingen mot kundens mail, och fått upp ett skelett till React-applikationen. Vi har blivit mer bekväma med Typescript. Vi har också kommit igång med tester och testrapporter. Johan har haft stora problem med Docker och köpt tre nya datorer, så av nödvändighet har han gjort färre timmar den här iteration medan Molly har gjort fler. Detta planeras att utjämna sig under kommande iterationer.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-<sub>Uppdateras söndag den 8/4 när iterationen är över:  
 [Toggle-rapport Iteration 2](reports/toggl_iteration_2.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
