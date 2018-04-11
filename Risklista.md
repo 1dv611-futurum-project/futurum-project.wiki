@@ -15,7 +15,7 @@
 
 ***
 
-<sub>Sannolikhet och konsekvens för riskerna värderas mellan 1 och 5. Prioriteten hos en risk räknas fram genom att gångra sannolikheten med konsekvensen. Den risk med högst värde på prioritet prioriteras högst.</sub>
+<sub>Sannolikhet och konsekvens för riskerna värderas mellan 1 och 5, där 1 är lågt och 5 är högt. Prioriteten hos en risk räknas fram genom att gångra sannolikheten med konsekvensen. Den risk med högst värde på prioritet prioriteras högst.</sub>
 
 ## R2. Bristande kundengagemang
 <sub>**Sannolikhet**: 2</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 6</sub>
