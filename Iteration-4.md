@@ -33,7 +33,7 @@
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Kundleverans</sub>|<sub>Vi bekräftar att vi är på rätt spår och får feedback.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Component för websocket på klienten</sub>|<sub>Vi kan kommunicera mellan klient och server</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Websocket-connection startad på servern</sub>|<sub>Klienten och servern kan kommunicera med varandra</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Johan</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Integrera websocket på server och klient</sub>|<su|<sub>Klienten och servern kan kommunicera med varandra</sub>|>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper + Johan</sub>| 
+|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Integrera websocket på server och klient</sub>|<sub>Klienten och servern kan kommunicera med varandra</sub>|>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper + Johan</sub>| 
 |<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Molly</sub>| 
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Tester skrivs för all kod som redan finns och all ny kod som skrivs.</sub>|<sub>-</sub>|<sub>20</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>6</sub>|<sub>Alla</sub>| 
