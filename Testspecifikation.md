@@ -152,6 +152,8 @@
 
 
 ## Testfall - Klient
+### Automatiska tester
+<sub>För att köra de automatiska testerna behöver man bygga och gå in i Client-containern. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration.</sub>
 
 ### Manuella tester
 #### Testfall 1 - Lägga till ny mailadress
