@@ -7,7 +7,7 @@
 
 ### Faktiskt arbetad tid under föregående iteration
 (Uppdateras måndag 16/4 efter iterationen är slut.)  
-[Toggle-rapport Iteration 3](reports/toggl_iteration_3.pdf)</sub>
+<sub>[Toggle-rapport Iteration 3](reports/toggl_iteration_3.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
 
@@ -33,14 +33,14 @@
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Kundleverans</sub>|<sub>Vi bekräftar att vi är på rätt spår och får feedback.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Component för websocket på klienten</sub>|<sub>Vi kan kommunicera mellan klient och server</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
 |<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Websocket-connection startad på servern</sub>|<sub>Klienten och servern kan kommunicera med varandra</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Johan</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Integrera websocket på server och klient</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper + Johan</sub>| 
+|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Integrera websocket på server och klient</sub>|<su|<sub>Klienten och servern kan kommunicera med varandra</sub>|>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper + Johan</sub>| 
 |<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Molly</sub>| 
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Tester skrivs för all kod som redan finns och all ny kod som skrivs.</sub>|<sub>-</sub>|<sub>20</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>6</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 5</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll 10 minuters presentation av Inception-fasen.</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>0.5</sub>|<sub>Johan + Jesper</sub>|
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Delta på annan grupps Inception-genomgång.</sub>|<sub>Vi följer utvecklingprocessen.</sub>|<sub>-</sub>|<sub>0.5</sub>|<sub>Miranda + Molly</sub>|
-| | | | |<sub>Total tid i iterationen:</sub>| 82.5| |
+| | | | |<sub>Total tid i iterationen:</sub>| 87.5| |
 
 ### Mål med iterationen
 <sub>Målet med iterationen är att slutföra det grundläggande arbetet med de sista tekninska riskerna kring websocket och email. Vi vill kunna göra en första leverans tillkunden under veckan med all grundläggande funktinalitet på plats, och den sista stora del som behöver tas tag i då är att få upp en websocket som fungerar bra mellan servern och klienten. Utöver detta vill vi fortsätta att få klart tester för de redan implementerade delarna av systemet, samt fortsätta med förbättring av koden som redan finns på plats. Baserat på vilken feedback vi får av kunden har vi sedan en vecka på oss att avrunda med de tekniska riskerna och få ihop vår basfunktionalitet stabilt med alla tester och refactoring av kod, innan Elaborationinlämningen görs.</sub>
