@@ -16,6 +16,8 @@
 <br>
 <sub>[**Iteration 3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-3)</sub>
 <br>
+<sub>[**Iteration 4**](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-4)</sub>
+<br>
 <sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception)</sub>
 <br>
 
@@ -30,6 +32,9 @@
 <sub>[**Användarfall**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
 <sub>[**Design-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
 <br>
+
+<sub>**Snapshots**</sub><br>
+<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception-Snapshot)</sub><br>
 
 <sub>**Verktyg**</sub><br>
 <sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>

@@ -1,15 +1,14 @@
 # Iteration 3
 
-## Innan iterationen
+## Föregående iteration
 
-### Föregående iteration
+### Sammanfattning av föregående iteration
 <sub>Vi har blivit klara med Inceptionfasen genom att se till att vår dokumentation är uppdaterad och strukturen kring den fungerar bra. Vi har blivit säkra på hur vi arbetar med vår versionshantering och olika features, samt ha röjt undan de stora tekniska riskerna, vilket i detta fall betyder att vi fått Docker att fungera för samtliga gruppmedlemmar, har fått igång uppkopplingen mot kundens mail, och fått upp ett skelett till React-applikationen. Vi har blivit mer bekväma med Typescript. Vi har också kommit igång med tester och testrapporter. Johan har haft stora problem med Docker och köpt tre nya datorer, så av nödvändighet har han gjort färre timmar den här iteration medan Molly har gjort fler. Detta planeras att utjämna sig under kommande iterationer.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-<sub>Uppdateras söndag den 8/4 när iterationen är över:  
 [Toggle-rapport Iteration 2](reports/toggl_iteration_2.pdf)</sub>
 
-### Totalt arbetad tid i projektet
+### Totalt arbetad tid i projektet inför nuvarande iteration
 
 |<sub>Iteration</sub>|<sub>Miranda</sub>|<sub>Johan</sub>|<sub>Jesper</sub>|<sub>Molly</sub>|<sub>Totalt</sub>|
 |----|----|-----|------------|----------|----|
@@ -17,6 +16,8 @@
 |<sub>1</sub>|<sub>22</sub>|<sub>16.5</sub>|<sub>19.5</sub>|<sub>25</sub>|<sub>83</sub>|
 |<sub>2</sub>|<sub>20.5</sub>|<sub>13.5</sub>|<sub>21.5</sub>|<sub>31.5</sub>|<sub>87</sub>|
 |<sub>Total tid</sub>|<sub>53</sub>|<sub>40.5</sub>|<sub>52</sub>|<sub>71</sub>|<sub>216.5</sub>|
+
+## Denna iteration
 
 ### Tidsuppskattad sprint backlog för denna iteration
 <sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+3%22+) som planerats för denna iteration finns som issues.</sub>
