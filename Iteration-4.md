@@ -16,8 +16,8 @@
 |<sub>0</sub>|<sub>10.5</sub>|<sub>10.5</sub>|<sub>11</sub>|<sub>14.5</sub>|<sub>46.5</sub>|
 |<sub>1</sub>|<sub>22</sub>|<sub>16.5</sub>|<sub>19.5</sub>|<sub>25</sub>|<sub>83</sub>|
 |<sub>2</sub>|<sub>20.5</sub>|<sub>13.5</sub>|<sub>21.5</sub>|<sub>31.5</sub>|<sub>87</sub>|
-|<sub>3</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>53</sub>|<sub>40.5</sub>|<sub>52</sub>|<sub>71</sub>|<sub>216.5</sub>|
+|<sub>3</sub>|<sub>19</sub>|<sub>17</sub>|<sub>19.5</sub>|<sub>20.5</sub>|<sub>76</sub>|
+|<sub>Total tid</sub>|<sub>72</sub>|<sub>57.5</sub>|<sub>72.5</sub>|<sub>91.5</sub>|<sub>293.5</sub>|
 
 ## Denna iteration
 
