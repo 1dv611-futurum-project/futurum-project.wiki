@@ -4,7 +4,7 @@
 |----|-----------|-----------|-----------|--|--:|
 |<sub>R2</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Hanteras löpande</sub>|<sub>6</sub>|<sub>Alla</sub>|
 |<sub>R3</sub>|<sub>[Tidsbrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-tidsbrist)</sub>|<sub>De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.</sub>|<sub>Hanteras löpande</sub>|<sub>4</sub>|<sub>Alla</sub>|
-|<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|<sub>Alla</sub>|
+|<sub>R4</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>9</sub>|<sub>Alla</sub>|
 |<sub>R5</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|<sub>Alla</sub>|
 |<sub>R6</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanterad</sub>|<sub>20</sub>|<sub>Alla</sub>|
 |<sub>R7</sub>|<sub>[IMAP](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-imap)</sub>|<sub>IMAP-modulen är svår att integrera mot.</sub>|<sub>Hanterad</sub>|<sub>20</sub>|<sub>13-14, 16, 18-21</sub>|
@@ -34,7 +34,7 @@
 <br/>**Sannolikhetsstrategi**: I god tid ta oss an de större uppgifter som vi tror kan vara tidskrävande och därmed minimera sannolikheten.</sub>
 
 ## R4. Sjukdom/närvarobrist
-<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 4</sub> | <sub>**Prioritet**: 12</sub>
+<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 9</sub>
 
 <sub>**Beskrivning**: Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.
 <br/>**Bevakningsstrategi**: Ansvaret ligger hos hela gruppen att i god tid meddela eventuella aktiviteter, och så tidigt som möjligt gällande sjukdom.
