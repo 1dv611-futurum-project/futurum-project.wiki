@@ -38,7 +38,7 @@
 
 <sub>**Verktyg**</sub><br>
 <sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>
-<sub>[**Workflow guidelines**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Workflow-guidelines)</sub><br>
+<sub>[**Arbetsprocessen**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)</sub><br>
 <sub>[**Länksamling**](https://github.com/1dv611-futurum-project/futurum-project/wiki/L%C3%A4nksamling)</sub>
 
 <sub>**Imlementation av moduler**</sub><br>
