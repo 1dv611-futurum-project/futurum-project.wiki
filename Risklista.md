@@ -26,7 +26,7 @@
 <br/>**Sannolikhetsstrategi**: Stämma av med kund vilken typ av kontakt som föredras och ställa mer specifika frågor kring feedback för att öka engagemanget. Boka in kundmöten/avstämningar i god tid.</sub>
 
 ## R3. Tidsbrist
-<sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 9</sub>
+<sub>**Sannolikhet**: 2</sub> | <sub>**Konsekvens**: 2</sub> | <sub>**Prioritet**: 9</sub>
 
 <sub>**Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
 <br/>**Bevakningsstrategi**: Alla i gruppen ansvarar för att i god tid vara med och försöka avgöra ifall tiden blir för knapp. Projektledaren har ett extra ansvar att hålla koll på de återstående timmarna för projektet genom sammanställning av tidsrapporter.
