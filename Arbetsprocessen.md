@@ -32,6 +32,14 @@ $ git add . && git commit -m "Commit message"
 ```
 $ git push origin [branchName]
 ```
+<sub>8. När funktionaliteten i sub-branchen är färdigutvecklad, gör en merge mellan sub-branchen och `server` eller `client`, beroende på om det är server eller client funktionalitet.</sub>
+```
+$ git checkout [server/client] && git merge [branchname]
+```
+<sub>9. Inför leverande och/eller release sammanställs all färdig funktionalitet från server och client-brancherna i master-branchen med hjälp av en merge eller en pull-request direkt på Github.</sub>
+```
+$ git checkout master && git merge [server/client]
+```
 
 ## Projekthantering med issues
 <sub>För att hantera krav från backloggen och de olika iterationerna under projektets gång används [Projects](https://github.com/1dv611-futurum-project/futurum-project/projects) och [Issues](https://github.com/1dv611-futurum-project/futurum-project/issues) på Github. De fyra första projekten hanterar de olika typerna av krav som har definierats i [kravspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation). Det femte projektet hanterar istället uppgifter för de olika iterationerna. [Generella riktlinjer för användning av issues har sammanställts nedan](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen#issues).</sub>
