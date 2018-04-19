@@ -174,6 +174,9 @@
 <br>
 
 
+***
+
+
 ## Testfall - Klient
 ### Automatiska tester
 <sub>För att köra de automatiska testerna behöver man bygga och gå in i Client-containern och köra `npm test`. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/client/test)</sub>
