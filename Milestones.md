@@ -1,4 +1,4 @@
-<sub>Följ arbetet med milestones [här](https://github.com/1dv611-futurum-project/futurum-project/milestones)</sub>
+<sub>Följ arbetet med milstenar [här](https://github.com/1dv611-futurum-project/futurum-project/milestones)</sub>
 
 #### MILSTEN 1. Project Approval - Inception (Godkännande av design, Kravgranskning, Projektstruktur)
 <sub>**Deadline: 1 April 2018**</sub>
