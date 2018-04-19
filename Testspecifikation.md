@@ -53,6 +53,7 @@
 |<sub>Klient</sub>|<sub>T7</sub>|<sub>[Tilldela ärende - ta bort tilldelning](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---tilldela-%C3%A4rende---ta-bort-tilldelning)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T8</sub>|<sub>[Svara på ett ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-8---svara-p%C3%A5-ett-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T9</sub>|<sub>[Svara på ett ärende - med radbrytning](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-9---svara-p%C3%A5-ett-%C3%A4rende---med-radbrytning)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T10</sub>|<sub>[Svara på ett ärende - med formatering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-10---svara-p%C3%A5-ett-%C3%A4rende---med-formatering)</sub>|<sub>Manuellt</sub>|
 
 
 ### Systemtest 4: Inkomna mail — Funktionellt krav #15, #21, #22
@@ -294,7 +295,22 @@
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: "Vi har tagit emot ditt ärende. \nMvh\nAnton Myrberg"</sub><br>
 <sub>**Utdata**: -</sub><br>
-<sub>**Kontroll av efterkrav**: Meddelandet dyker upp nedanför ärendeinformationen som en ny post överst i listan. Meddelandet visar korrekta radbrytningar</sub><br>
+<sub>**Kontroll av efterkrav**: Meddelandet dyker upp nedanför ärendeinformationen som en ny post överst i listan. Meddelandet visar korrekta radbrytningar.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till Alla ärenden i menyn.</sub><br>
+<sub>2. Välj ett kort och klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>3. Tryck på den runda knappen intill texten "Skriv ett svar". </sub><br>
+<sub>4. I rutan som öppnas, skriv indatan.</sub><br>
+<sub>5. Tryck "Skicka".</sub><br>
+<sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 10 - Svara på ett ärende - med formatering
+<sub>**Krav som testas**: #19</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
+<sub>**Indata**: "Vi har tagit emot ditt ärende. Detta skrivs i *kursiv* stil och så någonting i **fet** stil."</sub><br>
+<sub>**Utdata**: -</sub><br>
+<sub>**Kontroll av efterkrav**: Meddelandet dyker upp nedanför ärendeinformationen som en ny post överst i listan. Meddelandet visar korrekt formatering.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till Alla ärenden i menyn.</sub><br>
 <sub>2. Välj ett kort och klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
