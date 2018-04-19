@@ -72,7 +72,7 @@
 ## Testfall - Server
 
 ### Automatiska tester
-<sub>För att köra de automatiska testerna behöver man bygga och gå in i node-containern. Testerna körs genom `npm test`-kommandot och använder mocha och chai. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
+<sub>För att köra de automatiska testerna behöver man bygga och gå in i node-containern och köra `npm test`. Testerna körs genom `npm test`-kommandot och använder mocha och chai. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
 
 ### Manuella tester
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
