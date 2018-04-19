@@ -87,9 +87,9 @@ Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets
 
 <sub>Dokumentationsansvaret är delat i gruppen, med varje områdesansvarig som huvudansvarstagande för dokumentationen som faller under det området, enligt följande:</sub>
 
-<sub>**Kundansvarig:** Ansvar för kravspecifikationen. </sub> <br>
+<sub>**Kundansvarig:** Ansvar för kravspecifikationen + vision. </sub> <br>
 <sub>**Implementationsansvarig:** Ansvar för arkitektur + teknisk dokumentation.</sub>  
 <sub>**Testansvarig:** Ansvarig för testspecifikation.</sub>  
-<sub>**Projektledare:** Ansvarig för projektplan + vision. </sub> 
+<sub>**Projektledare:** Ansvarig för projektplan + iterationsplanering. </sub> 
   
 <sub>**Alla:** Ansvariga för risklista + testrapporter.</sub>  
