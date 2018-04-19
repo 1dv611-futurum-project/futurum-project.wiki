@@ -32,7 +32,7 @@
 |<sub>Server</sub>|<sub>T5</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T6</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 2: Visning av ärenden — Funktionellt krav #13, #16
+### Systemtest 2: Visning av ärenden — Funktionellt krav #13, #16, #22
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -40,7 +40,7 @@
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 3: Ärendehantering — Funktionellt krav #15, #18, #19
+### Systemtest 3: Ärendehantering — Funktionellt krav #15, #18, #19, #23
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -49,6 +49,8 @@
 |<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T4</sub>|<sub>[Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T6</sub>|<sub>[Tilldela ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---tilldela-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
+
 
 ### Systemtest 4: Inkomna mail — Funktionellt krav #14, #20, #21
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
@@ -239,6 +241,20 @@
 <sub>4. Välj status "Påbörjad".</sub><br>
 <sub>5. En pop-up ruta visas och frågar om statusuppdateringen ska skickas till kund. Välj "Nej".</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 6 - Tilldela ärende
+<sub>**Krav som testas**: #23</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad. Det finns ett ärende som ej har blivit tilldelat.</sub><br>
+<sub>**Indata**: -</sub><br>
+<sub>**Utdata**: Bekräftelse från systemet visas — "**Ärendet har tilldelats Sebastian Borgstedt.**"</sub><br>
+<sub>**Kontroll av efterkrav**: Ärendet har uppdaterats med den nya tilldelningen.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till Alla ärenden i menyn.</sub><br>
+<sub>2. Välj ett kort med "—" där det står Tilldelad. Klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>3. Vid "TILLDELAD:", tryck i rutan för att öppna en dropdown-meny.</sub><br>
+<sub>4. Välj "Sebastian Borgstedt".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 
 ### Användartester
