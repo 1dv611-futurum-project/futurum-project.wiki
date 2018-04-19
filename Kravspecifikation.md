@@ -51,4 +51,4 @@
 |<sub>#25</sub>|<sub>[Användare ska kunna autentisera sig mot Gmail via OAuth](https://github.com/1dv611-futurum-project/futurum-project/issues/150) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
 
 ### Tester
-<sub>För en lista över systemtester och testfall som testar kraven, se [testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>
+<sub>För en lista över systemtester och testfall som testar kraven, se [Testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>
