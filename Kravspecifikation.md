@@ -2,6 +2,8 @@
 
 <sub>Systemet erbjuder en administrationspanel för hantering av support-ärenden på webben. Systemet används av de ansvariga för support-ärenden hos Futurum Digital, och fungerar som en prototyp av företagets framtida support-hantering. Det är därför viktigt att systemet är riktat dels mot användaren men också programmeraren.</sub>
 
+<sub>För utförligare förklaring av de funktionella kraven, [kolla in användarfallen här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
+
 <sub>För mer information och status om de olika kraven, **besök de issues som är kopplade till kraven**</sub>
 
 ### Specifikationer
@@ -32,8 +34,6 @@
 |<sub>#12</sub>|<sub>[Systemet ska ha skydd mot Cross-Site Scripting (XSS)](https://github.com/1dv611-futurum-project/futurum-project/issues/51)</sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
 
 #### Funktionella krav ([Följ processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/2))
-
-<sub>För utförligare förklaring av de funktionella kraven, [kolla in användarfallen här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
 
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
