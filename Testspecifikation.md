@@ -22,7 +22,7 @@
 <sub>Eventuella buggar som upptäcks under testprocessen ska inte pushas upp på Github utan försöka åtgärdas lokalt. Går det inte att åtgärda utan att ta hjälp av annan gruppmedlem som behöver tillgång till samma kod, ska det i så fall skapas en separat branch för att hantera buggen. Branchen får inte mergas in i master förrän buggen är fullständigt åtgärdad. Skulle en bugg mot förmodan hittas i den kod som redan ligger på Github, rapporteras det här i första hand till den som har producerat koden, och i andra hand till nästa medlem som är ansvarig inom området (klient/server). </sub>
 
 ## Systemtester
-### Systemtest 1: Säkerhet — Kvalitetskrav #8
+### Systemtest 1: Säkerhet — Kvalitetskrav #9
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -92,7 +92,7 @@
 <sub>8. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 2 - Autentisera servern mot mailadressen som ska bevakas - autentiering behöver ej upprepas
-<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
+<sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Reactapp visas.</sub><br>
@@ -103,7 +103,7 @@
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 3 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om cookie tas bort
-<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
+<sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
@@ -115,7 +115,7 @@
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 4 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om server startas om
-<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
+<sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
@@ -127,7 +127,7 @@
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 5 - Autentisera servern mot mailadressen som ska bevakas - misslyckad autentisering
-<sub>**Krav som testas**: #8</sub><br>
+<sub>**Krav som testas**: #9</sub><br>
 <sub>**Förkrav**: -</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
@@ -142,7 +142,7 @@
 <sub>7. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 6 - Autentisera servern mot mailadressen som ska bevakas - nekad autentisering
-<sub>**Krav som testas**: #8</sub><br>
+<sub>**Krav som testas**: #9</sub><br>
 <sub>**Förkrav**: -</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
