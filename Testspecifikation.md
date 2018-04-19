@@ -32,7 +32,7 @@
 |<sub>Server</sub>|<sub>T5</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---autentisera-servern-mot-mailadressen-som-ska-bevakas---misslyckad-autentisering)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T6</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - nekad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---autentisera-servern-mot-mailadressen-som-ska-bevakas---nekad-autentisering)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 2: Visning av ärenden — Funktionellt krav #13, #16, #22
+### Systemtest 2: Visning av ärenden — Funktionellt krav #14, #17, #23
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -40,7 +40,7 @@
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 3: Ärendehantering — Funktionellt krav #15, #18, #19, #23
+### Systemtest 3: Ärendehantering — Funktionellt krav #16, #19, #20, #24
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -52,7 +52,7 @@
 |<sub>Klient</sub>|<sub>T6</sub>|<sub>[Tilldela ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---tilldela-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
 
 
-### Systemtest 4: Inkomna mail — Funktionellt krav #14, #20, #21
+### Systemtest 4: Inkomna mail — Funktionellt krav #15, #21, #22
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -61,7 +61,7 @@
 |<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T7</sub>|<sub>[Ta emot mail som skickas till den autentierade mailadressen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---ta-emot-mail-som-skickas-till-den-autentierade-mailadressen)</sub>|<sub>Manuellt</sub>|
 
-### Systemtest 5: Registrerade mailadresser — Funktionellt krav #17
+### Systemtest 5: Registrerade mailadresser — Funktionellt krav #18
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Klient</sub>|<sub>T1</sub>|<sub>[Lägga till ny mailadress](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---l%C3%A4gga-till-ny-mailadress)</sub>|<sub>Manuellt</sub>|
@@ -76,7 +76,7 @@
 
 ### Manuella tester
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
-<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Rensa webbläsaren från cookies.</sub><br>
 <sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
 <sub>**Utdata**: Redirect till /</sub><br>
@@ -92,7 +92,7 @@
 <sub>8. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 2 - Autentisera servern mot mailadressen som ska bevakas - autentiering behöver ej upprepas
-<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Reactapp visas.</sub><br>
@@ -103,7 +103,7 @@
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 3 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om cookie tas bort
-<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
@@ -115,7 +115,7 @@
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 4 - Autentisera servern mot mailadressen som ska bevakas - autentiering upprepas om server startas om
-<sub>**Krav som testas**: #8, #13-£14, #16-#18, #20-#21</sub><br>
+<sub>**Krav som testas**: #8, #14-#15, #17-#19, #21-#22</sub><br>
 <sub>**Förkrav**: Testfall 1 är utfört och passerar.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Googles oauthtjänst visas.</sub><br>
@@ -157,7 +157,7 @@
 <br>
 
 #### Testfall 7 - Ta emot mail som skickas till den autentierade mailadressen
-<sub>**Krav som testas**: #14</sub><br>
+<sub>**Krav som testas**: #15</sub><br>
 <sub>**Förkrav**: Server - T1</sub><br>
 <sub>**Indata**: Rubrik: Test, Innehåll: Test, mailadress: dev@futurumdigital.se</sub><br>
 <sub>**Utdata**: Ticket med rubrik och innehåll enligt ovan visas på klienten.</sub><br>
@@ -176,7 +176,7 @@
 
 ### Manuella tester
 #### Testfall 1 - Lägga till ny mailadress
-<sub>**Krav som testas**: #17</sub><br>
+<sub>**Krav som testas**: #18</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: foretaget@foretaget.se</sub><br>
 <sub>**Utdata**: Rutan för inmatning stängs och systemet bekräftar med — "**Mailadressen har lagts till i listan.**"</sub><br>
@@ -189,7 +189,7 @@
 <br>
 
 #### Testfall 2 - Lägga till ny mailadress - felaktig input
-<sub>**Krav som testas**: #17</sub><br>
+<sub>**Krav som testas**: #18</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: abc</sub><br>
 <sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Felaktigt format på mailadressen.**"</sub><br>
@@ -202,7 +202,7 @@
 <br>
 
 #### Testfall 3 - Lägga till ny mailadress - redan registrerad mailadress
-<sub>**Krav som testas**: #17</sub><br>
+<sub>**Krav som testas**: #18</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad. Kund med mailadress kund@kunden.se finns redan registrerad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Kunden AB. Mailadress: kund@kunden.se</sub><br>
 <sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Mailadressen finns redan registrerad.**"</sub><br>
@@ -215,7 +215,7 @@
 <br>
 
 #### Testfall 4 - Ändra status på ärende - flerkortsvy, uppdatering till kund
-<sub>**Krav som testas**: #11, #15, #19</sub><br>
+<sub>**Krav som testas**: #12, #16, #20</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad och vidarebefodrat till kund.**"</sub><br>
@@ -229,7 +229,7 @@
 <br>
 
 #### Testfall 5 - Ändra status på ärende - enskild kortvy, utan uppdatering till kund
-<sub>**Krav som testas**: #11, #15, #19</sub><br>
+<sub>**Krav som testas**: #12, #16, #20</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad.**"</sub><br>
