@@ -50,7 +50,8 @@
 |<sub>Klient</sub>|<sub>T4</sub>|<sub>[Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T6</sub>|<sub>[Tilldela ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---tilldela-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
-|<sub>Klient</sub>|<sub>T7</sub>|<sub>[Svara på ett ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---svara-p%C3%A5-ett-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T7</sub>|<sub>[Tilldela ärende - ta bort tilldelning](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---tilldela-%C3%A4rende---ta-bort-tilldelning)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T8</sub>|<sub>[Svara på ett ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-8---svara-p%C3%A5-ett-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
 
 
 ### Systemtest 4: Inkomna mail — Funktionellt krav #15, #21, #22
@@ -258,7 +259,21 @@
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 
-#### Testfall 7 - Svara på ett ärende
+#### Testfall 7 - Tilldela ärende - ta bort tilldelning
+<sub>**Krav som testas**: #24</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett ärende som har blivit tilldelat (testfall 6).</sub><br>
+<sub>**Indata**: -</sub><br>
+<sub>**Utdata**: -</sub><br>
+<sub>**Kontroll av efterkrav**: Ärendet har uppdaterats och är inte längre tilldelad någon specifik.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till Alla ärenden i menyn.</sub><br>
+<sub>2. Välj det kort som har tilldelats Sebastian Borgstedt. Klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>3. Vid "TILLDELAD:", tryck i rutan för att öppna en dropdown-meny.</sub><br>
+<sub>4. Välj "-".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 8 - Svara på ett ärende
 <sub>**Krav som testas**: #19</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: "Vi har tagit emot ditt ärende."</sub><br>
