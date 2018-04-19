@@ -42,7 +42,7 @@
 |<sub>#15</sub>|<sub>[Användare ska kunna ändra status på ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/17) </sub>|<sub>nr.4</sub>|<sub>#13</sub>|
 |<sub>#16</sub>|<sub>[Användare ska kunna se meddelande-historik av ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/24) </sub>|<sub>nr.2-4</sub>|<sub>#13</sub>|
 |<sub>#17</sub>|<sub>[Användare ska kunna lägga till mailadresser till en lista med registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/16) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
-|<sub>#18</sub>|<sub>[Användare ska kunna skicka meddelanden till ärenden via mail](https://github.com/1dv611-futurum-project/futurum-project/issues/19) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
+|<sub>#18</sub>|<sub>[Användare ska kunna skicka meddelanden till ärendens avsändare via mail](https://github.com/1dv611-futurum-project/futurum-project/issues/19) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
 |<sub>#19</sub>|<sub>[Användare ska kunna skicka statusuppdateringen till avsändaren](https://github.com/1dv611-futurum-project/futurum-project/issues/18) </sub>|<sub>nr.4</sub>|<sub>#18</sub>|
 |<sub>#20</sub>|<sub>[Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/21) </sub>|<sub>nr.5</sub>|<sub>#17</sub>|
 |<sub>#21</sub>|<sub>[Vid oväntade fel ska mail vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/22) </sub>|<sub>nr.5</sub>|<sub>--</sub>|
