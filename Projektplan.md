@@ -12,17 +12,17 @@
 * <sub>Molly Arhammar mopooy@gmail.com</sub>
 
 ## Bakgrund till projektets uppkomst
-<sub>Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösnig för att samla kundkommunikation och arbetsuppgifter på en plats.</sub>
+<sub>Futurum Digital sköter idag sin kundkontakt genom flera olika kanaler, och det är svårt att hålla koll på status av varje enskilt projekt på ett överskådligt sätt. Futurum önskar sig en lösning för att samla support-ärenden och kundkontakt på en plats.</sub>
 
 ## Syfte med projektet
-<sub>Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurums arbete då mindre tid skulle behöva läggas på administrativa uppgifter.</sub>
+<sub>Syftet med projektet är att samla Futurums kundkommunikation till en plats, och därmed förenkla strukturen för att hålla reda på vilket ärende som hanteras av vem, och var i processen varje ärende befinner sig. Detta skulle förenkla Futurum Digitals arbete då mindre tid skulle behöva läggas på administrativa uppgifter.</sub>
 
 ## Mål med projektet
 <sub>Målet med applikationen är att </sub>
 * <sub>Ha en nodejs-server som:</sub>
    * <sub>Reagerar på mail som skickas till en specifik Futurum-adress</sub>
    * <sub>Sparar dessa i en databas</sub>
-   * <sub>Kommunicerar, via en websocket, med en React-app</sub>
+   * <sub>Kommunicerar via en Websocket med en React-applikation</sub>
 * <sub>Ha en React-klient som</sub>
    * <sub>Visar Futurum inkomna ärenden så snart de kommer in</sub>
 * <sub>Ett mail ska skickas tillbaka ut till kunden när statusen på något av de inkomna ärendena ändras.</sub>
@@ -34,7 +34,7 @@
 * <sub>Websockets</sub>
 * <sub>MongoDB</sub>
 
-<sub>Den färdiga applikationen ska kunna deployas på kontorets Ubuntu 17.10 OS.</sub>
+<sub>Den färdiga applikationen ska kunna produktionssättas på kontorets Ubuntu 17.10 OS.</sub>
 
 <sub>Övriga begränsningar är den tid som finns tillgänglig under resursplan, samt att baskrav ska uppfyllas.</sub>
 
@@ -43,21 +43,21 @@
 Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. </sub>
 
 ## Tidsplan för projektet
-<sub>Projektet genomförs som en Scrum/OpenUP-process, i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.</sub>
+<sub>Projektet genomförs som en OpenUP-process på macro-nivå, och är uppdelad i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.</sub>
 
-|<sub>Vecka</sub>|<sub>Milestones</sub> |<sub>Deliverables</sub> |
+|<sub>Vecka</sub>|<sub>Milstenar</sub> |<sub>Delresultat</sub> |
 |----|-----------|--------------:|
-| <sub>13</sub> |<sub>[MILESTONE 1. Project Approval - Inception (Design Approval, Requirements Review, Project Setup)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>|<br> <sub>Tidrapporter</sub>|
-| <sub>14</sub> | <sub>**(End Inception)** <br> [MILESTONE 2. Project Approval - Inception (Big technical hurdles gone)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>| <sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub> |
-| <sub>15</sub> | <sub>Förbered Inception-presentation <br> Referentgranska en annan grupps Inception-inlämning</sub>|<sub><br> Tidrapporter</sub>|
-| <sub>16</sub> |<sub>[MILESTONE 3. Project Phase - Elaboration (Skeleton)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub><br><sub>Presentation av Inception</sub><br><sub>Skicka material till kursledning för Inception</sub>   |<sub>Vision Document, signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidrapporter</sub>|
-| <sub>17</sub> | <sub>**(End Elaboration)** <br> [MILESTONE 4. Project Phase - Elaboration (Expanded functionality))](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |  <sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>            |
-| <sub>18</sub> |  <sub>Presentation Elaboration<br>Skicka material till kursledningen för Elaboration</sub>     |<sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidrapporter</sub>|
-| <sub>19</sub> |   |               |<sub><br> Tidrapporter</sub>|
-| <sub>20</sub> | <sub>**(End Construction)** <br>[MILESTONE 5. Project Phase - Construction (Whitelist management)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>          |<sub>Source code <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
-| <sub>21</sub> |           |<sub><br> Tidrapporter</sub>|
-| <sub>22</sub> |<sub>[MILESTONE 6. Final Approval - Transition (Phase 1)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>Slutpresentation av projekt</sub>|<sub>Färdig programvara till kund<br> Tidrapporter</sub>|
-| <sub>23</sub> | <sub>**(End Transition)** <br>[MILESTONE 7. Final Approval - Transition (Phase 2)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Visionsdokument <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
+| <sub>13</sub> |<sub>[MILSTEN 1. Project Approval - Inception (Godkännande av design, Kravgranskning, Projektstruktur)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>|<br> <sub>Tidsrapporter</sub>|
+| <sub>14</sub> | <sub>**(Inception avslutad)** <br> [MILSTEN 2. Project Approval - Inception (Stor tekniska hinder borttagna)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>| <sub>Vision signerat av kund <br> Risklista <br> Kravspecifikation <br> Tidsrapporter</sub> |
+| <sub>15</sub> | <sub>Förbered Inception-presentation <br> Granska en annan grupps inlämning av Inception-fasen</sub>|<sub><br> Tidsrapporter</sub>|
+| <sub>16</sub> |<sub>[MILSTEN 3. Project Phase - Elaboration (Skelett)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub><br><sub>Presentation av Inception-fase n<br> Skicka material till kursledningen för Inception</sub>|<sub>Färdigställt material för Inception</sub><br><sub>Delleverans till kund</sub>|
+| <sub>17</sub> | <sub>**(Elaboration avslutad)** <br> [MILSTEN 4. Project Phase - Elaboration (Utökad funktionalitet)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |  <sub>Testspecifikation <br> Arkitekturdokument och teknisk specifikation <br> Tidsrapporter</sub>            |
+| <sub>18</sub> |  <sub>Presentation av Elaboration-fasen <br> Skicka material till kursledningen för Elaboration</sub>|<sub>Färdigställt material för Elaboration <br> Tidsrapporter</sub>|
+| <sub>19</sub> |   |               |<sub><br> Tidsrapporter</sub>|
+| <sub>20</sub> | <sub>**(Construction avslutad)** <br>[MILSTEN 5. Project Phase - Construction (Felhantering & hantering av oregistrerade kunder)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub>          |<sub>Source code <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidsrapporter <br> Projektplan <br> Vision <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
+| <sub>21</sub> |           |<sub><br> Tidsrapporter</sub>|
+| <sub>22</sub> |<sub>[MILSTEN 6. Final Approval - Transition (Fas 1)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)<br>Slutpresentation av projekt</sub>|<sub>Färdig programvara till kund<br> Tidsrapporter</sub>|
+| <sub>23</sub> | <sub>**(Transition avslutad)** <br>[MILSTEN 7. Final Approval - Transition (Fas 2)](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milestones)</sub> |<sub>Färdig programvara <br> Kravspecifikation <br> Testspecifikation <br> Testrapporter <br> Risklista <br> Tidrapporter <br> Projektplan <br> Vision <br> Arkitektur och teknisk specifikation <br> Slutrapport <br></sub>|
 
 ## Kommunikationsplan
 ### Mot kund
