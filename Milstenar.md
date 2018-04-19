@@ -1,6 +1,6 @@
 <sub>Följ arbetet med milstenar [här](https://github.com/1dv611-futurum-project/futurum-project/milestones)</sub>
 
-#### MILSTEN 1. Project Approval - Inception (Godkännande av design, Kravgranskning, Projektstruktur)
+#### [MILSTEN 1. Project Approval - Inception (Godkännande av design, Kravgranskning, Projektstruktur)](https://github.com/1dv611-futurum-project/futurum-project/milestone/1)
 <sub>**Deadline: 1 April 2018**</sub>
 
 <sub>**Mål med milstenen:** En gemensam fungerande utvecklingsmiljö finns. En struktur för hur vi arbetar med olika features finns. Vi är överens om utseendet på front-end av applikationen och har bekräftat med kunden. Vi har en gemensam vision för projektet som är bekräftad med kunden. </sub>
@@ -16,7 +16,7 @@
 <sub> * Gör en mock-up för utseendet av React-applikationen och bekräfta med kund</sub>  
 <sub> * Visa arkitektur-diagram över systemet, få bekräftat av kund</sub>  
 
-#### MILSTEN 2. Project Approval - Inception (Stor tekniska hinder borttagna)
+#### [MILSTEN 2. Project Approval - Inception (Stor tekniska hinder borttagna)](https://github.com/1dv611-futurum-project/futurum-project/milestone/2)
 <sub>**Deadline: 8 April 2018**</sub>
 
 <sub>**Mål med milstenen:** Mail tas emot på mail-server, vår server notifieras, klient-skelett finns.</sub>
@@ -33,7 +33,7 @@
 <sub>**Mot universitetet:**  </sub>   
 <sub> * Skicka in material till referentgrupp</sub>  
 
-#### MILSTEN 3. Project Phase - Elaboration (Skelett)
+#### [MILSTEN 3. Project Phase - Elaboration (Skelett)](https://github.com/1dv611-futurum-project/futurum-project/milestone/3)
 <sub>**Deadline: 18 april 2018**</sub>
 
 <sub>**Mål med milstenen:** Klienten notifieras via Websocket när mail inkommer.</sub>
@@ -50,7 +50,7 @@
 <sub> * Granska referentgruppens material för Inception-fasen</sub>  
 <sub> * Förbered 10 minuters presentation av Inception-fasen</sub>  
 
-#### MILSTEN 4. Project Phase - Elaboration (Utökad funktionalitet)
+#### [MILSTEN 4. Project Phase - Elaboration (Utökad funktionalitet)](https://github.com/1dv611-futurum-project/futurum-project/milestone/4)
 <sub>**Deadline: 29 April 2018**</sub>
 
 <sub>**Mål med milstenen:** Ärenden kan filtreras på status på klienten. Status på ärenden kan ändras på klienten, uppdateras då på servern. Mail kan skickas mellan klient, via server, ut till kund.</sub>
@@ -73,7 +73,7 @@
 <sub> * Granska referentgrupps material</sub>  
 <sub> * Förbered 10 minuters presentation av Elaboration-fasen</sub>  
 
-#### MILSTEN 5. Project Phase - Construction (Felhantering & hantering av oregistrerade kunder)
+#### [MILSTEN 5. Project Phase - Construction (Felhantering & hantering av oregistrerade kunder)](https://github.com/1dv611-futurum-project/futurum-project/milestone/5)
 <sub>**Deadline: 20 maj**</sub>
 
 <sub>**Mål med milstenen:** Inkomna mail/ärenden till Futurum Digitals supportmail kan skötas via klienten och hanteras olika på servern beroende på om de finns i vitlistan av registrerade kunder eller ej. Vilka registrerade kunder som finns på vitlistan kan styras från klienten. Mail som inte ligger på vitlistan vidarebefordras från servern till en extern mailadress. Mail skickas även till den externa mailadressen vid fel i systemet av hantering av inkommande mail/ärenden.</sub>  
@@ -97,7 +97,7 @@
 <sub> * Granska referentgruppens material för Construction-fasen</sub>  
 <sub> * Förbered 10 minuters presentation av Construction-fasen</sub>  
 
-#### MILSTEN 6. Final Approval - Transition (Fas 1)
+#### [MILSTEN 6. Final Approval - Transition (Fas 1)](https://github.com/1dv611-futurum-project/futurum-project/milestone/6)
 <sub>**Deadline: 30 maj 2018**</sub>
 
 <sub>**Mål med milstenen:** Slutleverans av systemet till kund. Presentation hålls på universitetet.</sub> 
@@ -112,7 +112,7 @@
 <sub>**Mot kunden:**  </sub>   
 <sub> * Slutleverans av systemet, sista feedback</sub>    
 
-#### MILSTEN 7. Final Approval - Transition (Fas 2)
+#### [MILSTEN 7. Final Approval - Transition (Fas 2)](https://github.com/1dv611-futurum-project/futurum-project/milestone/7)
 <sub>**Deadline: 12 juni 2018**</sub>  
 
 <sub>**Mål med milstenen:** All dokumentation klar, inlämnad, systemet överlämnat till kund.</sub> 
