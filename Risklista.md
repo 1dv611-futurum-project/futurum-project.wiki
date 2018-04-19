@@ -11,9 +11,9 @@
 |<sub>R3</sub>|<sub>[Sjukdom/närvarobrist](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r3-sjukdomn%C3%A4rvarobrist)</sub>|<sub>Minskad närvaro hos en eller flera medlemmar i gruppen, pga sjukdom, jobb, fritidsaktiviteter eller dylikt.</sub>|<sub>Hanteras löpande</sub>|<sub>9</sub>|<sub>Alla</sub>|
 |<sub>R4</sub>|<sub>[Dålig grupp-kommunikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r4-d%C3%A5lig-gruppkommunikation)</sub>|<sub>Kommunikationen inom gruppen är bristande eller otydlig och orsakar missförstånd.</sub>|<sub>Hanteras löpande</sub>|<sub>12</sub>|<sub>Alla</sub>|
 |<sub>R5</sub>|<sub>[Docker](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r5-docker)</sub>|<sub>Problem med Docker som utvecklingsplattform.</sub>|<sub>Hanterad</sub>|<sub>20</sub>|<sub>Alla</sub>|
-|<sub>R6</sub>|<sub>[IMAP](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-imap)</sub>|<sub>IMAP-modulen är svår att integrera mot.</sub>|<sub>Hanterad</sub>|<sub>20</sub>|<sub>13-14, 16, 18-21</sub>|
-|<sub>R7</sub>|<sub>[Databasproblem](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-databasproblem)</sub>|<sub>Integrationen mot databasen via Docker blir problematisk eller fungerar inte.</sub>|<sub>Hanterad</sub>|<sub>10</sub>|<sub>13, 15, 17</sub>|
-|<sub>R8</sub>|<sub>[Websocket](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r8-websocket)</sub>|<sub>Kommunikationen mellan klient och server via Websocket är problematisk eller svår att få fungerande.</sub>|<sub>Hanteras innan slutet av Elaboration-fasen</sub>|<sub>15</sub>|<sub>13-19</sub>|
+|<sub>R6</sub>|<sub>[IMAP](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r6-imap)</sub>|<sub>IMAP-modulen är svår att integrera mot.</sub>|<sub>Hanterad</sub>|<sub>20</sub>|<sub>#14-#16, #19-#22</sub>|
+|<sub>R7</sub>|<sub>[Databasproblem](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r7-databasproblem)</sub>|<sub>Integrationen mot databasen via Docker blir problematisk eller fungerar inte.</sub>|<sub>Hanterad</sub>|<sub>10</sub>|<sub>#14, #16, #18</sub>|
+|<sub>R8</sub>|<sub>[Websocket](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r8-websocket)</sub>|<sub>Kommunikationen mellan klient och server via Websocket är problematisk eller svår att få fungerande.</sub>|<sub>Hanteras innan slutet av Elaboration-fasen</sub>|<sub>15</sub>|<sub>#14-#20</sub>|
 
 
 
