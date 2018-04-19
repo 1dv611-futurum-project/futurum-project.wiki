@@ -60,7 +60,7 @@
 <sub> * Spara mail i databasen när de kommer in till servern (titel + body + kund + status + vem som har hand om ärendet)</sub>  
 <sub> * Ha klientsidor som visar ärenden baserat på status</sub>  
 <sub> * Server kan returnera ärenden baserat på status (genom websocket?)</sub>  
-<sub> * Kunna skicka mail från vår server, från dev@futurumdigital.se, till andra mailaddresser, via Zoho API</sub>  
+<sub> * Kunna skicka mail från vår server, från dev@futurumdigital.se, till andra mailaddresser</sub>  
 <sub> * Klientvy som visar ett enskilt ärende, där ansvarig för, och status på, ärendet kan ändras och en mailkonversation visas, samt mail kan skickas</sub>  
 <sub> * Websocket-förbindelse för att notifiera servern om att mail ska skickas och vart, med vilket innehåll.</sub>  
 <sub> * Uppdatera databasen när status på ett ärende ändras</sub>  
