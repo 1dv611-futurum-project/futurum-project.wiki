@@ -39,7 +39,7 @@
 |----|-----|------------|-----|
 |<sub>#13</sub>|<sub>[Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/15) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
 |<sub>#14</sub>|<sub>[Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/20) </sub>|<sub>nr.3</sub>|<sub>--</sub>|
-|<sub>#15</sub>|<sub>[Användare ska kunna ändra status på ärenden](https://github.com/1dv611-futurum-project/futurum-project/projects/2) </sub>|<sub>nr.4</sub>|<sub>#13</sub>|
+|<sub>#15</sub>|<sub>[Användare ska kunna ändra status på ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/17) </sub>|<sub>nr.4</sub>|<sub>#13</sub>|
 |<sub>#16</sub>|<sub>[Användare ska kunna se meddelande-historik av ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/24) </sub>|<sub>nr.2-4</sub>|<sub>#13</sub>|
 |<sub>#17</sub>|<sub>[Användare ska kunna lägga till mailadresser till en lista med registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/16) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
 |<sub>#18</sub>|<sub>[Användare ska kunna skicka meddelanden till ärenden via mail](https://github.com/1dv611-futurum-project/futurum-project/issues/19) </sub>|<sub>nr.4</sub>|<sub>--</sub>|
