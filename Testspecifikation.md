@@ -4,7 +4,7 @@
 ### Verktyg
 <sub>För att genomföra olika tester kommer vi att använda oss av följande verktyg:</sub>
 * <sub>**Postman**, för att testa mot olika api-routes på servern. Förutsättningen för att det här ska fungera är att man har Postman installerat lokalt och även importerat den Postman Collection som följer med systemet.</sub>
-* <sub>**Mocha, Chai och Karma**, för att kunna testa specifika funktioner eller block av kod. För att kunna köra testerna behöver man gå in i en specific Docker container och där i köra `npm run test`.</sub>
+* <sub>**Mocha, Chai, Enzyme och Karma**, för att kunna testa specifika funktioner eller block av kod. För att kunna köra testerna behöver man gå in i en specifik Docker-container och där i köra `npm run test`.</sub>
 
 ### Strategi
 <sub>Automatiska tester kommer att användas för att testa de funktionella kraven som beskrivs i kravspecifikationen. Dessa tester kan ses som unit tests och kan testa både mindre, isolerade funktioner eller hela klasser. De automatiserade testerna bör köras varje gång server- eller klientapplikationen startas.</sub>
@@ -153,7 +153,7 @@
 
 ## Testfall - Klient
 ### Automatiska tester
-<sub>För att köra de automatiska testerna behöver man bygga och gå in i Client-containern och köra `npm test`. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/client/test)</sub>
+<sub>För att köra de automatiska testerna behöver man bygga och gå in i Client-containern. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/client/test)</sub>
 
 ### Manuella tester
 #### Testfall 1 - Lägga till ny mailadress
