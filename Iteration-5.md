@@ -31,17 +31,20 @@
 |----|-----|------------|----------|-----|-----|-----|
 |<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi bekräftar att vi är på rätt spår</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Alla</sub>| 
-|<sub>Möte</sub>|<sub>Alla</sub>|<sub>Kundleverans</sub>|<sub>Vi bekräftar att vi är på rätt spår och får feedback.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Component för websocket på klienten</sub>|<sub>Vi kan kommunicera mellan klient och server</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Miranda + Jesper</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Websocket-connection startad på servern</sub>|<sub>Klienten och servern kan kommunicera med varandra</sub>|<sub>-</sub>|<sub>15</sub>|<sub>Johan</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Integrera websocket på server och klient</sub>|<sub>Klienten och servern kan kommunicera med varandra</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Miranda + Jesper + Johan</sub>| 
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Molly</sub>| 
-|<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Tester skrivs för all kod som redan finns och all ny kod som skrivs.</sub>|<sub>-</sub>|<sub>20</sub>|<sub>Alla</sub>| 
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan</sub>| 
+|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Spara undan mail i databas när de kommer in på servern</sub>|<sub>Vi kan uppdatera status på dem.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Johan</sub>|
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera status på ärenden genom websocket och spara undan i databasen</sub>|<sub>Vi kan kommunicera om statusen på ärenden till kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera asignee genom websocket</sub>|<sub>Vi kan hålla reda på vem som har hand om ett ärende</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|   
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Skicka mail till kund genom websocket</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Miranda</sub>|    
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Skicka mail till kund från server</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Johan + Molly</sub>|    
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera klient när nytt mail kommer in i redan pågående konversation</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Johan + Miranda  + Jesper</sub>|
+|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Felsök och felsäkra mailhanteringen</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Molly</sub>|  
+|<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Tester skrivs för all kod som redan finns och all ny kod som skrivs.</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>6</sub>|<sub>Alla</sub>| 
-|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 5</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
-|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll 10 minuters presentation av Inception-fasen.</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>0.5</sub>|<sub>Johan + Jesper</sub>|
-|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Delta på annan grupps Inception-genomgång.</sub>|<sub>Vi följer utvecklingprocessen.</sub>|<sub>-</sub>|<sub>0.5</sub>|<sub>Miranda + Molly</sub>|
-| | | | |<sub>Total tid i iterationen:</sub>| 87.5| |
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 6</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom dokumentation med [Elaborationgranskning](https://docs.google.com/document/d/1Y5wY5yaChtQz4VvmQoJ72TRmtN3wXmoDDyGGFxvdRys/edit) i bakhuvudet.</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>6</sub>|<sub>Alla</sub>|
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Färdigställ teknisk dokumentation.</sub>|<sub>Vi följer utvecklingprocessen.</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan</sub>|
+| | | | |<sub>Total tid i iterationen:</sub>| 80.5| |
 
 ### Mål med iterationen
 <sub>Målet med iterationen är att bli färdig med Elaboration-milstenen. Förutom att vår tekninska dokumentation ska vara klar, våra tekninska risker undanröjda och vår dokumentation inskickad till referentgrupp så innebär det här för vår egen del att vi vill ha satt upp en databas där mail sparas undan när de kommer in från mail.servern, att ärenden ska kunna filtreras baserat på status på klienten, och att klienten och servern kan kommunicera genom websocketen om statusändringar och att mail ska skickas till kund. Mail ska också faktiskt skickas ut till kunden. (se Milsten 4 [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar))</sub>
