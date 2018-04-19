@@ -22,7 +22,7 @@
 |----|-----|------------|-----|
 |<sub>#6</sub>|<sub>[Systemet ska följa en utvecklingsprocess](https://github.com/1dv611-futurum-project/futurum-project/projects/3)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
 |<sub>#7</sub>|<sub>[Systemet ska vara användarvänligt](https://github.com/1dv611-futurum-project/futurum-project/issues/46)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
-|<sub>#8</sub>|<sub>[Systemet ska tillgodose hjälpsamma felmeddelanden](https://github.com/1dv611-futurum-project/futurum-project/issues/46)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
+|<sub>#8</sub>|<sub>[Systemet ska tillgodose hjälpsamma felmeddelanden](https://github.com/1dv611-futurum-project/futurum-project/issues/151)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
 |<sub>#9</sub>|<sub>[Systemet ska vara säkert](https://github.com/1dv611-futurum-project/futurum-project/issues/47)</sub>|<sub>nr.3</sub>|<sub>#13</sub>|
 |<sub>#10</sub>|<sub>[Systemet ska följa webbstandarder](https://github.com/1dv611-futurum-project/futurum-project/issues/48)</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|
 |<sub>#11</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram](https://github.com/1dv611-futurum-project/futurum-project/issues/49)</sub>|<sub>nr.2</sub>|<sub>--</sub>|
