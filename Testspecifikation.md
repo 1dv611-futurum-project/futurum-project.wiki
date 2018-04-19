@@ -57,6 +57,7 @@
 |<sub>Server</sub>|<sub>T2</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-2---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-behöver-ej-upprepas)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T3</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-3---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-cookie-tas-bort)</sub>|<sub>Manuellt</sub>|
 |<sub>Server</sub>|<sub>T4</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - misslyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---autentisera-servern-mot-mailadressen-som-ska-bevakas---autentiering-upprepas-om-server-startas-om)</sub>|<sub>Manuellt</sub>|
+|<sub>Server</sub>|<sub>T7</sub>|<sub>[Ta emot mail som skickas till den autentierade mailadressen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---ta-emot-mail-som-skickas-till-den-autentierade-mailadressen)</sub>|<sub>Manuellt</sub>|
 
 ### Systemtest 5: Registrerade mailadresser — Funktionellt krav #17
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
@@ -151,6 +152,19 @@
 <sub>4. Välj mailen dev@futurumdigital.se.</sub><br>
 <sub>5. Tillåt inte applikationen åtkomst till mailadressen.</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 7 - Ta emot mail som skickas till den autentierade mailadressen
+<sub>**Krav som testas**: #14</sub><br>
+<sub>**Förkrav**: Server - T1</sub><br>
+<sub>**Indata**: Rubrik: Test, Innehåll: Test, mailadress: dev@futurumdigital.se</sub><br>
+<sub>**Utdata**: Ticket med rubrik och innehåll enligt ovan visas på klienten.</sub><br>
+<sub>**Kontroll av efterkrav**: Mailet har markerats som läst in dev@futurumdigitals inkorg.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Genomför Server - Testfall 1.</sub><br>
+<sub>2. Skriv ett mail från valfri mailadress till dev-mailen, enligt indata ovan.</sub><br>
+<sub>3. Vänta upp till 60 sekunder.</sub><br>
+<sub>4. Kontrollera utdata enligt ovan.</sub><br>
 <br>
 
 
