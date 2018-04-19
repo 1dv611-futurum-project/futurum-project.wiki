@@ -22,7 +22,7 @@
 <sub>Eventuella buggar som upptäcks under testprocessen ska inte pushas upp på Github utan försöka åtgärdas lokalt. Går det inte att åtgärda utan att ta hjälp av annan gruppmedlem som behöver tillgång till samma kod, ska det i så fall skapas en separat branch för att hantera buggen. Branchen får inte mergas in i master förrän buggen är fullständigt åtgärdad. Skulle en bugg mot förmodan hittas i den kod som redan ligger på Github, rapporteras det här i första hand till den som har producerat koden, och i andra hand till nästa medlem som är ansvarig inom området (klient/server). </sub>
 
 ## Systemtester
-### Systemtest 1: Säkerhet — Kvalitetskrav #9
+### Systemtest 1: Säkerhet — Kvalitetskrav #9, Funktionellt krav #25
 |<sub>Område</sub>|<sub>ID</sub>|<sub>Testfall</sub>|<sub>Testform</sub>|
 |----|--------|------------|---------|
 |<sub>Server</sub>|<sub>T1</sub>|<sub>[Autentisera servern mot mailadressen som ska bevakas - lyckad autentiering](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-1---autentisera-servern-mot-mailadressen-som-ska-bevakas---lyckad-autentisering)</sub>|<sub>Manuellt</sub>|
@@ -50,6 +50,7 @@
 |<sub>Klient</sub>|<sub>T4</sub>|<sub>[Ändra status på ärende - flerkortsvy, uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-4---%C3%84ndra-status-p%C3%A5-%C3%A4rende---flerkortsvy-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T5</sub>|<sub>[Ändra status på ärende - enskild kortvy, utan uppdatering till kund](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-5---%C3%84ndra-status-p%C3%A5-%C3%A4rende---enskild-kortvy-utan-uppdatering-till-kund)</sub>|<sub>Manuellt</sub>|
 |<sub>Klient</sub>|<sub>T6</sub>|<sub>[Tilldela ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-6---tilldela-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
+|<sub>Klient</sub>|<sub>T7</sub>|<sub>[Svara på ett ärende](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-7---svara-p%C3%A5-ett-%C3%A4rende)</sub>|<sub>Manuellt</sub>|
 
 
 ### Systemtest 4: Inkomna mail — Funktionellt krav #15, #21, #22
@@ -177,7 +178,7 @@
 ### Manuella tester
 #### Testfall 1 - Lägga till ny mailadress
 <sub>**Krav som testas**: #18</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: foretaget@foretaget.se</sub><br>
 <sub>**Utdata**: Rutan för inmatning stängs och systemet bekräftar med — "**Mailadressen har lagts till i listan.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har lagts till i kundlistan.</sub><br>
@@ -190,7 +191,7 @@
 
 #### Testfall 2 - Lägga till ny mailadress - felaktig input
 <sub>**Krav som testas**: #18</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Företaget AB. Mailadress: abc</sub><br>
 <sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Felaktigt format på mailadressen.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har *inte* lagts till i kundlistan.</sub><br>
@@ -203,7 +204,7 @@
 
 #### Testfall 3 - Lägga till ny mailadress - redan registrerad mailadress
 <sub>**Krav som testas**: #18</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad. Kund med mailadress kund@kunden.se finns redan registrerad.</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Kund med mailadress kund@kunden.se finns redan registrerad.</sub><br>
 <sub>**Indata**: Data för tilläggning av ny mailadress. Företag: Kunden AB. Mailadress: kund@kunden.se</sub><br>
 <sub>**Utdata**: Datan är fortfarande ifylld och felmeddelande visas — "**Mailadressen finns redan registrerad.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Den nya mailadressen med inmatad data har *inte* lagts till i kundlistan.</sub><br>
@@ -216,7 +217,7 @@
 
 #### Testfall 4 - Ändra status på ärende - flerkortsvy, uppdatering till kund
 <sub>**Krav som testas**: #12, #16, #20</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad och vidarebefodrat till kund.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Kortet för ärendet har uppdaterats med den nya statusen och statusfärgen. Kunden har fått ett mail om statusuppdateringen.</sub><br>
@@ -230,7 +231,7 @@
 
 #### Testfall 5 - Ändra status på ärende - enskild kortvy, utan uppdatering till kund
 <sub>**Krav som testas**: #12, #16, #20</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet visas i pop-up rutan — "**Status för ärendet har blivit uppdaterad.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Ärendet har uppdaterats med den nya statusen och statusfärgen. Kunden har *inte* fått något mail om statusuppdateringen.</sub><br>
@@ -244,8 +245,8 @@
 <br>
 
 #### Testfall 6 - Tilldela ärende
-<sub>**Krav som testas**: #23</sub><br>
-<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad. Det finns ett ärende som ej har blivit tilldelat.</sub><br>
+<sub>**Krav som testas**: #24</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett ärende som ej har blivit tilldelat.</sub><br>
 <sub>**Indata**: -</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet visas — "**Ärendet har tilldelats Sebastian Borgstedt.**"</sub><br>
 <sub>**Kontroll av efterkrav**: Ärendet har uppdaterats med den nya tilldelningen.</sub><br>
@@ -255,6 +256,21 @@
 <sub>3. Vid "TILLDELAD:", tryck i rutan för att öppna en dropdown-meny.</sub><br>
 <sub>4. Välj "Sebastian Borgstedt".</sub><br>
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+<br>
+
+#### Testfall 7 - Svara på ett ärende
+<sub>**Krav som testas**: #19</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
+<sub>**Indata**: "Vi har tagit emot ditt ärende."</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: Meddelandet dyker upp nedanför ärendeinformationen som en ny post överst i listan.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till Alla ärenden i menyn.</sub><br>
+<sub>2. Välj ett kort och klicka på ärendetiteln för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>3. Tryck på den runda knappen intill texten "Skriv ett svar". </sub><br>
+<sub>4. I rutan som öppnas, skriv indatan.</sub><br>
+<sub>5. Tryck "Skicka".</sub><br>
+<sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 
 ### Användartester
