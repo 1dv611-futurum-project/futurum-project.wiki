@@ -262,7 +262,7 @@
 <sub>**Krav som testas**: #19</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: "Vi har tagit emot ditt ärende."</sub><br>
-<sub>**Utdata**: —</sub><br>
+<sub>**Utdata**: -</sub><br>
 <sub>**Kontroll av efterkrav**: Meddelandet dyker upp nedanför ärendeinformationen som en ny post överst i listan.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till Alla ärenden i menyn.</sub><br>
