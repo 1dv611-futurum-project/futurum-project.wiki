@@ -1,5 +1,9 @@
 # Futurum
 
+<sub>**Sannolikhet** * **Konsekvens** = **Prioritet**</sub>
+
+<sub>Sannolikhet och konsekvens för riskerna värderas mellan 1 och 5, där 1 är lågt och 5 är högt. Prioriteten hos en risk räknas fram genom att gångra sannolikheten med konsekvensen. Den risk med högst värde på prioritet prioriteras högst.</sub>
+
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Beskrivning</sub>|<sub>Status</sub>|<sub>Prio</sub>|<sub>[Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub>|
 |----|-----------|-----------|-----------|--|--:|
 |<sub>R1</sub>|<sub>[Bristande kundengagemang](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista#r2-bristande-kundengagemang)</sub>|<sub>Kunden engagerar sig inte i projektet i form av feedback eller är svår att få tag i.</sub>|<sub>Hanteras löpande</sub>|<sub>6</sub>|<sub>Alla</sub>|
@@ -14,10 +18,6 @@
 
 
 ***
-
-<sub>**Sannolikhet** * **Konsekvens** = **Prioritet**</sub>
-
-<sub>Sannolikhet och konsekvens för riskerna värderas mellan 1 och 5, där 1 är lågt och 5 är högt. Prioriteten hos en risk räknas fram genom att gångra sannolikheten med konsekvensen. Den risk med högst värde på prioritet prioriteras högst.</sub>
 
 ## R1. Bristande kundengagemang
 <sub>**Sannolikhet**: 2</sub> | <sub>**Konsekvens**: 3</sub> | <sub>**Prioritet**: 6</sub>
