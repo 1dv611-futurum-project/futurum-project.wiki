@@ -47,6 +47,7 @@
 |<sub>#21</sub>|<sub>[Vid oväntade fel ska mail vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/22) </sub>|<sub>nr.5</sub>|<sub>--</sub>|
 |<sub>#22</sub>|<sub>[Användare ska kunna få upp en vy med detaljerad information om ett ärende](https://github.com/1dv611-futurum-project/futurum-project/issues/148) </sub>|<sub>nr.4</sub>|<sub>#16</sub>|
 |<sub>#23</sub>|<sub>[Användare ska kunna tilldela en ansvarig till ett ärende](https://github.com/1dv611-futurum-project/futurum-project/issues/149) </sub>|<sub>nr.4</sub>|<sub>#22</sub>|
+|<sub>#24</sub>|<sub>[Användare ska kunna autentisera sig mot Gmail](https://github.com/1dv611-futurum-project/futurum-project/issues/149) </sub>|<sub>nr.4</sub>|<sub></sub>|
 
 ### Tester
 <sub>För en lista över systemtester och testfall som testar kraven, se [testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>
