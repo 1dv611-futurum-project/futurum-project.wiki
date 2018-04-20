@@ -15,7 +15,14 @@
 ![Klass mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu)</sub>
 
+### Node
 ![Klassdiagram node](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
+
+### React
+
+* <sub>SPA med hashrouting</sub>
+* <sub>Admins gränssnitt för ärendehantering</sub>
+* <sub>Eventemitter/reciever genom websocket till serverappen.</sub>
 
 ### Node
 
@@ -23,9 +30,3 @@
 * <sub>IMAP events google mail.</sub>
 * <sub>Databashantering till och från lokal MongoDB.</sub>
 * <sub>Eventemitter/reciever genom websocket till klientappen.</sub>
-
-### React
-
-* <sub>SPA med hashrouting</sub>
-* <sub>Admins gränssnitt för ärendehantering</sub>
-* <sub>Eventemitter/reciever genom websocket till serverappen.</sub>
