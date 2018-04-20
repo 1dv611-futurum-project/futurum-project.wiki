@@ -15,6 +15,8 @@
 ![Klass mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu)</sub>
 
+![Klassdiagram node](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
+
 ### Node
 
 * <sub>Authentisering genom OAuth2 Google mail.</sub>
