@@ -29,7 +29,7 @@
 |<sub>[StatusSelect.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/StatusSelect/StatusSelect.unit.spec.tsx)</sub>|<sub>#16</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Otestade delar av systemet
-* <sub>Testfall 1-10</sub> 
+* <sub>Följande testfall: T1.4, T2-3, T4.5, T5.6, T6.5, T7, T8.6, T9-10</sub> 
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
