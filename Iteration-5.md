@@ -30,14 +30,14 @@
 |----|-----|------------|----------|-----|-----|-----|
 |<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi bekräftar att vi är på rätt spår</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Alla</sub>| 
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan</sub>| 
-|<sub>Applikation</sub>|<sub>13-20</sub>|<sub>Spara undan mail i databas när de kommer in på servern</sub>|<sub>Vi kan uppdatera status på dem.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Johan</sub>|
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera status på ärenden genom websocket och spara undan i databasen</sub>|<sub>Vi kan kommunicera om statusen på ärenden till kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera asignee genom websocket</sub>|<sub>Vi kan hålla reda på vem som har hand om ett ärende</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|   
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Skicka mail till kund genom websocket</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Miranda</sub>|    
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Skicka mail till kund från server</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Johan + Molly</sub>|    
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Uppdatera klient när nytt mail kommer in i redan pågående konversation</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Johan + Miranda  + Jesper</sub>|
-|<sub>Applikation</sub>|<sub>16, 17, 20</sub>|<sub>Felsök och felsäkra mailhanteringen</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Molly</sub>|  
+|<sub>Applikation</sub>|<sub>3, 16, 17, 18, 24</sub>|<sub>Göra databasmodeller</sub>|<sub>Vi kan spara undan mailärenden</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan</sub>| 
+|<sub>Applikation</sub>|<sub>3, 16, 17, 18, 24</sub>|<sub>Spara undan mail i databas när de kommer in på servern</sub>|<sub>Vi kan uppdatera status på dem.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Johan</sub>|
+|<sub>Applikation</sub>|<sub>16</sub>|<sub>Uppdatera status på ärenden genom websocket och spara undan i databasen</sub>|<sub>Vi kan kommunicera om statusen på ärenden till kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|
+|<sub>Applikation</sub>|<sub>24</sub>|<sub>Uppdatera asignee genom websocket</sub>|<sub>Vi kan hålla reda på vem som har hand om ett ärende</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Jesper</sub>|   
+|<sub>Applikation</sub>|<sub>19, 20</sub>|<sub>Skicka mail till kund genom websocket</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>3</sub>|<sub>Johan + Miranda</sub>|    
+|<sub>Applikation</sub>|<sub>19, 20</sub>|<sub>Skicka mail till kund från server</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Johan + Molly</sub>|    
+|<sub>Applikation</sub>|<sub>17</sub>|<sub>Uppdatera klient när nytt mail kommer in i redan pågående konversation</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>10</sub>|<sub>Johan + Miranda  + Jesper</sub>|
+|<sub>Applikation</sub>|<sub>14, 15, 17, 19-22</sub>|<sub>Felsök och felsäkra mailhanteringen</sub>|<sub>Vi kan kommunicera med kund</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Molly</sub>|  
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Tester skrivs för all kod som redan finns och all ny kod som skrivs.</sub>|<sub>-</sub>|<sub>12</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>6</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för iteration 6</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
