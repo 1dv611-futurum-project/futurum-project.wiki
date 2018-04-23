@@ -76,6 +76,18 @@
 ## Testfall - Server
 
 ### Automatiska tester
+#### Förkrav
+<sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:
+```
+IMAP_USER=[mailadressen appen körs mot]
+IMAP_FORWARDING_ADDRESS=[mailaddressen mail ska vidarebefodras till]
+IMAP_REDIRECT_URL=[redirect-URL som stämmer överens med det registerarde projektet hos google]
+IMAP_CLIENT_ID=[CLient ID från det registerade projektet hos google]
+IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
+```
+</sub>
+
+#### Procedur
 <sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`. Testerna på servern körs sedan i node-containern genom `npm test`-kommandot och använder mocha och chai. Det fullständiga kommandot för att köra testerna är alltså, efter att man försökrat sig om att docker byggts och körts igång, `docker exec -t -i futurumproject_node_1 npm run test`. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
 
 ### Manuella tester
