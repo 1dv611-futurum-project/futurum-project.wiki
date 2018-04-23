@@ -6,7 +6,6 @@
 <sub>Vi har slutfört det grundläggande arbetet med de sista tekniska riskerna kring websocket och email. Vi har gjort en första leverans till kunden under veckan och fått bra feedback om att vi är på rätt väg. Vi lyckades till slut få upp en websocket som fungerar bra mellan servern och klienten. Vihar också fortsatt med att få klart tester för de redan implementerade delarna av systemet, samt med förbättring av koden som redan finns på plats. Vi har enats om en databasdesign och börjat jobba med modeller för den, och fått upp grundläggande funktionalitet för att skicka, svara på och vidarebefodra mail från servern. Vi har också deltagit i en presentation av Inception-fasen samt granskat en annan grupp. </sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-(Uppdateras måndag 23/4 efter iterationen är slut.)  
 <sub>[Toggle-rapport Iteration 4](reports/toggl_iteration_4.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
@@ -17,8 +16,8 @@
 |<sub>1</sub>|<sub>22</sub>|<sub>16.5</sub>|<sub>19.5</sub>|<sub>25</sub>|<sub>83</sub>|
 |<sub>2</sub>|<sub>20.5</sub>|<sub>13.5</sub>|<sub>21.5</sub>|<sub>31.5</sub>|<sub>87</sub>|
 |<sub>3</sub>|<sub>19</sub>|<sub>17</sub>|<sub>19.5</sub>|<sub>20.5</sub>|<sub>76</sub>|
-|<sub>4</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>72</sub>|<sub>57.5</sub>|<sub>72.5</sub>|<sub>91.5</sub>|<sub>293.5</sub>|
+|<sub>4</sub>|<sub>20</sub>|<sub>22.5</sub>|<sub>20</sub>|<sub>20</sub>|<sub>82.5</sub>|
+|<sub>Total tid</sub>|<sub>92</sub>|<sub>80</sub>|<sub>92.5</sub>|<sub>111.5</sub>|<sub>376</sub>|
 
 ## Denna iteration
 
