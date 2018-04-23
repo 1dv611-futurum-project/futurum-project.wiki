@@ -91,15 +91,30 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 <sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`. Testerna på servern körs sedan i node-containern genom `npm test`-kommandot och använder mocha och chai. Det fullständiga kommandot för att köra testerna är alltså, efter att man försökrat sig om att docker byggts och körts igång, `docker exec -t -i futurumproject_node_1 npm run test`. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
 
 ### Manuella tester
+#### Förkrav
+<sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:
+```
+IMAP_USER=[mailadressen appen körs mot]
+IMAP_FORWARDING_ADDRESS=[mailaddressen mail ska vidarebefodras till]
+IMAP_REDIRECT_URL=[redirect-URL som stämmer överens med det registerarde projektet hos google]
+IMAP_CLIENT_ID=[CLient ID från det registerade projektet hos google]
+IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
+```
+Du måste ha tillgång till lösenordet till den mail som uppges som IMAP_USER i .env-filen.
+</sub>
+
+#### Procedur
+För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`.
+
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
 <sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
-<sub>**Förkrav**: Rensa webbläsaren från cookies.</sub><br>
-<sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
+<sub>**Förkrav**: Förkrav enligt ovan. Rensa webbläsaren från cookies.</sub><br>
+<sub>**Indata**: .env enligt ovan. Lösenord till den uppgivna testmailen.</sub><br>
 <sub>**Utdata**: Redirect till /</sub><br>
 <sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
 <sub>**Genomförande**:</sub><br>
-<sub>1. Starta applikationen med docker-compose.</sub><br>
-<sub>2. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
+<sub>1. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
+<sub>2. Starta applikationen med `docker-compose up -d` och verifiera att den har gått igång utan problem.</sub><br>
 <sub>3. Öppna adressen / i valfri webbläsare.</sub><br>
 <sub>4. Bli redirectad till googles oauth-tjänst..</sub><br>
 <sub>5. Välj mailen dev@futurumdigital.se.</sub><br>
@@ -138,21 +153,21 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 <sub>**Kontroll av efterkrav**: En cookie som heter jwt har lagrats i webbläsaren.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Testfall 1.</sub><br>
-<sub>2. Starta om servern.</sub><br>
+<sub>2. Starta om servern genom `docker-compose stop node` och `docker-compose up -d node`.</sub><br>
 <sub>3. Ladda om sidan på path /.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
 #### Testfall 5 - Autentisera servern mot mailadressen som ska bevakas - misslyckad autentisering
 <sub>**Krav som testas**: #9</sub><br>
-<sub>**Förkrav**: -</sub><br>
-<sub>**Indata**: .env-fil med variablerna IMAP_CLIENT_ID, IMAP_CLIENT_SECRET och IMAP_USER, kopplade till mailadressen som applikationen kopplas upp mot.</sub><br>
+<sub>**Förkrav**: Förkrav enligt ovan. Rensa webbläsaren från cookies.</sub><br>
+<sub>**Indata**: .env enligt ovan. Felaktigt lösenord till den uppgivna testmailen.</sub><br>
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
 <sub>**Kontroll av efterkrav**: -</sub><br>
 <sub>**Genomförande**:</sub><br>
-<sub>1. Starta applikationen med docker-compose.</sub><br>
-<sub>2. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
-<sub>3. Öppna adressen /node/auth/google i valfri webbläsare.</sub><br>
-<sub>4. Välj mailen dev@futurumdigital.se.</sub><br>
+<sub>1. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
+<sub>2. Starta applikationen med `docker-compose up -d`.</sub><br>
+<sub>3. Öppna adressen / i valfri webbläsare.</sub><br>
+<sub>4. Välj mailen som är uppgiven i -env-filen som IMAP_USER.</sub><br>
 <sub>5. Uppge ett inkorrekt lösenord.</sub><br>
 <sub>6. Tillåt applikationen åtkomst till mailadressen.</sub><br>
 <sub>7. Kontrollera förväntat resultat enligt ovan.</sub><br>
@@ -164,10 +179,10 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 <sub>**Utdata**: Redirect till /node/auth/google/callback?error=access_denied#</sub><br>
 <sub>**Kontroll av efterkrav**: -</sub><br>
 <sub>**Genomförande**:</sub><br>
-<sub>1. Starta applikationen med docker-compose.</sub><br>
-<sub>2. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
-<sub>3. Öppna adressen /node/auth/google i valfri webbläsare.</sub><br>
-<sub>4. Välj mailen dev@futurumdigital.se.</sub><br>
+<sub>1. Placera .env-filen i node mappen, bredvid package.json.</sub><br>
+<sub>2. Starta applikationen med `docker-compose up -d`.</sub><br>
+<sub>3. Öppna adressen / i valfri webbläsare.</sub><br>
+<sub>4. Välj mailen som är uppgiven i -env-filen som IMAP_USER.</sub><br>
 <sub>5. Tillåt inte applikationen åtkomst till mailadressen.</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
@@ -175,12 +190,12 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 #### Testfall 7 - Ta emot mail som skickas till den autentierade mailadressen
 <sub>**Krav som testas**: #15</sub><br>
 <sub>**Förkrav**: Server - T1</sub><br>
-<sub>**Indata**: Rubrik: Test, Innehåll: Test, mailadress: dev@futurumdigital.se</sub><br>
+<sub>**Indata**: Rubrik: Test, Innehåll: Test, mailadress: [samma som IMAP_USER i .env]</sub><br>
 <sub>**Utdata**: Ticket med rubrik och innehåll enligt ovan visas på klienten.</sub><br>
-<sub>**Kontroll av efterkrav**: Mailet har markerats som läst in dev@futurumdigitals inkorg.</sub><br>
+<sub>**Kontroll av efterkrav**: Mailet har markerats som läst i den givla mailens inkorg inkorg.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Genomför Server - Testfall 1.</sub><br>
-<sub>2. Skriv ett mail från valfri mailadress till dev-mailen, enligt indata ovan.</sub><br>
+<sub>2. Skriv ett mail från valfri mailadress till testmailen, enligt indata ovan.</sub><br>
 <sub>3. Vänta upp till 60 sekunder.</sub><br>
 <sub>4. Kontrollera utdata enligt ovan.</sub><br>
 <br>
