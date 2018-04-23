@@ -116,7 +116,7 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 <sub>2. Starta applikationen med `docker-compose up -d` och verifiera att den har gått igång utan problem.</sub><br>
 <sub>3. Öppna adressen / i valfri webbläsare.</sub><br>
 <sub>4. Bli redirectad till googles oauth-tjänst..</sub><br>
-<sub>5. Välj mailen dev@futurumdigital.se.</sub><br>
+<sub>5. Välj mailen som uppgavs som IMAP_USER i `.env`-filen.</sub><br>
 <sub>6. Uppge det korrekta lösenordet.</sub><br>
 <sub>7. Tillåt applikationen åtkomst till mailadressen.</sub><br>
 <sub>8. Kontrollera förväntat resultat enligt ovan.</sub><br>
