@@ -76,7 +76,7 @@
 ## Testfall - Server
 
 ### Automatiska tester
-<sub>För att köra de automatiska testerna behöver man bygga och gå in i node-containern. Testerna körs genom `npm test`-kommandot och använder mocha och chai. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
+<sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`. Testerna på servern körs sedan i node-containern genom `npm test`-kommandot och använder mocha och chai. Det fullständiga kommandot för att köra testerna är alltså, efter att man försökrat sig om att docker byggts och körts igång, `docker exec -t -i futurumproject_node_1 npm run test`. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test)</sub>
 
 ### Manuella tester
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
