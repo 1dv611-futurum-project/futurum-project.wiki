@@ -92,7 +92,7 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 
 ### Manuella tester
 #### Förkrav
-<sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:
+<sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:</sub>
 ```
 IMAP_USER=[mailadressen appen körs mot]
 IMAP_FORWARDING_ADDRESS=[mailaddressen mail ska vidarebefodras till]
@@ -100,11 +100,10 @@ IMAP_REDIRECT_URL=[redirect-URL som stämmer överens med det registerarde proje
 IMAP_CLIENT_ID=[CLient ID från det registerade projektet hos google]
 IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 ```
-Du måste ha tillgång till lösenordet till den mail som uppges som IMAP_USER i .env-filen.
-</sub>
+<sub>Du måste ha tillgång till lösenordet till den mail som uppges som IMAP_USER i .env-filen.</sub>
 
 #### Procedur
-För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`.
+<sub>För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`.</sub>
 
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
 <sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
