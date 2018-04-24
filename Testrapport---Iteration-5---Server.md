@@ -49,7 +49,7 @@
 
 #### Postman
 
-Utöver detta kan Postman-tester köras mot API:t. Största delen av den kommunikativa funktionaliteten i programmet ligger i websocketen, och Postmantesterna testar därför endast autentieringen. Efetrsom autentieringen sker genom en dynamiskt skapad cookie baserat på oauth-inloggning testar Postmantesterna enbart att alla routes där en request görs utan korrekt Cookie omdirigerar användaren till att logga in med Oauth hos Google. För att köra Postmantesterna se till att systemet är uppe enligt ovan, stå i services/node/test/postman-test, och kör kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.
+<sub>Utöver detta kan Postman-tester köras mot API:t. Största delen av den kommunikativa funktionaliteten i programmet ligger i websocketen, och Postmantesterna testar därför endast autentieringen. Efetrsom autentieringen sker genom en dynamiskt skapad cookie baserat på oauth-inloggning testar Postmantesterna enbart att alla routes där en request görs utan korrekt Cookie omdirigerar användaren till att logga in med Oauth hos Google. För att köra Postmantesterna se till att systemet är uppe enligt ovan, stå i services/node/test/postman-test, och kör kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.</sub>
 
 |<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
 |----|--------|------------|
