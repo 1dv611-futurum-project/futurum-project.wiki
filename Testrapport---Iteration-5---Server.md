@@ -57,7 +57,7 @@
 
 ### Otestade delar av systemet
 * <sub>Fler automatiska tester behöver skrivas för integreringen mot databasen allteftersom den utvecklas.</sub>  
-* <sub>Postman eller manuella tester bör användas för att testa de routes som finns.</sub>  
+* <sub>Integrationstester saknas, främst relevant för servern i den mån att bristen på integration gör det omöjligt att testa hela emailfunktionaliteten utan att ändra i källkoden.</sub>
 
 ### Analys
 <sub>Testfallen och testinstruktionerna har uppdaterats för manuella och automatiska testfall på klienten. Automatiska tester har skrivits färdigt för Email-hanteringen på servern. Regressionstester görs och systemet funkar fortfarande De delar av systemet som finns känns stabila. Fler manuella tester behöver skrivas för mailhanteringen för att testa att skicka, vidarebefodra och svara på mail allteftersom funktionaliteten utvecklas, men i nuläget är mailhanteringen testad till den nivå som är möjlig med automatiska tester när ingen integration finns mot klienten. Delarna är testade med en hybrid av automatiska och manuella tester som inte gör sig väl i skrift. Fler manuella tester för mailhantering kommer att skrivas när integreringen mot klienten är klar. Det viktigaste är att komma igång med nu är att att hålla databastestningen uppdaterad. Snart behöver vi börja skriva end-to-end tester för hela systemet. En del buggar hittades och åtgärdades under veckans tetning vad gäller mailhanteringen, inga större kända buggar löper vidare in i nästa vecka.</sub>
