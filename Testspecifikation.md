@@ -346,5 +346,3 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 <sub>5. Tryck "Skicka".</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br>
 <br>
-
-### Användartester
