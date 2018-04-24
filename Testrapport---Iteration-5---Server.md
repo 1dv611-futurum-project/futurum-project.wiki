@@ -2,7 +2,7 @@
 <sub>**Datum:** 27/4 -18</sub>  
 <sub>**Version av systemet:** [v0.4](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.4)</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10, Chrome 65 x64</sub>  
-<sub>**Systemtest:** Regression: 1-4, Nya tester: 2, 3, 4. Se [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>  
+<sub>**Systemtest:** Regression: 1-4, Nya tester: 1-4. Se [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>  
 
 ### Manuella testfall och status
 <sub>För en beskrivning av testfallen, se [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>    
@@ -46,6 +46,14 @@
 |<sub>[imap-connection-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-connection-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[imap-handler-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-handler-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[mail-sender-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/mail-sender-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+
+#### Postman
+
+Utöver detta kan Postman-tester köras mot API:t. Största delen av den kommunikativa funktionaliteten i programmet ligger i websocketen, och Postmantesterna testar därför endast autentieringen. Efetrsom autentieringen sker genom en dynamiskt skapad cookie baserat på oauth-inloggning testar Postmantesterna enbart att alla routes där en request görs utan korrekt Cookie omdirigerar användaren till att logga in med Oauth hos Google. För att köra Postmantesterna se till att systemet är uppe enligt ovan, stå i services/node/test/postman-test, och kör kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.
+
+|<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
+|----|--------|------------|
+|<sub>[Futurum.postman_collection.json](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/postman-tests/Futurum.postman_collection.json)</sub>|<sub>#9</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Otestade delar av systemet
 * <sub>Fler automatiska tester behöver skrivas för integreringen mot databasen allteftersom den utvecklas.</sub>  
