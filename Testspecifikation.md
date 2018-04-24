@@ -75,8 +75,7 @@
 
 ## Testfall - Server
 
-### Automatiska tester
-#### Förkrav
+#### Förkrav för testning på servern
 <sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:
 ```
 IMAP_USER=[mailadressen appen körs mot]
@@ -87,23 +86,18 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 ```
 </sub>
 
+<sub>För de manuella testerna måste du även ha tillgång till lösenordet till den mail som uppges som IMAP_USER i .env-filen.</sub>
+
+### Automatiska tester
+
 #### Procedur
-<sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`. Testerna på servern körs sedan i node-containern genom `npm test`-kommandot och använder mocha och chai. Det fullständiga kommandot för att köra testerna är alltså, efter att man försökrat sig om att docker byggts och körts igång, `docker exec -t -i futurumproject_node_1 npm run test`. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test). Utöver detta kan Postman-tester köras mot API:t. Största delen av den kommunikativa funktionaliteten i programmet ligger i websocketen, och Postmantesterna testar därför endast autentieringen. Efetrsom autentieringen sker genom en dynamiskt skapad cookie baserat på oauth-inloggning testar Postmantesterna enbart att alla routes där en request görs utan korrekt Cookie omdirigerar användaren till att logga in med Oauth hos Google. För att köra Postmantesterna se till att systemet är uppe enligt ovan, stå i services/node/test/postman-test, och kör kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.</sub>
+<sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d`. Testerna på servern körs sedan i node-containern med hjälp av `npm test`-kommandot och använder sig av mocha och chai. Det fullständiga kommandot för att köra testerna är med andra ord (efter att man har försäkrat sig om att Docker är igång som det ska) `docker exec -t -i futurumproject_node_1 npm run test`.</sub>  
+
+<sub>Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test). Utöver det här, kan också Postman-tester köras mot API:t. Större delen av kommunikationen mellan klient och server hanteras av Websocketen, och Postman-testerna testar därför endast av autentiseringen. Eftersom denna sker genom en dynamiskt skapad cookie som baseras på en OAuth-inloggning, testar Postman-testerna enbart att alla routes där en request görs utan korrekt cookie omdirigerar användaren till att logga in med OAuth hos Google. För att köra Postman-testerna, se till att systemet är uppe enligt ovan, navigera till `services/node/test/postman-test` i terminalen, och kör sedan kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.</sub>
 
 ### Manuella tester
-#### Förkrav
-<sub>En .env fil måste ha lagts i roten av `src`-mappen i node-containern. Filen måste innehålla följande variabler:</sub>
-```
-IMAP_USER=[mailadressen appen körs mot]
-IMAP_FORWARDING_ADDRESS=[mailaddressen mail ska vidarebefodras till]
-IMAP_REDIRECT_URL=[redirect-URL som stämmer överens med det registerarde projektet hos google]
-IMAP_CLIENT_ID=[CLient ID från det registerade projektet hos google]
-IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
-```
-<sub>Du måste ha tillgång till lösenordet till den mail som uppges som IMAP_USER i .env-filen.</sub>
-
 #### Procedur
-<sub>För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d` eller `docker-compose up -d --build`.</sub>
+<sub>För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d`.</sub>
 
 #### Testfall 1 - Autentisera servern mot mailadressen som ska bevakas - lyckad autentisering
 <sub>**Krav som testas**: #9, #14-#15, #17-#19, #21-#22</sub><br>
@@ -205,9 +199,13 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 
 ## Testfall - Klient
 ### Automatiska tester
-<sub>För att köra de automatiska testerna behöver man bygga och gå in i Client-containern och köra `npm test`. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här.](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/client/test)</sub>
+#### Procedur
+<sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d`. Gå sedan in i Client-containern och kör `npm test`. Testerna körs med Karma i en "Chromium Headless Browser"-miljö, och använder enzyme, mocha och chai för att simulera klienten och exekvera testerna. Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/client/test).</sub>
 
 ### Manuella tester
+#### Procedur
+<sub>För att köra de manuella testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d`.</sub>
+
 #### Testfall 1 - Lägga till ny mailadress
 <sub>**Krav som testas**: #18</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
