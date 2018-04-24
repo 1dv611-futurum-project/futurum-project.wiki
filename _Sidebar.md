@@ -41,9 +41,6 @@
 <sub>[**Arbetsprocessen**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)</sub><br>
 <sub>[**Länksamling**](https://github.com/1dv611-futurum-project/futurum-project/wiki/L%C3%A4nksamling)</sub>
 
-<sub>**Imlementation av moduler**</sub><br>
-<sub>[**Imap**](https://github.com/1dv611-futurum-project/futurum-project/wiki/imap)</sub>
-
 <sub>**Mötesanteckningar**</sub><br>
 <sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
 <sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
