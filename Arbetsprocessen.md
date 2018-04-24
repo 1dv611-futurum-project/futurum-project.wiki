@@ -47,7 +47,7 @@ $ git checkout master && git merge [server/client]
 <sub>En normal arbetsprocess för att skapa ett nytt issue kan se ut som följande:</sub>
 
 <sub>1. Skapa ett nytt issue (`New issue`).</sub>  
-<sub>2. Sätt en lämplig rubrik, kategoriserad under antingen Dokumentation, Applikation, Kundhantering eller Handledning (ex. `Dokumentation - Färdigställ projektplan`).</sub>  
+<sub>2. Sätt en lämplig rubrik, kategoriserad under antingen Dokumentation, Applikation, Bugg, Testning, Kundhantering eller Handledning (ex. `Dokumentation - Färdigställ projektplan`).</sub>  
 <sub>3. Tilldela issuet till personen/personerna det berör.</sub>  
 <sub>4. Lägg till korrekt Milestone och projekt för issuet (Iterationshantering).</sub>  
 <sub>5. Tagga issuet med relevanta taggar för iterationsnummer och prioritering.</sub>  
