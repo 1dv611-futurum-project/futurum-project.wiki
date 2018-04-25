@@ -93,13 +93,7 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 #### Procedur
 <sub>För att köra de automatiska testerna behöver man bygga projektet och se till att det är uppe och igång med `docker-compose up -d`. Testerna på servern körs sedan i node-containern med hjälp av `npm test`-kommandot och använder sig av mocha och chai. Det fullständiga kommandot för att köra testerna är med andra ord (efter att man har försäkrat sig om att Docker är igång som det ska) `docker exec -t -i futurumproject_node_1 npm run test`.</sub>  
 
-<sub>Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test). Utöver det här, kan också Postman-tester köras mot API:t. Större delen av kommunikationen mellan klient och server hanteras av Websocketen, och Postman-testerna testar därför endast av autentiseringen. Eftersom denna sker genom en dynamiskt skapad cookie som baseras på en OAuth-inloggning, testar Postman-testerna enbart att alla routes där en request görs utan korrekt cookie omdirigerar användaren till att logga in med OAuth hos Google. För att köra Postman-testerna, se till att systemet är uppe enligt ovan, navigera till </sub>
-<sub>
-```
-services/node/test/postman-test
-``` 
-</sub>
-<sub> i terminalen, och kör sedan kommandot </sub>
+<sub>Alla tester ska gå igenom för varje iteration. De automatiska testerna [hittar ni här](https://github.com/1dv611-futurum-project/futurum-project/tree/master/services/node/test). Utöver det här, kan också Postman-tester köras mot API:t. Större delen av kommunikationen mellan klient och server hanteras av Websocketen, och Postman-testerna testar därför endast av autentiseringen. Eftersom denna sker genom en dynamiskt skapad cookie som baseras på en OAuth-inloggning, testar Postman-testerna enbart att alla routes där en request görs utan korrekt cookie omdirigerar användaren till att logga in med OAuth hos Google. För att köra Postman-testerna, se till att systemet är uppe enligt ovan, navigera till `services/node/test/postman-test` i terminalen, och kör sedan kommandot: </sub>
 <sub>
 ```
 newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json
