@@ -10,6 +10,7 @@ Till att rendera och presentera data på klientsidan har vi valt att använda Re
 
 ### Design
 **Patterns**
+
 På designnivå har vi strukturerat upp sockethanteringen i ett factorypattern på både server- och klientsida.
 
 Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och komponentstruktur, som bygger up en "single-page-application".
