@@ -1,4 +1,4 @@
-<sub>Följande leveranser planeras genomföras mot kund.</sub>
+<sub>Följande leveranser av färdigställd funktionalitet planeras genomföras mot kund.</sub>
 
 |<sub>Datum</sub>|<sub>Namn</sub>|<sub>Status</sub>|
 |-------|------------|-------|
