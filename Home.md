@@ -28,7 +28,7 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Milstenar](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar)<br>
 [Risklista](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)<br>
 [Backlog](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)<br>
-[Kravspecification](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)<br>
+[Kravspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)<br>
 [Arkitektur](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)<br>
 [Design-mockup](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)<br>
 [Testspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)<br>
@@ -46,6 +46,9 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Milstenar](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar)<br>
 [Leveransschema](https://github.com/1dv611-futurum-project/futurum-project/wiki/Leveransschema)<br>
 [Risklista](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)<br>
+[Backlog](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)<br>
+[Kravspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)<br>
+[Användarfall](https://github.com/1dv611-futurum-project/futurum-project/wiki/Användarfall)<br>
 
 [Arkitektur](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)<br>
 [Design-mockup](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)<br>
