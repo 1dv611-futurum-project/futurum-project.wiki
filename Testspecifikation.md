@@ -99,12 +99,12 @@ IMAP_CLIENT_SECRET=[Client secret från det registrerade projektet hos google]
 services/node/test/postman-test
 ``` 
 </sub>
-<sub>i terminalen, och kör sedan kommandot </sub>
+<sub> i terminalen, och kör sedan kommandot </sub>
 <sub>
 ```
 newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json
 ```
-.</sub>
+</sub>
 
 ### Manuella tester
 #### Procedur
