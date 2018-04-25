@@ -32,7 +32,7 @@
 
 <sub>**Beskrivning**: De timmar som tilldelats projektgruppen räcker inte till för att färdigställa produkten.
 <br/>**Bevakningsstrategi**: Alla i gruppen ansvarar för att i god tid vara med och försöka avgöra ifall tiden blir för knapp. Projektledaren har ett extra ansvar att hålla koll på de återstående timmarna för projektet genom sammanställning av tidsrapporter.
-<br/>**Konsekvensstrategi**: Det är svårt att minska konsekvensen av risken, då projektet behöver färdigställas i så stor mån som möjligt innan slutleverans mot kund. Fokus bör dock i första hand ligga på att få ordning på grundfunktionaliteten som efterfrågats av kund för att göra denna leveransklar. Först efter det kan "onödig tid" läggas på extra funktionalitet och förfiningar.
+<br/>**Konsekvensstrategi**: Det är svårt att minska konsekvensen av risken, då projektet behöver färdigställas i så stor mån som möjligt innan slutleverans mot kund. Fokus bör dock i första hand ligga på att få ordning på grundfunktionaliteten som efterfrågats av kund och att göra denna leveransklar. Först efter det kan "onödig tid" läggas på extra funktionalitet och förfiningar.
 <br/>**Sannolikhetsstrategi**: I god tid ta oss an de större uppgifter som vi tror kan vara tidskrävande och därmed minimera sannolikheten.</sub>
 
 ## R3. Sjukdom/närvarobrist
@@ -62,7 +62,7 @@
 ## R6. IMAP
 <sub>**Sannolikhet**: 4</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 20</sub>
 
-<sub>**Beskrivning**: IMAP-modulen som är nödvändig för att integrera mot kundens inkorg och hantera mail är svårhanterligt eller problematiskt.
+<sub>**Beskrivning**: IMAP-modulen som är nödvändig för att integrera mot kundens inkorg och hantera mail är svårhanterligt eller problematisk.
 <br/>**Bevakningsstrategi**: Alla i gruppen ansvarar för att basfunktionalitet implementeras i tid och är fungerande, de i gruppen som jobbar främst med servern har ett extra ansvar. Risken bevakas kontinuerligt under utvecklingens och integrationens gång.
 <br/>**Konsekvensstrategi**: Tyvärr är det svårt att minska konsekvensen då hela applikationen förlitar sig på att kunna integrera mot kundens inkorg. Fungerar inte detta blir hela applikationen fallande. Så tidigt som möjligt bör en integrering påbörjas för att eventuellt hinna med att (om behovet finns) istället göra en skräddarsydd lösning.
 <br/>**Sannolikhetsstrategi**: Genom att låta alla i gruppen engagera sig och försöka förstå hur integrationen mot IMAP fungerar ökar sannolikheten att eventuella problem som stöts på inte känns främmande utan istället blir hanterbara. Integrationen bör inte heller ligga på endast en specifik person.</sub>
@@ -73,7 +73,7 @@
 <sub>**Beskrivning**: Integrationen mot databasen via Docker blir problematisk eller fungerar inte.
 <br/>**Bevakningsstrategi**: Alla i gruppen ansvarar för att bevaka risken kontinuerligt under utvecklingens tidiga stadier, de som främst arbetar med servern har ett extra ansvar. Vi sätter upp produktionsmiljön med Docker även som utvecklingsmiljö och testar tidigt.
 <br/>**Konsekvensstrategi**: I nuläget är databasen uppsatt som en egen container i Docker. För att minska konsekvensen av eventuella integrationsproblem skulle vi istället kunna lägga databasen i samma container som servern.
-<br/>**Sannolikhetsstrategi**: Se till att utvecklings- och produktionsmiljö via Docker är detsamma för att minimerar sannolikheten att stöta på eventuella problem vid produktionssättning. Kontinuerligt genomföra tester mot databasen och även testköra en produktionssättning tidigt.</sub>
+<br/>**Sannolikhetsstrategi**: Se till att utvecklings- och produktionsmiljö för Docker är detsamma för att minimera sannolikheten att stöta på eventuella problem vid produktionssättning. Kontinuerligt genomföra tester mot databasen och även testköra en produktionssättning tidigt.</sub>
 
 ## R8. Websocket
 <sub>**Sannolikhet**: 3</sub> | <sub>**Konsekvens**: 5</sub> | <sub>**Prioritet**: 15</sub>
