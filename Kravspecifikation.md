@@ -1,6 +1,6 @@
-## Administrationspanel för hantering av support-ärenden via mail
+## Administrationspanel för hantering av supportärenden via mail
 
-<sub>Systemet erbjuder en administrationspanel för hantering av support-ärenden på webben. Systemet används av de ansvariga för support-ärenden hos Futurum Digital, och fungerar som en prototyp av företagets framtida support-hantering. Det är därför viktigt att systemet är riktat dels mot användaren men också programmeraren.</sub>
+<sub>Systemet erbjuder en administrationspanel för hantering av supportärenden på webben. Systemet används av de ansvariga för supportärenden hos Futurum Digital, och fungerar som en prototyp av företagets framtida supporthantering. Det är därför viktigt att systemet är riktat dels mot användaren men också programmeraren.</sub>
 
 <sub>För mer information och status om de olika kraven, **besök de issues som är kopplade till kraven**. För att följa prioriteringen av kraven, kolla in de olika processerna.</sub>
 
@@ -11,7 +11,7 @@
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|
 |----|-----|------------|-----|
 |<sub>#1</sub>|<sub>Systemet ska använda Docker</sub>|<sub>--</sub>|<sub>--</sub>|
-|<sub>#2</sub>|<sub>Systemet ska använda Node.js</sub>|<sub>nr.1</sub>|<sub>#1</sub>|
+|<sub>#2</sub>|<sub>Systemet ska använda NodeJS</sub>|<sub>nr.1</sub>|<sub>#1</sub>|
 |<sub>#3</sub>|<sub>Systemet ska använda MongoDB</sub>|<sub>nr.1</sub>|<sub>#2</sub>|
 |<sub>#4</sub>|<sub>Systemet ska använda ReactJS</sub>|<sub>nr.1</sub>|<sub>#2</sub>|
 |<sub>#5</sub>|<sub>Systemet ska använda Websockets</sub>|<sub>nr.1</sub>|<sub>#2</sub>|
@@ -50,7 +50,7 @@
 |<sub>#25</sub>|<sub>[Användare ska kunna autentisera sig mot Gmail via OAuth](https://github.com/1dv611-futurum-project/futurum-project/issues/150) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|
 
 #### Användarfall
-<sub>För utförligare förklaring av de funktionella kraven, [kolla in användarfallen här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
+<sub>För en utförligare förklaring av de funktionella kraven, [läs mer i användarfallen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall).</sub><br>
 
 ### Tester
 <sub>För en lista över systemtester och testfall som testar kraven, se [Testspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>
