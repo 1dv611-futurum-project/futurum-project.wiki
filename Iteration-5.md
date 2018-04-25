@@ -50,9 +50,9 @@
 
 #### Risker som ska hanteras 
 <sub>   
-R2. Tidsbrist.    
-R7. Databasproblem.          
-R8. Websocket.  
+* <sub>R2. Tidsbrist.</sub>   
+* <sub>R7. Databasproblem.</sub>       
+* <sub>R8. Websocket.</sub>
 </sub>   
 
 #### Uppgifter för att hantera riskerna
