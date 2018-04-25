@@ -1,25 +1,23 @@
-## Produktion
-* NGIN-X, localhost
-* Automatisk omstart?
+### Produktion
+Applikationen kommer isoleras i en Docker-miljö med fyra kontainrar. En vardera för Node-servern, React-klienten, lokal MongDB och NGINX. Applikationen är då förberedd att Produktionssättas lokalt hos Futurum Digital och exponeras genom NGINX.
 
-## Språk
+### Språk och tekniker
+Vi använder Typescript genomgående på både server samt klient. 
 
-## Design
+I samarbete med Futurum Digital har vi valt att använda Node som plattform till Servern och följande bibliotek: Express för hosting och routing, Imap till att hantera mail-trafik in och ut från servern, SocketIO till websocketkommunikation internt mellan klient och server, XOAuth2 för autentisering mot Gmail, Mongoose till dokumentdatabasen och ett antal hjälpbibliotek (se package.json i node foldern).
 
-## Övergripande arkitektur
+Till att rendera och presentera data på klientsidan har vi valt att använda React och Sass till styling. Genom Wepack-dev-server sköts utvecklingsarbetet smidigt och efterliknar kommande produktionsmiljö.
 
-## Noteringar
+### Design
+**Patterns**
+På designnivå har vi strukturerat upp sockethanteringen i ett factorypattern på både server- och klientsida.
 
-Nodeserver som lyssnar på inkommande mail till support@futurum.digital. Vid nytt mail ska detta kollas mot en “white list”, som innehåller godkända e-postadresser. <br>
+Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och komponentstruktur, som bygger up en "single-page-application".
 
-Om adressen är i white list ska servern lagra mailets innehåll, subject och avsändare i MongoDB, samt passa det vidare ner till en React-app via WebSockets.
+Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en huvudkontroller för hela serverapplikationen. I emailhanteringen har detta implementerats genom events-eventemitter medans socketfactory klassen levererar data genom typade kanaler med callback funktionalitet.
 
-Om adressen INTE är i whitelist ska mailet istället vidarebefordras till hi@futurum.digital.
+För att få så refaktorerbar kod som möjligt har vi hållit oss till att modellera stora delar av koden genom att skapa klasser som ärver av lämpliga och mestadels egenkonstruerade interface.
 
-Om ett meddelande av någon som helst orsak INTE sparas i MongoDB eller INTE kan skickas via WebSocket, ska ett meddelande gå till hi@futurum.digital med innehållet i det inskickade mailet.
+**Databasdesign**
+MongoDB är en dokumentdatabas som lämpar sig väl till mindre datamängder. Vi har skapat modeller som överensstämmer med dataflödena i applikationen, där uppdelningen är "ticket"-modell, "customer"-modell, "settings"-modell. En "ticket" skapas som ett eget object med kundinformation, datum, status, tilldelning till anställd och en lista utav konversationen.
 
-Det är fritt fram att välja vilken miljö, t ex TypeScript eller ES7 osv som körs på servern. Det som önskas är tydliga designmönster och kod som ser likadan ut oavsett vem som skrivit. Här är linters till er hjälp.
-
-Tänk noga igenom hur ni ska hantera WebSockets, och skapa en struktur för detta. Väldigt lätt att den blir en hemsk soppa annars. Tänk också på vad som ska hända vid uppkoppling, nedkoppling, saker som går snett osv (men bygg agilt - ni kommer stöta på saker förr eller senare ändå så planera inte tills ni blir gråhåriga). Vill ni inte använda rena WebSockets kan ni använda libs, så länge de är kompatibla med React. Vi har upplevt att bygga en egen liten abstraktion över native WebSocket ofta är lättare än att använda t ex Socket.io då den abstraherar bort väldigt mycket. Kravet för detta projekt är endast senaste Chrome som target.
-
-Använd gärna väl etablerade npm packages för att ni ska slippa återuppfinna hjulet. Använd INTE alpha, beta eller saker som funnits mindre än 1 år, eller inte längre underhålls.
