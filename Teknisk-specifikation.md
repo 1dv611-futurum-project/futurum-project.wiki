@@ -20,5 +20,6 @@ Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en 
 För att få så refaktorerbar kod som möjligt har vi hållit oss till att modellera stora delar av koden genom att skapa klasser som ärver av lämpliga och mestadels egenkonstruerade interface.
 
 **Databasdesign**
+
 MongoDB är en dokumentdatabas som lämpar sig väl till mindre datamängder. Vi har skapat modeller som överensstämmer med dataflödena i applikationen, där uppdelningen är "ticket"-modell, "customer"-modell, "settings"-modell. En "ticket" skapas som ett eget object med kundinformation, datum, status, tilldelning till anställd och en lista utav konversationen.
 
