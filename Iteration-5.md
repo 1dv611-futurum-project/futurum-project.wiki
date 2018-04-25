@@ -49,11 +49,9 @@
 <sub>Målet med iterationen är att bli färdig med Elaboration-milstenen. Förutom att vår tekniska dokumentation ska vara klar, våra tekniska risker undanröjda och vår dokumentation inskickad till referentgrupp så innebär det här för vår egen del att vi vill ha satt upp en databas där mail sparas undan när de kommer in från mail-servern, att ärenden ska kunna filtreras baserat på status på klienten, och att klienten och servern kan kommunicera genom websocketen om statusändringar och att mail ska skickas till kund. Mail ska också faktiskt skickas ut till kunden. (se Milsten 4 [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar))</sub>
 
 #### Risker som ska hanteras 
-<sub>   
 * <sub>R2. Tidsbrist.</sub>   
 * <sub>R7. Databasproblem.</sub>       
 * <sub>R8. Websocket.</sub>
-</sub>   
 
 #### Uppgifter för att hantera riskerna
 * <sub>Kommunicera mellan klienten och servern genom en websocket.</sub>
