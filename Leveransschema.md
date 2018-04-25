@@ -11,7 +11,7 @@
 
 ## Milsten 3: Delleverans av systemet
 <sub>**Datum för leverans**: 18 april 2018</sub>  
-<sub>**Leveranssätt**: Demonstrering av applikationen via skärmdelning (Google Hangouts)</sub>
+<sub>**Leveranssätt**: Demonstration av applikationen via skärmdelning (Google Hangouts)</sub>
 
 <sub>**Levererad funktionalitet**:  
 Klienten har ett fullständigt skelett för React-applikationen enligt design mock-up. Servern är integrerad mot mailservern genom IMAP och kan ta emot nya mail. Klient och server kommunicerar genom en Websocket och inkomna mail dyker upp som nya ärende-kort i realtid på klienten.</sub>
