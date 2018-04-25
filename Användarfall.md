@@ -4,10 +4,10 @@
  <sub>2. Systemet frågar om användaren vill autentisera och tillåta applikationen åtkomst till mailen</sub><br>
  <sub>3. Systemet omdirigerar användaren till Googles OAuth-tjänst</sub><br>
  <sub>4. Googles inloggningstjänst ber om användarnamn och lösenord</sub><br>
- <sub>5. Google autentierar användaren och dirigerar tillbaka användaren till systemet</sub>
+ <sub>5. Google autentiserar användaren och dirigerar tillbaka användaren till systemet</sub>
 
 ## Alternativa scenarion
-<sub>2b. Användaren tillåter inte autentiering</sub><br>
+<sub>2b. Användaren tillåter inte autentisering</sub><br>
 * <sub>I. Google dirigerar tillbaka användaren till systemet</sub><br>
 * <sub>II. Systemet visar ett felmeddelande om att autentiseringen inte tilläts</sub><br>
 * <sub>III. Steg 2 i huvudscenario</sub>
@@ -20,7 +20,7 @@
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
 * <sub> #25</sub>
 
-# UC2 Lägga till avsändare till registret
+# UC2 Lägga till ny registrerad användare
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC1</sub>
 
@@ -32,7 +32,7 @@
 
 ## Alternativa scenarion
 <sub>4a. Systemet kunde inte registrera avsändaren (adress finns redan, fel format på mailadress, fel format på företagsnamn)</sub><br>
-* <sub>I. Systemet visar ett felmeddelande/sub><br>
+* <sub>I. Systemet visar ett felmeddelande</sub><br>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
 * <sub> #18</sub>
@@ -66,7 +66,7 @@
 * <sub> #20</sub>
 * <sub> #23</sub>
 
-# UC4 Sätta tilldelad ansvarig på ärende
+# UC4 Tilldela ett ärende
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC1</sub><br>
 <sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub><br>
