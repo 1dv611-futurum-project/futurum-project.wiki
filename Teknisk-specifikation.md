@@ -9,6 +9,10 @@ I samarbete med Futurum Digital har vi valt att använda Node som plattform till
 Till att rendera och presentera data på klientsidan har vi valt att använda React och Sass till styling. Genom Wepack-dev-server sköts utvecklingsarbetet smidigt och efterliknar kommande produktionsmiljö.
 
 ### Design
+**Databasdesign**
+
+MongoDB är en dokumentdatabas som lämpar sig väl till mindre datamängder. Vi har skapat modeller som överensstämmer med dataflödena i applikationen, där uppdelningen är "ticket"-modell, "customer"-modell, "settings"-modell. En "ticket" skapas som ett eget object med kundinformation, datum, status, tilldelning till anställd och en lista utav konversationen.
+
 **Patterns**
 
 På designnivå har vi strukturerat upp sockethanteringen i ett factorypattern på både server- och klientsida.
@@ -18,8 +22,3 @@ Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och kompone
 Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en huvudkontroller för hela serverapplikationen. I emailhanteringen har detta implementerats genom events-eventemitter medans socketfactory klassen levererar data genom typade kanaler med callback funktionalitet.
 
 För att få så refaktorerbar kod som möjligt har vi hållit oss till att modellera stora delar av koden genom att skapa klasser som ärver av lämpliga och mestadels egenkonstruerade interface.
-
-**Databasdesign**
-
-MongoDB är en dokumentdatabas som lämpar sig väl till mindre datamängder. Vi har skapat modeller som överensstämmer med dataflödena i applikationen, där uppdelningen är "ticket"-modell, "customer"-modell, "settings"-modell. En "ticket" skapas som ett eget object med kundinformation, datum, status, tilldelning till anställd och en lista utav konversationen.
-
