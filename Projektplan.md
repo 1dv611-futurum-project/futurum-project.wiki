@@ -43,7 +43,8 @@
 Timmarna ska spenderas som **20** timmar per vecka, per person, under projektets gång. </sub>
 
 ## Tidsplan för projektet
-<sub>Projektet genomförs som en OpenUP-process på macro-nivå, och är uppdelad i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.</sub>
+<sub>Projektet genomförs som en OpenUP-process på macro-nivå, och är uppdelad i fyra cykler: *Inception*, *Elaboration*, *Construction* och *Transition*.</sub>  
+<sub>Det finns även ett fastställt [leveransschema](https://github.com/1dv611-futurum-project/futurum-project/wiki/Leveransschema) för leveranser av färdigställd funktionalitet mot kund.</sub>
 
 |<sub>Vecka</sub>|<sub>Milstenar</sub> |<sub>Delresultat</sub> |
 |----|-----------|--------------:|
