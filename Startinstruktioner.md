@@ -65,7 +65,7 @@
 
 [![Cred8](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)
 
-### Initiera -env-filen
+## Initiera -env-filen
 * <sub>Gå till foldern `/services/node` i projektet.</sub>
 * <sub>Skapa en fil som heter `.env` (notera punkten).</sub>
 * <sub>Spara filen med följande variabler inlagda:</sub>
