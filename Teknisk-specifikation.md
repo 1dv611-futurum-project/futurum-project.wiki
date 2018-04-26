@@ -4,7 +4,7 @@
   ### Språk och tekniker
 <sub>Vi använder Typescript genomgående på både server samt klient.</sub> 
 
-<sub>I samarbete med Futurum Digital har vi valt att använda Node som plattform till Servern och följande bibliotek: Express för hosting och routing, Imap till att hantera mail-trafik in från servern, Gmails API för mail-trafik ut från servern, SocketIO till websocketkommunikation internt mellan klient och server, XOAuth2 för autentisering mot Gmail, Mongoose till dokumentdatabasen och ett antal hjälpbibliotek (se package.json i node foldern).</sub>
+<sub>I samarbete med Futurum Digital har vi valt att använda [Node.js](https://nodejs.org/en/about/) som plattform till Servern och följande bibliotek: [Express](https://expressjs.com/) för hosting och routing, Imap till att hantera mail-trafik in från servern, Gmails API för mail-trafik ut från servern, [SocketIo](https://www.npmjs.com/package/socket.io) till websocketkommunikation internt mellan klient och server, XOAuth2 för autentisering mot Gmail, [Mongoose](https://www.npmjs.com/package/mongoose) till dokumentdatabasen och ett antal hjälpbibliotek (se package.json i node foldern).</sub>
 
 <sub>Till att rendera och presentera data på klientsidan har vi valt att använda React och Sass till styling. Genom Wepack-dev-server sköts utvecklingsarbetet smidigt och efterliknar kommande produktionsmiljö.</sub>
 
