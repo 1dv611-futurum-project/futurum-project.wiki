@@ -17,6 +17,6 @@ För att starta upp projektet gör följande:
 2. Navigera till [Google Cloud Platform](https://console.cloud.google.com/).
 3. Acceptera Terms of Service:
 
-![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
+[![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
 
 4. Bla.
