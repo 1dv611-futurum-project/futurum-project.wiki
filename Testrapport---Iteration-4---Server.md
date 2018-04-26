@@ -1,5 +1,5 @@
 ### Info
-<sub>**Datum:** 13/4 -18</sub>  
+<sub>**Datum:** 20/4 -18</sub>  
 <sub>**Version av systemet:** [v0.3](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.3)</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10, Chrome 65 x64</sub>  
 <sub>**Systemtest:** Regression: 1-4, Nya tester: 3-4. Se [här](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation).</sub>  
