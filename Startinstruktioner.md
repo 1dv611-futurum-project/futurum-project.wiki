@@ -34,3 +34,31 @@
 [![API2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)
 
 [![API3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)
+
+<sub>6. Skapa credentials för projektet.</sub>
+
+[![Cred1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)
+
+[![Cred2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred2.jpg)
+
+[![Cred3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred3.jpg)
+
+<sub>7. Fyll i `http://127.0.0.1:8080/node/auth/google/callback` som Authorized redirect URIs och välj Create ClientID:</sub>
+
+[![Cred4](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred4.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred4.jpg)
+
+<sub>7. Fyll i valfri mailadress och namn här:</sub>
+
+[![Cred5](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred5.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred5.jpg)
+
+<sub>8. Välj "I'll do this later" på frågan om du vill ladda ner credentials:</sub>
+
+[![Cred6](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred6.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred6.jpg)
+
+<sub>9. Välj istället namnet på dina credentials:</sub>
+
+[![Cred7](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred7.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred7.jpg)
+
+<sub>10. Och notera "Client ID" och "Client secret" härifrån:</sub>
+
+[![Cred8](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)
