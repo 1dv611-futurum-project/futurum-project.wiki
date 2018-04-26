@@ -34,4 +34,4 @@
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
 ### Analys
-<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Den funktionalitet som finns på klienten fungerar som förväntat enligt testerna. Nästa steg är att utöka integrationen och kommunikationen mellan klient och server via Websocketen för att kunna testa resterande testfall som berör kundlistan och få fullständig funktionalitet kring tilldelning/statusuppdatering av ärenden.</sub>
