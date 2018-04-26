@@ -22,9 +22,9 @@
 
 <sub>**Arkitekturella mönster**</sub>
 
-<sub>På designnivå har vi strukturerat upp sockethanteringen i ett factorypattern på både server- och klientsida.</sub>
+<sub>På designnivå har vi strukturerat upp sockethanteringen i ett [factorypattern](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)) på både server- och klientsida.</sub>
 
-<sub>Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och komponentstruktur, som bygger up en "single-page-application".</sub>
+<sub>Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och komponentstruktur, som bygger up en ["single-page-application"](https://en.wikipedia.org/wiki/Single-page_application).</sub>
 
 <sub>Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en huvudkontroller för hela serverapplikationen. I emailhanteringen har detta implementerats genom [events-eventemitter](https://www.npmjs.com/package/EventEmitter) medans socketfactory klassen levererar data genom typade kanaler med callback funktionalitet.</sub>
 
