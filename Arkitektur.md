@@ -9,21 +9,21 @@
 <sub>_Observera att klassdiagram och skisser kan skilja sig mot nuvarande implementation (se datum). Vid slutleverens av systemet kommer samtliga modeller stämma överens med faktisk implementation._</sub>
 
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
-<sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _,                    senast ändrad i iteration 2._</sub>
+<sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _senast ändrad i iteration 2._</sub>
 <br>
 
 ![Mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
-<sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu) _,                    senast ändrad i iteration 2._</sub>
+<sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu) _senast ändrad i iteration 2._</sub>
 <br>
 
 ### Klassdiagram
 ***Server***
 ![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
-<sub>_,                    Senast ändrad i iteration 4._</sub>
+<sub>_Senast ändrad i iteration 4._</sub>
 <br><br><br>
 ***Klient***
 ![Klient](https://go.gliffy.com/go/share/image/sdo18fasym3ps8o2mj30.png?utm_medium=live-embed&utm_source=custom)
-<sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _,                    senast ändrad i iteration 4._</sub>
+<sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _senast ändrad i iteration 4._</sub>
 <br>
 
 * <sub>React-klient</sub>
