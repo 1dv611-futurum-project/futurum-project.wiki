@@ -35,4 +35,4 @@
 * <sub>Postman eller manuella tester bör användas för att testa de routes som finns.</sub>  
 
 ### Analys
-<sub>Autentieringen av servern och autentieringen av avändaren sker nu i ett enda steg mot Googles OAuth-tjänst, så testfallen har skrivits om och förtydligats. Automatiska tester har skrivit för databashanteringen på servern, viket betyder att hela servern utom IMAP-hanteringen nu testas antingen automatiskt eller manuellt. De delar av systemet som finns känns stabila. Det viktigaste att komma igång med nu är integrationstestning mellan servern och klienten, samt automatiska tester för IMAP och rester av mailhanteringen.</sub>
+<sub>Autentieringen av servern och autentieringen av användaren sker nu i ett enda steg mot Googles OAuth-tjänst, så testfallen har skrivits om och förtydligats. Automatiska tester har skrivit för databashanteringen på servern, vilket betyder att hela servern utom IMAP-hanteringen nu testas antingen automatiskt eller manuellt. De delar av systemet som finns känns stabila. Det viktigaste att komma igång med nu är integrationstestning mellan servern och klienten, samt automatiska tester för IMAP och rester av mailhanteringen.</sub>
