@@ -1,11 +1,11 @@
 ## Översikt
-<sub>Följande behövs för att kunna använda applikationen lokalt:</sub>
+<sub>Följande behövs för att kunna köra applikationen lokalt:</sub>
 * <sub>Ett projekt hos Google.</sub>
-* <sub>En .env fil med korrekta variabler inalgda.</sub>
+* <sub>En .env fil med korrekta variabler inlagda.</sub>
 * <sub>Docker installerat.</sub>
 * <sub>En nedklonad kopia av projektet.</sub>
 
-<sub>För att starta upp projektet gör följande:</sub>
+<sub>För att starta upp projektet, gör följande:</sub>
 * <sub>Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
 * <sub>[Sätt upp ett projekt hos google](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner#s%C3%A4tt-upp-ett-projekt-hos-google).</sub>
 * <sub>[Initiera .env-filen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner#initiera--env-filen) och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
@@ -65,8 +65,8 @@
 
 [![Cred8](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)
 
-## Initiera -env-filen
-* <sub>Gå till foldern `/services/node` i projektet.</sub>
+## Initiera .env-filen
+* <sub>Gå till mappen `/services/node` i projektet.</sub>
 * <sub>Skapa en fil som heter `.env` (notera punkten).</sub>
 * <sub>Spara filen med följande variabler inlagda:</sub>
 ```
