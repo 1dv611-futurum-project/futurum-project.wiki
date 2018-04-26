@@ -12,8 +12,11 @@
 
 ## Klassdiagram
 
-![Klass mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
+![Server](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu)</sub>
+
+[Klient](https://go.gliffy.com/go/share/image/sdo18fasym3ps8o2mj30.png?utm_medium=live-embed&utm_source=custom)
+<sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0)</sub>
 
 ### Node
 ![Klassdiagram node](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
