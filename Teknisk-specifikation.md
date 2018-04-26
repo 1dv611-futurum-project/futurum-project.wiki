@@ -26,7 +26,7 @@
 
 <sub>Klienten är strukturerad enligt klassisk Reactdesign med kontainer- och komponentstruktur, som bygger up en "single-page-application".</sub>
 
-<sub>Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en huvudkontroller för hela serverapplikationen. I emailhanteringen har detta implementerats genom events-eventemitter medans socketfactory klassen levererar data genom typade kanaler med callback funktionalitet.</sub>
+<sub>Eventemitters sköter dataleverens till app.ts som agerar likt ett nav eller en huvudkontroller för hela serverapplikationen. I emailhanteringen har detta implementerats genom [events-eventemitter](https://www.npmjs.com/package/EventEmitter) medans socketfactory klassen levererar data genom typade kanaler med callback funktionalitet.</sub>
 
 <sub>För att få så refaktorerbar kod som möjligt har vi hållit oss till att modellera stora delar av koden genom att skapa klasser som ärver av lämpliga och mestadels egenkonstruerade interface.</sub>
 
