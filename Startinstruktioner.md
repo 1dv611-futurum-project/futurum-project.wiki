@@ -7,7 +7,7 @@
 
 <sub>För att starta upp projektet gör följande:</sub>
 1. <sub>Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
-2. <sub>[Sätt upp ett projekt hos google]().</sub>
+2. <sub>[Sätt upp ett projekt hos google](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner#sätt-upp-ett-projekt-hos-Google).</sub>
 3. <sub>[Initiera .env-filen]() och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
 4. <sub>[Installera Docker](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md).</sub>
 5. <sub>[Starta](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md) projektet med `docker-compose`, stående i projektets rot-folder.</sub>
