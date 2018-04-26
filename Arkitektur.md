@@ -19,7 +19,7 @@
 ![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
 <sub>_Senast ändrad i iteration 4._</sub><br><br>
 ***Klient***
-![Klient](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0)
+![Klient](https://go.gliffy.com/go/share/image/sdo18fasym3ps8o2mj30.png?utm_medium=live-embed&utm_source=custom)
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _, senast ändrad i iteration 4._</sub>
 
 * <sub>React-klient</sub>
