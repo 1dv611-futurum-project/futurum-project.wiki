@@ -6,16 +6,16 @@
 * <sub>En nedklonad kopia av projektet.</sub>
 
 <sub>För att starta upp projektet gör följande:</sub>
-<sub>1.</sub> <sub>Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
-<sub>2.</sub> <sub>[Sätt upp ett projekt hos google](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner#s%C3%A4tt-upp-ett-projekt-hos-google).</sub>
-<sub>3.</sub> <sub>[Initiera .env-filen]() och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
-<sub>4.</sub> <sub>[Installera Docker](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md).</sub>
-<sub>5.</sub> <sub>[Starta](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md) projektet med `docker-compose`, stående i projektets rot-folder.</sub>
+* <sub>Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
+* <sub>[Sätt upp ett projekt hos google](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner#s%C3%A4tt-upp-ett-projekt-hos-google).</sub>
+* <sub>[Initiera .env-filen]() och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
+* <sub>[Installera Docker](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md).</sub>
+* <sub>[Starta](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md) projektet med `docker-compose`, stående i projektets rot-folder.</sub>
 
 ## Sätt upp ett projekt hos Google
-<sub>1. Logga in på valfritt Google-konto.</sub>
-<sub>2. Navigera till [Google Cloud Platform](https://console.cloud.google.com/).</sub>
-<sub>3. Acceptera Terms of Service:</sub>
+* <sub> Logga in på valfritt Google-konto.</sub>
+* <sub> Navigera till [Google Cloud Platform](https://console.cloud.google.com/).</sub>
+* <sub> Acceptera Terms of Service:</sub>
 
 [![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
 
@@ -64,3 +64,16 @@
 <sub>10. Och notera "Client ID" och "Client secret" härifrån:</sub>
 
 [![Cred8](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)
+
+### Initiera -env-filen
+* <sub>Gå till foldern `/services/node` i projektet.</sub>
+* <sub>Skapa en fil som heter `.env` (notera punkten).</sub>
+* <sub>Spara filen med följande variabler inlagda:</sub>
+```
+IMAP_USER=[Den mailadress du vill koppla upp applikationen mot för att ta emot mail.]
+IMAP_FORWARDING_ADDRESS=[Den mailaddress du vill ha mail vidarebefodrade till, när sådan funktionalitet är påkallad.]
+IMAP_REDIRECT_URL=http://127.0.0.1:8080/node/auth/google/callback
+IMAP_CLIENT_ID=[Ditt noterade Client ID från Google-projektet ovan.]
+IMAP_CLIENT_SECRET=[Din noterade Client secret från Google-projektet ovan.]
+
+```
