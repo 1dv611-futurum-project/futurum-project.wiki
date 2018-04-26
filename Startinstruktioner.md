@@ -35,6 +35,8 @@
 
 [![API3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)
 
+[![API4](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api4.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api4.jpg)
+
 <sub>6. Skapa credentials för projektet.</sub>
 
 [![Cred1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)
