@@ -49,4 +49,4 @@
 * <sub>Postman eller manuella tester bör användas för att testa de routes som finns.</sub>  
 
 ### Analys
-<sub>Automatiska tester har börjat skrivas för Email-hanteringen på servern, och manuella tester har skrivits för att testa de integrerade email-funktioner som finns. De delar av systemet som finns känns stabila. Det viktigaste är att komma igång med nu är fler automatiska tester för IMAP och resten av mailhanteringen, samt att hålla databastesntnigen uppdaterad. Fler manuella tester för mailhantering kommer att skrivas när integreringen mot klienten är klar.</sub>
+<sub>Automatiska tester har börjat skrivas för Email-hanteringen på servern, och manuella tester har skrivits för att testa de integrerade email-funktioner som finns. De delar av systemet som finns känns stabila. Det viktigaste att komma igång med nu är fler automatiska tester för IMAP och resten av mailhanteringen, samt att hålla databastestningen uppdaterad. Fler manuella tester för mailhantering kommer att skrivas när integreringen mot klienten är klar.</sub>
