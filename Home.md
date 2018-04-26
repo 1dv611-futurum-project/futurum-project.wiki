@@ -51,7 +51,7 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Användarfall](https://github.com/1dv611-futurum-project/futurum-project/wiki/Användarfall)<br>
 
 [Arkitektur](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)<br>
-Teknisk specifikation<br>
+[Teknisk specifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Teknisk-specifikation)<br>
 [Design-mockup](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)<br>
 [Testspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)<br>
 [Testrapporter](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)<br>
