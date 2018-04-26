@@ -11,7 +11,7 @@ Futurum Digital
 
 **Ämne**<br>
 Kurs 1DV611<br>
-Program WP Linneaus University
+Program WP Linnéuniversitetet
 
 ----------------------------
 
@@ -57,4 +57,4 @@ Teknisk specifikation<br>
 [Testrapporter](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)<br>
 [Arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)<br>
 
-Iterationer
+[Iteration 0](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230) | [Iteration 1](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1) | 
