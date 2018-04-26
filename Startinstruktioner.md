@@ -29,4 +29,8 @@
 
 <sub>5. Aktivera Google+ och Gmail APIerna genom att gå till projektets Dashboard, välja 'Enable APIs and Services', söka upp Gmail och Google+ och aktivera dem:</sub>
 
+[![API1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api1.jpg)
 
+[![API2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)
+
+[![API3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)
