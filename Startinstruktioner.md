@@ -6,11 +6,11 @@
 * <sub>En nedklonad kopia av projektet.</sub>
 
 <sub>För att starta upp projektet gör följande:</sub>
-<sub>1. Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
-<sub>2. [Sätt upp ett projekt hos google]().</sub>
-<sub>3. [Initiera .env-filen och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
-<sub>4. [Installera Docker](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md).</sub>
-<sub>5. [Starta](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md) projektet med `docker-compose`, stående i projektets rot-folder.</sub>
+<sub> 1. Klona ned [projektet](https://github.com/1dv611-futurum-project/futurum-project) från `master` med kommandot `git clone https://github.com/1dv611-futurum-project/futurum-project`.</sub>
+<sub> 2. [Sätt upp ett projekt hos google]().</sub>
+<sub> 3. [Initiera .env-filen och placera den i foldern `/services/node`, bredvid `package.json`.</sub>
+<sub> 4. [Installera Docker](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md).</sub>
+<sub> 5. [Starta](https://github.com/1dv611-futurum-project/futurum-project/blob/master/README.md) projektet med `docker-compose`, stående i projektets rot-folder.</sub>
 
 ## Sätt upp ett projekt hos Google
 <sub>1. Logga in på valfritt Google-konto.</sub>
