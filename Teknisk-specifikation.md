@@ -1,5 +1,5 @@
   ### Produktion
-<sub>Applikationen kommer isoleras i en Docker-miljö med fyra kontainrar. En vardera för Node-servern, React-klienten, lokal MongDB och NGINX. Applikationen är då förberedd att produktionssättas lokalt hos Futurum Digital och exponeras genom NGINX.</sub>
+<sub>Applikationen kommer isoleras i en [Docker](https://www.docker.com/)-miljö med fyra kontainrar. En vardera för Node-servern, React-klienten, lokal MongDB och NGINX. Applikationen är då förberedd att produktionssättas lokalt hos Futurum Digital och exponeras genom [NGINX](https://www.nginx.com/resources/wiki/).</sub>
 
   ### Språk och tekniker
 <sub>Vi använder Typescript genomgående på både server samt klient.</sub> 
