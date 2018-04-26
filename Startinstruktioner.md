@@ -19,4 +19,14 @@ För att starta upp projektet gör följande:
 
 [![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
 
-4. Bla.
+4. Skapa ett nytt projekt och döp det till valfritt namn:
+
+[![Projekt1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj1.jpg)
+
+[![Projekt2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj2.jpg)
+
+[![Projekt3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj3.jpg)
+
+5. Aktivera Google+ och Gmail APIerna.
+
+
