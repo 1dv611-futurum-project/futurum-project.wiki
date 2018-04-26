@@ -1,4 +1,3 @@
-## Arkitektur
 <sub>**Futurum Support är en webbapplikation strukturerad i en layered arkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
 
 <sub>_Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar organisationens befintliga system i tekniker liksom utseendet. Kunden kan då enklare följa utvecklingsprocessen och får därmed en möjlighet till kontinuerligt inflytande. Det förenklar även framtida vidareutveckling och integration av systemet._</sub>
