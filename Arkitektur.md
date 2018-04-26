@@ -9,7 +9,7 @@
 <sub>_Observera att klassdiagram och skisser kan skilja sig mot nuvarande implementation (se datum). Vid slutleverens av systemet kommer samtliga modeller stämma överens med faktisk implementation._</sub>
 
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
-<sub align="right">[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _, senast ändrad i iteration 2._</sub>
+<div align="right">[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _, senast ändrad i iteration 2._</div>
 
 ![Mockup](https://go.gliffy.com/go/share/image/sr6iclkcbyywsisdyw0a.png?utm_medium=live-embed&utm_source=custom)
 <sub align="right">[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu) _, senast ändrad i iteration 2._</sub>
