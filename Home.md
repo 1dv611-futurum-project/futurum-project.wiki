@@ -57,4 +57,4 @@ Teknisk specifikation<br>
 [Testrapporter](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)<br>
 [Arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)<br>
 
-[Iteration 0](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230) | [Iteration 1](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1) | 
+[Iteration 0](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230) | [Iteration 1](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1) | [Iteration 2](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2) | [Iteration 3](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-3) | [Iteration 4](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-4) | [Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-5) 
