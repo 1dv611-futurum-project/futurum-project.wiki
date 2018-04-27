@@ -16,55 +16,72 @@
 <sub>För att komma igång med utveckling av applikationen, följ instruktionerna för uppstart av projektet enligt ovan. Öppna källkoden i valfri utvecklingsmiljö. Följ sedan processen som beskriven under [arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen), samt använd dig av relevanta [docker-kommandon](https://github.com/1dv611-futurum-project/futurum-project). För utveckling på klienten kan det vara värt att notera att startkommandot i Dockerfilen på client-branchen är anpassat för utveckling, och startar applikationen från `react-dev-server` med hot-reload aktiverat.</sub>
 
 ## Sätt upp ett projekt hos Google
-* <sub> Logga in på valfritt Google-konto.</sub>
-* <sub> Navigera till [Google Cloud Platform](https://console.cloud.google.com/).</sub>
-* <sub> Acceptera Terms of Service:</sub>
+<sub> Logga först in på valfritt Google-konto och navigera till [Google Cloud Platform (https://console.cloud.google.com/). Följ sedan följande instruktioner: </sub>
+<sub> 1. Acceptera Terms of Service:</sub>
 
 [![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
 
-<sub>4. Skapa ett nytt projekt och döp det till valfritt namn:</sub>
+<sub> 2. Välj "Select a project":</sub>
 
 [![Projekt1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj1.jpg)
 
+<sub> 3. Tryck på plusset för att skapa ett nytt projekt:</sub>
+
 [![Projekt2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj2.jpg)
+
+<sub> 4. Dör projektet till varlfritt namn och välj "Create":</sub>
 
 [![Projekt3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/proj3.jpg)
 
-<sub>5. Aktivera Google+ och Gmail APIerna genom att gå till projektets Dashboard, välja 'Enable APIs and Services', söka upp Gmail och Google+ och aktivera dem:</sub>
+<sub>Aktivera Google+ och Gmail APIerna genom att gå till projektets Dashboard, välja 'Enable APIs and Services', söka upp Gmail och Google+ och aktivera dem:</sub>
+
+<sub>5. Gå till projektets Dashboard:</sub>
 
 [![API1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api1.jpg)
 
+<sub> 6. Välj ditt projekt:</sub>
+
 [![API2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api2.jpg)
+
+<sub> 7. Välj 'Enable APIs and Services':</sub>
 
 [![API3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api3.jpg)
 
+<sub> 8. Sök upp Gmail och välj "Enable" för att aktivera:</sub>
+
 [![API4](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api4.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/api4.jpg)
 
-<sub>6. Skapa credentials för projektet.</sub>
+<sub> 9. Upprepa steg 8 för att aktivera även Google+.</sub>
+
+<sub> 10. Tryck på nyckeln för att skapa credentials för projektet och välj "Create credentials":</sub>
 
 [![Cred1](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred1.jpg)
 
+<sub> 11. Välj "Help me choose":</sub>
+
 [![Cred2](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred2.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred2.jpg)
+
+<sub> 12. Fyll i alternativ som nedan och välj "What credentials do I need?":</sub>
 
 [![Cred3](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred3.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred3.jpg)
 
-<sub>7. Fyll i `http://127.0.0.1:8080/node/auth/google/callback` som Authorized redirect URIs och välj Create ClientID:</sub>
+<sub>13. Fyll i `http://127.0.0.1:8080/node/auth/google/callback` som Authorized redirect URIs och välj Create ClientID:</sub>
 
 [![Cred4](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred4.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred4.jpg)
 
-<sub>7. Fyll i valfri mailadress och namn här:</sub>
+<sub>14. Fyll i valfri mailadress och namn här:</sub>
 
 [![Cred5](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred5.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred5.jpg)
 
-<sub>8. Välj "I'll do this later" på frågan om du vill ladda ner credentials:</sub>
+<sub>15. Välj "I'll do this later" på frågan om du vill ladda ner credentials:</sub>
 
 [![Cred6](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred6.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred6.jpg)
 
-<sub>9. Välj istället namnet på dina credentials:</sub>
+<sub>16. Välj istället namnet på dina credentials:</sub>
 
 [![Cred7](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred7.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred7.jpg)
 
-<sub>10. Och notera "Client ID" och "Client secret" härifrån:</sub>
+<sub>17. Och notera "Client ID" och "Client secret" härifrån:</sub>
 
 [![Cred8](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/cred8.jpg)
 
