@@ -92,10 +92,6 @@
 <sub> * Delleverans av systemet</sub>   
 <sub> * Tillvägagångssätt samt datum för slutleverans överenskommet</sub> 
 
-<sub>**Mot universitetet:**  </sub>   
-<sub> * Skicka in material till referentgrupp</sub>  
-<sub> * Granska referentgruppens material för Construction-fasen</sub>  
-
 #### [MILSTEN 6. Final Approval - Transition (Fas 1)](https://github.com/1dv611-futurum-project/futurum-project/milestone/6)
 <sub>**Deadline: 30 maj 2018**</sub>
 
