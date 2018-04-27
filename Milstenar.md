@@ -51,7 +51,7 @@
 <sub> * Förbered 10 minuters presentation av Inception-fasen</sub>  
 
 #### [MILSTEN 4. Project Phase - Elaboration (Utökad funktionalitet)](https://github.com/1dv611-futurum-project/futurum-project/milestone/4)
-<sub>**Deadline: 29 April 2018**</sub>
+<sub>**Deadline: 4 Maj 2018**</sub>
 
 <sub>**Mål med milstenen:** Ärenden kan filtreras på status på klienten. Status på ärenden kan ändras på klienten och uppdateras då på servern. Mail kan skickas mellan klient, via server, ut till kund.</sub>
 
