@@ -7,7 +7,7 @@
 
 ### Faktiskt arbetad tid under föregående iteration
 Uppdateras vid iterationens slut, måndag 30/4.  
-<sub>[Toggle-rapport Iteration 5](reports/toggl_iteration_5.pdf)</sub>
+<sub>[Toggl-rapport Iteration 5](reports/toggl_iteration_5.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
 
