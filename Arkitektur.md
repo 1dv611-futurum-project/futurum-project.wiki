@@ -9,7 +9,16 @@
 <sub>_Observera att klassdiagram och skisser till viss del kan skilja sig från nuvarande implementation (se datum). Vid slutleverans av systemet kommer samtliga modeller uppdateras och stämma överens med faktisk implementation._</sub>
 
 ### Arkitekturellt signifikanta krav
-* 
+* Klient-server arkitektur
+   * Komponent pattern - klientsida
+   * Lagerarkitektur - serversida
+   * Dependency injection av websocket middleware
+* Depedency injection av betydelsefulla middleware
+* Kommunikationsdesign patterns
+   * Eventemitter pattern
+   * Callback pattern
+* Modellering med interface arvsstruktur
+* Factory designpattern för lämpliga middleware
 
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _senast ändrad i iteration 2._</sub>
