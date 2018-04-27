@@ -1,6 +1,6 @@
 ### Info
 <sub>**Datum:** 20/4 -18</sub>  
-<sub>**Version av systemet:** [v0.4]()</sub>  
+<sub>**Version av systemet:** [v0.3]()</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10</sub>
 
 ### Testfall och status
