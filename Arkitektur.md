@@ -44,12 +44,12 @@
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/slhwa5vns09dme78nupu) _senast ändrad i iteration 2._</sub>
 <br>
 
-### Klassdiagram
-***Server***
+### <sub>Klassdiagram</sub>
+***<sub>Server</sub>***
 ![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
 <sub>_Senast ändrad i iteration 4._</sub>
 <br><br><br>
-***Klient***
+***<sub>Klient</sub>***
 ![Klient](https://go.gliffy.com/go/share/image/sdo18fasym3ps8o2mj30.png?utm_medium=live-embed&utm_source=custom)
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _senast ändrad i iteration 4._</sub>
 <br>
