@@ -8,6 +8,9 @@
 
 <sub>_Observera att klassdiagram och skisser till viss del kan skilja sig från nuvarande implementation (se datum). Vid slutleverans av systemet kommer samtliga modeller uppdateras och stämma överens med faktisk implementation._</sub>
 
+### Arkitekturellt signifikanta krav
+* 
+
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _senast ändrad i iteration 2._</sub>
 <br>
@@ -26,6 +29,7 @@
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _senast ändrad i iteration 4._</sub>
 <br>
 
+***Övergripande subsystem***
 * <sub>React-klient</sub>
    * <sub>SPA med browser history</sub>
    * <sub>Admin-gränssnitt för ärendehantering</sub>
