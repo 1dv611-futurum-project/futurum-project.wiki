@@ -10,16 +10,16 @@
 </br>
 <br/>
 ### Arkitekturellt signifikanta krav
-* Klient-server arkitektur
-   * Komponent pattern - klientsida
-   * Lagerarkitektur - serversida
-   * Dependency injection av websocket middleware
-* Depedency injection av betydelsefulla middleware
-* Kommunikationsdesign patterns
-   * Eventemitter pattern
-   * Callback pattern
-* Modellering med interface arvsstruktur
-* Factory designpattern för lämpliga middleware
+* <sub>Klient-server arkitektur</sub>
+   * <sub>Komponent pattern - klientsida</sub>
+   * <sub>Lagerarkitektur - serversida</sub>
+   * <sub>Dependency injection av websocket middleware</sub>
+* <sub>Depedency injection av betydelsefulla middleware</sub>
+* <sub>Kommunikationsdesign patterns</sub>
+   * <sub>Eventemitter pattern</sub>
+   * <sub>Callback pattern</sub>
+* <sub>Modellering med interface arvsstruktur</sub>
+* <sub>Factory designpattern för lämpliga middleware</sub>
 
 
 ***Övergripande subsystem***
