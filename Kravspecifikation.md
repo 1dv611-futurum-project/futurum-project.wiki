@@ -26,7 +26,7 @@
 |<sub>#8</sub>|<sub>[Systemet ska tillgodose hjälpsamma felmeddelanden*](https://github.com/1dv611-futurum-project/futurum-project/issues/151)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Pågående</sub>|
 |<sub>#9</sub>|<sub>[Systemet ska vara säkert*](https://github.com/1dv611-futurum-project/futurum-project/issues/47)</sub>|<sub>nr.3</sub>|<sub>#13</sub>|<sub>Låg</sub>|<sub>Pågående</sub>|
 |<sub>#10</sub>|<sub>[Systemet ska följa webbstandarder*](https://github.com/1dv611-futurum-project/futurum-project/issues/48)</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|
-|<sub>#11</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram*](https://github.com/1dv611-futurum-project/futurum-project/issues/49)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Ej implementerat</sub>|
+|<sub>#11</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram*](https://github.com/1dv611-futurum-project/futurum-project/issues/49)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Ej påbörjat</sub>|
 |<sub>#12</sub>|<sub>[Systemet ska erbjuda relevanta svar vid statusuppdatering*](https://github.com/1dv611-futurum-project/futurum-project/issues/50)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|
 
 #### Säkerhetskrav ([Följ processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/4))
@@ -45,7 +45,7 @@
 |<sub>#18</sub>|<sub>[Användare ska kunna lägga till mailadresser till en lista med registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/16) </sub>|<sub>nr.4</sub>|<sub>#24</sub>|<sub>Hög</sub>|<sub>Pågående</sub>|
 |<sub>#19</sub>|<sub>[Användare ska kunna skicka meddelanden till ärendens avsändare via mail](https://github.com/1dv611-futurum-project/futurum-project/issues/19) </sub>|<sub>nr.4</sub>|<sub>#25</sub>|<sub>Hög</sub>|<sub>Pågående</sub>|
 |<sub>#20</sub>|<sub>[Användare ska kunna skicka statusuppdateringen till avsändaren](https://github.com/1dv611-futurum-project/futurum-project/issues/18) </sub>|<sub>nr.4</sub>|<sub>#18, #25</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|
-|<sub>#21</sub>|<sub>[Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress*](https://github.com/1dv611-futurum-project/futurum-project/issues/21) </sub>|<sub>nr.5</sub>|<sub>#18</sub>|<sub>Hög</sub>|<sub>Ej implementerat</sub>|
+|<sub>#21</sub>|<sub>[Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress*](https://github.com/1dv611-futurum-project/futurum-project/issues/21) </sub>|<sub>nr.5</sub>|<sub>#18</sub>|<sub>Hög</sub>|<sub>Ej påbörjat</sub>|
 |<sub>#22</sub>|<sub>[Vid oväntade fel ska mail vidarebefordras till annan mailadress](https://github.com/1dv611-futurum-project/futurum-project/issues/22) </sub>|<sub>nr.5</sub>|<sub>--</sub>|<sub>Hög</sub>|<sub>Pågående</sub>|
 |<sub>#23</sub>|<sub>[Användare ska kunna få upp en vy med detaljerad information om ett ärende*](https://github.com/1dv611-futurum-project/futurum-project/issues/148) </sub>|<sub>nr.4</sub>|<sub>#25</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|
 |<sub>#24</sub>|<sub>[Användare ska kunna tilldela en ansvarig till ett ärende](https://github.com/1dv611-futurum-project/futurum-project/issues/149) </sub>|<sub>nr.4</sub>|<sub>#22, #25</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|
