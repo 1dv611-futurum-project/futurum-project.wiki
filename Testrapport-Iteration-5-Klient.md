@@ -69,4 +69,6 @@
 * <sub>Postman eller manuella tester bör användas för att testa APIet.</sub>  
 
 ### Analys
-<sub>Analys görs i slutet av iteration 5 när testrapporten är fullt uppdaterad.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Under den här iterationen är det en del av regressionstesterna som tidigare har gått igenom som inte längre gör det. Det här är till följd av den omfattande omskrivning av kod som har skett i samband med implementeringen av Websocket på klienten, vilket gör att vissa props tillhörande de olika komponenterna inte längre överensstämmer tidigare uppsättning som beskrivs i testerna. Med andra ord fungerar komponenterna fortfarande som de ska göra men har ändrat grundstruktur, vilket även testerna behöver uppdateras till att efterfölja. Det nya enhetstestet har inte heller till fullo implementerats ännu och går därför inte igenom. Alla tester beräknas däremot åtgärdas under nästkommande iteration.</sub>
+
+<sub>Tack vare den explorativa manuella testningen upptäcktes även en annan bugg på klienten som har dokumenterats och satts upp som ett issue för att behandlas under någon av de tre kommande iterationerna.</sub>
