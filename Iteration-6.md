@@ -6,7 +6,7 @@
 <sub>Vi har lyckats med målet att bli färdiga med Elaboration-milstenen. Vår tekniska dokumentation är klar, våra tekniska risker är undanröjda i den mån att alla tekniska lösningar har testats och fungerar, och vår dokumentation inskickad till referentgrupp. Utöver detta har vi påbörjat implementationen av databasen med modeller och styrt upp websocketkommunikation mellan klient och server. Mailmodulen har också färdigställts så att mail också faktiskt kan skickas ut till kunden. Koden har städats upp både på servern och klienten, och tester har skrivits och exekverats för alla färdigställda delar av systemet. </sub>
 
 ### Faktiskt arbetad tid under föregående iteration
-Uppdateras vid iterationens slut, måndag 30/4.
+Uppdateras vid iterationens slut, måndag 30/4.  
 <sub>[Toggle-rapport Iteration 5](reports/toggl_iteration_5.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
