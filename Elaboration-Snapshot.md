@@ -1,4 +1,4 @@
-<sub>Snapshot of the system as it looked after the Elaboration-phase, including documentation and code.</sub>
+<sub>Snapshot av systemet som det såg ut efter Elaboration-fasen, inklusive dokumentation och kodbas.</sub>
 
 
 <sub>[**Release**](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.5)</sub>  
