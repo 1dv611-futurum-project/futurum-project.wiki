@@ -9,7 +9,7 @@
 <sub>För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi även valt att använda TSlint för genomgående stylistisk/syntaktisk kvalitet.</sub>
 </br>
 <br/>
-<sub>### Arkitekturellt signifikanta krav</sub>
+### <sub>Arkitekturellt signifikanta krav</sub>
 * <sub>Klient-server arkitektur</sub>
    * <sub>Komponent pattern - klientsida</sub>
    * <sub>Lagerarkitektur - serversida</sub>
