@@ -20,6 +20,8 @@
    * Callback pattern
 * Modellering med interface arvsstruktur
 * Factory designpattern för lämpliga middleware
+
+
 ***Övergripande subsystem***
 * <sub>React-klient</sub>
    * <sub>SPA med browser history</sub>
@@ -30,6 +32,7 @@
    * <sub>IMAP events Google mail</sub>
    * <sub>Databashantering till och från lokal MongoDB</sub>
    * <sub>Eventemitter/receiver genom Websocket till klienten</sub>
+
 
 ### Övergripande arkitektur
 <sub>_Observera att klassdiagram och skisser till viss del kan skilja sig från nuvarande implementation (se datum). Vid slutleverans av systemet kommer samtliga modeller uppdateras och stämma överens med faktisk implementation._</sub><br>
