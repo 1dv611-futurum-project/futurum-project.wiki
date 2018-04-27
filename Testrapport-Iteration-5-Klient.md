@@ -48,6 +48,23 @@
 |----|--------|------------|
 |<sub>[SnackbarNotice.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/StatusSelect/SnackbarNotice.unit.spec.tsx)</sub>|<sub>#16</sub>|<sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
 
+### Status på buggar
+#### Funna genom planerad testning
+|<sub>Testfall</sub>|<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
+|----|--------|------------|
+|<sub>[imap-handler-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-handler-test-suite.ts)</sub>|<sub>Error-eventet genererade inte ett eget fel att skicka vidare.</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>[imap-handler-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-handler-test-suite.ts)</sub>|<sub>References-headern i inkomna mail orsakade fel om den inte kom in som array.</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+
+#### Funna genom explorativ manuell testning
+|<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
+|--------|------------|
+|<sub>[När man har skickat ett meddelande i ärendevyn och ändrar tilldelad](https://github.com/1dv611-futurum-project/futurum-project/issues/182)</sub>|<sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
+
+#### Kända buggar som går vidare in i nästa iteration
+|<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
+|--------|------------|
+|<sub>[När man har skickat ett meddelande i ärendevyn och ändrar tilldelad](https://github.com/1dv611-futurum-project/futurum-project/issues/182)</sub>|<sub>Miranda + Jesper</sub>|
+
 ### Otestade delar av systemet
 * <sub>Följande testfall: T1.4, T3, T4.5, T5.6, T6.5, T7, T9-10</sub> 
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
