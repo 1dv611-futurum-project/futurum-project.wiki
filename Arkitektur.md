@@ -22,7 +22,7 @@
 * <sub>Factory designpattern för lämpliga middleware</sub>
 
 
-***Övergripande subsystem***
+***<sub>Övergripande subsystem</sub>***
 * <sub>React-klient</sub>
    * <sub>SPA med browser history</sub>
    * <sub>Admin-gränssnitt för ärendehantering</sub>
