@@ -19,6 +19,16 @@
    * Callback pattern
 * Modellering med interface arvsstruktur
 * Factory designpattern för lämpliga middleware
+***Övergripande subsystem***
+* <sub>React-klient</sub>
+   * <sub>SPA med browser history</sub>
+   * <sub>Admin-gränssnitt för ärendehantering</sub>
+   * <sub>Eventemitter/receiver genom Websocket till servern</sub>
+* <sub>NodeJS-server</sub>
+   * <sub>Authentisering genom OAuth2 via Google mail</sub>
+   * <sub>IMAP events Google mail</sub>
+   * <sub>Databashantering till och från lokal MongoDB</sub>
+   * <sub>Eventemitter/receiver genom Websocket till klienten</sub>
 
 ### Övergripande arkitektur
 <sub>_Observera att klassdiagram och skisser till viss del kan skilja sig från nuvarande implementation (se datum). Vid slutleverans av systemet kommer samtliga modeller uppdateras och stämma överens med faktisk implementation._</sub><br>
@@ -40,13 +50,3 @@
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _senast ändrad i iteration 4._</sub>
 <br>
 
-***Övergripande subsystem***
-* <sub>React-klient</sub>
-   * <sub>SPA med browser history</sub>
-   * <sub>Admin-gränssnitt för ärendehantering</sub>
-   * <sub>Eventemitter/receiver genom Websocket till servern</sub>
-* <sub>NodeJS-server</sub>
-   * <sub>Authentisering genom OAuth2 via Google mail</sub>
-   * <sub>IMAP events Google mail</sub>
-   * <sub>Databashantering till och från lokal MongoDB</sub>
-   * <sub>Eventemitter/receiver genom Websocket till klienten</sub>
