@@ -17,6 +17,7 @@
 
 ## Sätt upp ett projekt hos Google
 <sub> Logga först in på valfritt Google-konto och navigera till [Google Cloud Platform (https://console.cloud.google.com/). Följ sedan följande instruktioner: </sub>
+
 <sub> 1. Acceptera Terms of Service:</sub>
 
 [![TermsOfService](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)](https://github.com/1dv611-futurum-project/futurum-project/wiki/images/tos.jpg)
