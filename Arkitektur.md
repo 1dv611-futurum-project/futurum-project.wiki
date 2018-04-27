@@ -1,14 +1,5 @@
 <sub>_Märk väl, för vedertagna mjukvarutermer använder vi engelska._</sub>
 
-<sub>**Futurum Support är en webbapplikation strukturerad i en layered arkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
-
-<sub>_Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar organisationens befintliga system i tekniker liksom utseendet. Kunden kan då enklare följa utvecklingsprocessen och får därmed en möjlighet till kontinuerligt inflytande. Det förenklar även framtida vidareutveckling och integration av systemet._</sub>
-
-<sub>En layered arkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör undersystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
-
-<sub>För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi även valt att använda TSlint för genomgående stylistisk/syntaktisk kvalitet.</sub>
-
-
 ### <sub>Arkitekturellt signifikanta krav</sub>
 * <sub>Klient-server arkitektur</sub>
    * <sub>Komponent pattern - klientsida</sub>
@@ -21,6 +12,13 @@
 * <sub>Modellering med interface arvsstruktur</sub>
 * <sub>Factory designpattern för lämpliga middleware</sub>
 
+<sub>**Futurum Support är en webbapplikation strukturerad i en layered arkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
+
+<sub>_Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar organisationens befintliga system i tekniker liksom utseendet. Kunden kan då enklare följa utvecklingsprocessen och får därmed en möjlighet till kontinuerligt inflytande. Det förenklar även framtida vidareutveckling och integration av systemet._</sub>
+
+<sub>En layered arkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör undersystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
+
+<sub>För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi även valt att använda TSlint för genomgående stylistisk/syntaktisk kvalitet.</sub>
 
 ***<sub>Övergripande subsystem</sub>***
 * <sub>React-klient</sub>
