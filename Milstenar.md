@@ -74,7 +74,7 @@
 <sub> * Förbered 10 minuters presentation av Elaboration-fasen</sub>  
 
 #### [MILSTEN 5. Project Phase - Construction (Felhantering & hantering av oregistrerade kunder)](https://github.com/1dv611-futurum-project/futurum-project/milestone/5)
-<sub>**Deadline: 20 maj**</sub>
+<sub>**Deadline: 20 maj 2018**</sub>
 
 <sub>**Mål med milstenen:** Inkomna mail/ärenden till Futurum Digitals supportmail kan skötas via klienten och hanteras olika på servern beroende på om de finns i vitlistan av registrerade kunder eller ej. Vilka registrerade kunder som finns på vitlistan kan styras från klienten. Mail som inte ligger på vitlistan vidarebefordras från servern till en extern mailadress. Mail skickas även till den externa mailadressen vid fel i systemet under hantering av inkommande mail/ärenden.</sub>  
 
