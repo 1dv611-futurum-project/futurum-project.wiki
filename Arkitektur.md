@@ -20,6 +20,7 @@
 * Modellering med interface arvsstruktur
 * Factory designpattern för lämpliga middleware
 
+### Övergripande arkitektur
 ![Mockup architecture](https://go.gliffy.com/go/share/image/safym22fpbukh9ljeobv.png?utm_medium=live-embed&utm_source=custom "Mockup")
 <sub>[***Kommentera***](https://go.gliffy.com/go/share/s88e9hjfbh306wqcfuva) _senast ändrad i iteration 2._</sub>
 <br>
