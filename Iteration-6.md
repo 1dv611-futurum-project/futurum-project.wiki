@@ -5,8 +5,7 @@
 ### Sammanfattning av föregående iteration
 <sub>Vi har lyckats med målet att bli färdiga med Elaboration-milstenen. Vår tekniska dokumentation är klar, våra tekniska risker är undanröjda i den mån att alla tekniska lösningar har testats och fungerar, och vår dokumentation inskickad till referentgrupp. Utöver detta har vi påbörjat implementationen av databasen med modeller och styrt upp Websocketkommunikationen mellan klient och server. Mailmodulen har också färdigställts så att mail också faktiskt kan skickas ut till kunden. Koden har städats upp både på servern och klienten, och tester har skrivits och exekverats för alla färdigställda delar av systemet. </sub>
 
-### Faktiskt arbetad tid under föregående iteration
-Uppdateras vid iterationens slut, måndag 30/4.  
+### Faktiskt arbetad tid under föregående iteration  
 <sub>[Toggl-rapport Iteration 5](reports/toggl_iteration_5.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
@@ -18,13 +17,13 @@ Uppdateras vid iterationens slut, måndag 30/4.
 |<sub>2</sub>|<sub>20.5</sub>|<sub>13.5</sub>|<sub>21.5</sub>|<sub>31.5</sub>|<sub>87</sub>|
 |<sub>3</sub>|<sub>19</sub>|<sub>17</sub>|<sub>19.5</sub>|<sub>20.5</sub>|<sub>76</sub>|
 |<sub>4</sub>|<sub>20</sub>|<sub>22.5</sub>|<sub>20</sub>|<sub>20</sub>|<sub>82.5</sub>|
-|<sub>5</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>92</sub>|<sub>80</sub>|<sub>92.5</sub>|<sub>111.5</sub>|<sub>376</sub>|
+|<sub>5</sub>|<sub>20</sub>|<sub>18.5</sub>|<sub>21</sub>|<sub>27</sub>|<sub>-</sub>|
+|<sub>Total tid</sub>|<sub>112</sub>|<sub>98.5</sub>|<sub>113.5</sub>|<sub>138.5</sub>|<sub>462.5</sub>|
 
 ## Denna iteration
 
 ### Resterande tid i projektet
-<sub>Vi räknar med att vid iterationens början ha totalt 264 timmar kvar i projektet, att spendera över sex veckor. De sista tre veckorna ska spenderas på slutdokumentation, slutrapport, redovisningar och överlämningar av projektet till kund och eventuella problem som uppstår med detta, och där vill vi spara ungefär 20 timmar per gruppmedlem totalt, vilket ger oss 80 timmar över tre veckor att färdigställa projektet. Vi vill ha denna tid för att säkerställa att vi kan avrunda projektet på ett bra sätt. Det betyder i sin tur att vi har strax över 180 timmar kvar över de kommande tre veckorna, inkluderat denna Iteration 6, att färdigställa projektets funktionalitet. Det känns rimligt givet den plats vi är på i projektet - vi spenderar denna iteration med att slutföra integreringen av vår redan implementerade funktionalitet, nästa iteration med att lägga till de sista små extrafunktionerna som önskats av kund, och iterationen därpå med att felsöka, fixa buggar, göra code reviews och lösa problem. Den kvarvarande tiden ger oss mellan 60 och 70 timmar per iteration under dessa kommande iterationer, vilket också passar bra med de röda dagar som kommer att infalla. Projektet känns helt genomförbart under den tid som är kvar.</sub>
+<sub>Vi räknar med att vid iterationens början ha cirka 260 timmar kvar i projektet, att spendera över sex veckor. De sista tre veckorna ska spenderas på slutdokumentation, slutrapport, redovisningar och överlämningar av projektet till kund och eventuella problem som uppstår med detta, och där vill vi spara ungefär 20 timmar per gruppmedlem totalt, vilket ger oss 80 timmar över tre veckor att färdigställa projektet. Vi vill ha denna tid för att säkerställa att vi kan avrunda projektet på ett bra sätt. Det betyder i sin tur att vi har strax över 180 timmar kvar över de kommande tre veckorna, inkluderat denna Iteration 6, att färdigställa projektets funktionalitet. Det känns rimligt givet den plats vi är på i projektet - vi spenderar denna iteration med att slutföra integreringen av vår redan implementerade funktionalitet, nästa iteration med att lägga till de sista små extrafunktionerna som önskats av kund, och iterationen därpå med att felsöka, fixa buggar, göra code reviews och lösa problem. Den kvarvarande tiden ger oss mellan 60 och 70 timmar per iteration under dessa kommande iterationer, vilket också passar bra med de röda dagar som kommer att infalla. Projektet känns helt genomförbart under den tid som är kvar.</sub>
 
 ### Tidsuppskattad sprint backlog för denna iteration
 <sub>[Tasks](https://github.com/1dv611-futurum-project/futurum-project/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22Iteration+6%22+) som planerats för denna iteration finns som issues.</sub>
