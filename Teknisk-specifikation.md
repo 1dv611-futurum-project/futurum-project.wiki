@@ -32,3 +32,6 @@
 
 ***
 
+
+https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/node/tslint.json
+
