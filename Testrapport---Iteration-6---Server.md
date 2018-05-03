@@ -43,17 +43,17 @@
 |<sub>[imap-handler-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-handler-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[mail-sender-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/mail-sender-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
+#### Nya test
+|<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
+|----|--------|------------|
+|<sub>[socket-factory-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/socket-tests/socket-factory-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+
 #### Postman - regression
 <sub>Utöver ovan kan Postman-tester köras mot API:t. Största delen av den kommunikativa funktionaliteten i programmet ligger i Websocketen, och Postmantesterna testar därför endast autentieringen. Eftersom autentieringen sker genom en dynamiskt skapad cookie baserat på OAuth-inloggning, testar Postmantesterna enbart att alla routes där ett anrop görs utan korrekt cookie omdirigerar användaren till att logga in med OAuth via Google. För att köra Postmantesterna, se till att systemet är uppe enligt ovan, stå i `services/node/test/postman-test`, och kör kommandot `newman run Futurum.postman_collection.json -e Futurum.postman_collection_environment.json`.</sub>
 
 |<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
 |----|--------|------------|
 |<sub>[Futurum.postman_collection.json](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/postman-tests/Futurum.postman_collection.json)</sub>|<sub>#9</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
-
-#### Nya test
-|<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
-|----|--------|------------|
-|<sub>[socket-factory-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/socket-tests/socket-factory-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Status på buggar
 #### Funna genom planerad testning
