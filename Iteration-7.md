@@ -45,7 +45,8 @@ Uppdateras 7/5 efter iterationens slut.
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Integrationstester och systemtester formaliseras</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Miranda + Molly</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom och fördela ansvar för slutrapporten</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Alla</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Alla</sub>| 
-| | | | |<sub>Total tid i iterationen:</sub>|70| |
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Skriv iterationsplan för Iteration 8</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>1.5</sub>|<sub>Molly</sub>| 
+| | | | |<sub>Total tid i iterationen:</sub>|69.5| |
 
 ### Mål med iterationen
 <sub>Den här veckan är veckan när vi fokuserar på att få ihop ett helt system. Målet är att ha ett möte med kunden efter att kunden testat systemet, och sen ägna resten av veckan till att göra småändringar baserat på kundens feedback, städa i koden och fixa detaljerna med den sista funktionaliteten. Vi vill även systematisera våra integrationstester. Vårt mål är att i slutet av veckan ha ett system som fungerar, tester som bevisar att det fungerar, och kunna leverera detta till kunden. Detta ger oss en veckas buffert att fixa eventuella sista problem och förbättra kodkvaliten. Målet är även att ha kommit igång med slutfasen av projektet genom att ha gått igenom vad som behöver göras inför slutrapporten.</sub>
