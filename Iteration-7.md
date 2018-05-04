@@ -43,7 +43,8 @@ Uppdateras 7/5 efter iterationens slut.
 |<sub>Applikation</sub>|<sub>15, 16, 17, 18, 19, 20, 24</sub>|<sub>Buggar på klienten - kända buggar</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Jesper</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Buggar på klienten - reaktion på användartester</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Miranda</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Integrationstester och systemtester formaliseras</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Miranda + Molly</sub>| 
-|<sub>Dokumentation</sub>|<sub>Alla</sub>|<sub>Gå igenom och fördela ansvar för slutrapporten</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Alla</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom och fördela ansvar för slutrapporten</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Alla</sub>| 
+|<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Håll dokumentation uppdaterad</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Alla</sub>| 
 | | | | |<sub>Total tid i iterationen:</sub>|70| |
 
 ### Mål med iterationen
