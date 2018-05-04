@@ -37,10 +37,10 @@ Uppdateras 7/5 efter iterationens slut.
 |<sub>Möte</sub>|<sub>-</sub>|<sub>Handledarmöte</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Gruppmöten</sub>|<sub>Vi kommer överens om hur vi ska jobba tillsammans</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
 |<sub>Möte</sub>|<sub>Alla</sub>|<sub>Kundmöte</sub>|<sub>Vi gör en delleverans av systemet.</sub>|<sub>-</sub>|<sub>4</sub>|<sub>Alla</sub>| 
-|<sub>Applikation</sub>|<sub>15, 16, 17, 18, 19, 20, 24</sub>|<sub>Utveckling av whitelistfuntionaliteten</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>10</sub>|<sub>Molly, Johan</sub>|
+|<sub>Applikation</sub>|<sub>21</sub>|<sub>Utveckling av whitelistfuntionaliteten</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>10</sub>|<sub>Molly, Johan</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Buggar på servern - reaktion på användartester</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>10</sub>|<sub>Molly, Johan</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Städa upp i kod</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Alla</sub>|
-|<sub>Applikation</sub>|<sub>15, 16, 17, 18, 19, 20, 24</sub>|<sub>Buggar på klienten - kända buggar</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Jesper</sub>|
+|<sub>Applikation</sub>|<sub>14, 15, 16, 19</sub>|<sub>Buggar på klienten - kända buggar</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Jesper</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Buggar på klienten - reaktion på användartester</sub>|<sub>Vi gör oss redo för slutleverans</sub>|<sub></sub>|<sub>5</sub>|<sub>Miranda</sub>|
 |<sub>Applikation</sub>|<sub>Alla</sub>|<sub>Tester</sub>|<sub>Integrationstester och systemtester formaliseras</sub>|<sub>-</sub>|<sub>8</sub>|<sub>Miranda + Molly</sub>| 
 |<sub>Dokumentation</sub>|<sub>6</sub>|<sub>Gå igenom och fördela ansvar för slutrapporten</sub>|<sub>Vi följer utvecklingsprocessen</sub>|<sub>-</sub>|<sub>5</sub>|<sub>Alla</sub>| 
