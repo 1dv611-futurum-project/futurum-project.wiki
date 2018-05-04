@@ -4,7 +4,8 @@
 <sub>[Iteration 2](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-2----Klient)</sub>   
 <sub>[Iteration 3](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-3----Klient)</sub>  
 <sub>[Iteration 4](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-4-Klient)</sub>  
-<sub>[Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-5-Klient)</sub>
+<sub>[Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-5-Klient)</sub>  
+<sub>[Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-6-Klient)</sub>
 
 
 ## Server
