@@ -63,12 +63,12 @@
 #### Funna genom explorativ manuell testning
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
-|Formaten är olika för datum när de inkommer från mail, sparas i databas och hanteras på klient| <sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
+|<sub>Formaten är olika för datum när de inkommer från mail, sparas i databas och hanteras på klient</sub>| <sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
 
 #### Kända buggar som går vidare in i nästa iteration
 |<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
 |--------|------------|
-|Ibland fungerar inte funktionaliteten att ta bort något från databasen | Johan |
+|<sub>Ibland fungerar inte funktionaliteten att ta bort något från databasen </sub> | <sub>Johan</sub> |
 
 ### Otestade delar av systemet
 * <sub>Fler automatiska tester behöver skrivas för integreringen mot databasen allteftersom den utvecklas.</sub> 
