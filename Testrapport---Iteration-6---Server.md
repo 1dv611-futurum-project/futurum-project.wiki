@@ -63,13 +63,16 @@
 #### Funna genom explorativ manuell testning
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
+|Formaten är olika för datum när de inkommer från mail, sparas i databas och hanteras på klient| <sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
 
 #### Kända buggar som går vidare in i nästa iteration
 |<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
 |--------|------------|
+|Ibland fungerar inte funktionaliteten att ta bort något från databasen | Johan |
 
 ### Otestade delar av systemet
 * <sub>Fler automatiska tester behöver skrivas för integreringen mot databasen allteftersom den utvecklas.</sub> 
+* <sub>Integrationstesterna behöver också formaliseras och skrivas ner i form av manuella testfall</sub>
 
 ### Analys
-<sub>På serversidan har till största delen regressionstester körts medan ny databasfunktionalitet har utvecklats. Initiala tester har lagts upp för att testa websocketen. Veckans stora testinsats är [integrationstester] av hela systemet inför leverans mot kund.</sub>
+<sub>På serversidan har till största delen regressionstester körts medan ny databasfunktionalitet har utvecklats. Initiala tester har lagts upp för att testa websocketen. Veckans stora testinsats är integrationstester av hela systemet inför leverans mot kund - i detta skede har de körts explorativt för att ta de första stegen mot en integration av hela systemet och simulera hur kunden kommer att uppfatta systemet, men de ska utvecklas till att bli formaliserade nedskrivna användartester av hela systemet. Som det är nu är den allmänna känslan att systemet funkar, men eftersom systemet testats så ostrukturerat så kvarstår viss oro som vi hoppas lösa under nästa vecka. Nästa vecka blir också de första användartesterna av systemet utförsa av kund.</sub>
