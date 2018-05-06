@@ -64,11 +64,14 @@
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
 |<sub>Formaten är olika för datum när de inkommer från mail, sparas i databas och hanteras på klient</sub>| <sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
+|<sub>Mailsvar på pågående mailtråd kan inte hanteras av servern</sub>| <sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
+|<sub>Statusuppdateringen skickades inte till servern</sub>| <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 #### Kända buggar som går vidare in i nästa iteration
 |<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
 |--------|------------|
 |<sub>Ibland fungerar inte funktionaliteten att ta bort något från databasen </sub> | <sub>Johan</sub> |
+|<sub>Mailsvar på pågående mailtråd kan inte hanteras av servern </sub> | <sub>Molly</sub> |
 
 ### Otestade delar av systemet
 * <sub>Fler automatiska tester behöver skrivas för integreringen mot databasen allteftersom den utvecklas.</sub> 
