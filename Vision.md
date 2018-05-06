@@ -38,4 +38,9 @@
 <sub>4.</sub> <sub> Användare ska kunna hantera, svara och ändra status på ärenden</sub><br>
 <sub>5.</sub> <sub> Systemet ska skicka vidare ärenden till en extern mailserver vid oväntade fel eller oregistrerade avsändare</sub>
 
+## Visuell framställning
+
+<img src="https://i.imgur.com/3dSoQKN.png" width="500">
+<img src="https://i.imgur.com/uPgESyG.png" width="500">
+
 <br><sub>_Godkänd av kund 28/3._</sub>
