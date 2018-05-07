@@ -1,6 +1,6 @@
 ### Info
-<sub>**Datum:** 27/4 -18</sub>  
-<sub>**Version av systemet:** [v0.6]()</sub>  
+<sub>**Datum:** 5/5 -18</sub>  
+<sub>**Version av systemet:** [v0.7]()</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10</sub>
 
 ### Testfall och status
@@ -22,6 +22,7 @@
 #### Nya test
 |<sub>Testfall</sub>|<sub>Namn</sub>|<sub>Status</sub>|
 |----|--------|------------|
+|<sub>T9</sub>|<sub>[Testfall 9 - Svara på ett ärende - med radbrytning](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-9---svara-p%C3%A5-ett-%C3%A4rende---med-radbrytning)</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Enhetstester
 <sub>**Tekniker:**  Karma, chromium-browser, Mocha, Chai, Enzyme</sub>  
@@ -42,7 +43,7 @@
 |<sub>[DropDownSelect.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/DropDownSelect/DropDownSelect.unit.spec.tsx)</sub>|<sub>#16, #24</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[Modal.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/Modal/Modal.unit.spec.tsx)</sub>|<sub>#20</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[StatusSelect.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/StatusSelect/StatusSelect.unit.spec.tsx)</sub>|<sub>#16</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
-|<sub>[SnackbarNotice.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/SnackbarNotice/SnackbarNotice.unit.spec.tsx)</sub>|<sub>#16</sub>|<sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
+|<sub>[SnackbarNotice.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/SnackbarNotice/SnackbarNotice.unit.spec.tsx)</sub>|<sub>#16</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 #### Nya test
 |<sub>Testfall</sub>|<sub>Namn</sub>|<sub>Status</sub>|
@@ -52,18 +53,20 @@
 #### Funna genom planerad testning
 |<sub>Testfall</sub>|<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |----|--------|------------|
+|<sub>[SnackbarNotice.unit.spec.tsx](https://github.com/1dv611-futurum-project/futurum-project/blob/client/services/client/test/components/SnackbarNotice/SnackbarNotice.unit.spec.tsx)</sub>|<sub>Lyckas inte kunna simulera knapptryck</sub>|<sub><img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15"></sub>|
 
 #### Funna genom explorativ manuell testning
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
+|<sub>[När man ändrar tilldelad så ändras inte dropdownen](https://github.com/1dv611-futurum-project/futurum-project/issues/190)</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15">|
 
 #### Kända buggar som går vidare in i nästa iteration
 |<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
 |--------|------------|
 
 ### Otestade delar av systemet
-* <sub>Följande testfall: T3, T7, T9-10</sub> 
+* <sub>Följande testfall: T3, T7, T10</sub> 
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
 
 ### Analys
-<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. De delar av systemet som testats med enhetstester är de komponenterna som klienten erhåller. Under den här iterationen har det inte tillkommit några nya tester på klienten utan endast genomförts regressionstester som har fortsatt att gå igenom.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. Under den här iterationen har det tillkommit ett nytt manuellt test på klienten och genomförts regressionstester som har fortsatt att gå igenom. Regressionstestet för SnackbarNotice på knappen för att trycka ner en s.k. "Snackbar" fick tas bort pga. svåråtkomliga resurser (kom inte åt att simulera ett knapptryck då knappen är svårt inbäddad). Istället har manuella tester utförts på "Snackbaren" som visat att det går att stänga ner komponenten med ett knapptryck.</sub>
