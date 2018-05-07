@@ -56,6 +56,7 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Testspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)<br>
 [Testrapporter](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)<br>
 [Arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)<br>
-[Startinstruktioner](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner) (för att köra igång applikationen lokalt)<br>
+[Startinstruktioner](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner) (för utveckling - att köra igång applikationen lokalt)<br>
+[Startinstruktioner](https://github.com/1dv611-futurum-project/futurum-project) (för demo - att köra igång containers remotely - kräver lösenord till dev@futurumdigital.se)<br>
 
 [Iteration 0](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230) | [Iteration 1](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-1) | [Iteration 2](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-2) | [Iteration 3](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-3) | [Iteration 4](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-4) | [Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-5)  | [Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/iteration-6) 
