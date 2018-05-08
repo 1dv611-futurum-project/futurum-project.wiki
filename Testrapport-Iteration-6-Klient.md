@@ -22,7 +22,6 @@
 #### Nya test
 |<sub>Testfall</sub>|<sub>Namn</sub>|<sub>Status</sub>|
 |----|--------|------------|
-|<sub>T9</sub>|<sub>[Testfall 9 - Svara på ett ärende - med radbrytning](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation#testfall-9---svara-p%C3%A5-ett-%C3%A4rende---med-radbrytning)</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 
 ### Enhetstester
 <sub>**Tekniker:**  Karma, chromium-browser, Mocha, Chai, Enzyme</sub>  
@@ -65,7 +64,7 @@
 |--------|------------|
 
 ### Otestade delar av systemet
-* <sub>Följande testfall: T3, T7, T10</sub> 
+* <sub>Följande testfall: T3, T7, T9, T10</sub> 
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
 
 ### Analys
