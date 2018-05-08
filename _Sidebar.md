@@ -8,6 +8,7 @@
 <sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
 <sub>[**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)</sub><br>
 <sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutrapport)</sub><br>
+<sub>[**Reflektioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Reflektioner)</sub><br>
 <sub>[**Slutpresentation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutpresentation)</sub><br>
 
 
