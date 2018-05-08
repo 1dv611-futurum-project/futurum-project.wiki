@@ -5,7 +5,7 @@
 * Tidigt hanterat alla stora tekniska risker
 
 ### Det här har gått mindre bra:
-* 
+* Docker + Windows
 
 
 ***
