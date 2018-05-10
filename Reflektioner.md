@@ -1,6 +1,9 @@
 ### Det här har gått bra:
 * Bra kundkontakt
 * Bra gruppkommunikation
+* Bra uppdelning av ansvarsområden
+* Duktiga på att koncentrera oss på basfunktionalitet innan extrafunktionalitet
+* Alla har bidragit till dokumentationen
 * Smidig utveckling med issues/milestones/branches
 * Tidigt hanterat alla stora tekniska risker
 
@@ -14,6 +17,7 @@
 För att kunna dra nytta av kunskaperna ni fått från det här projektet är det viktigt att ni funderar över
 nedanstående frågeställningar. Dessa ska även besvaras i slutrapporten.
 * Vad gjorde vi bra respektive vad gjorde vi mindre bra?
+  * Se ovan
 * Utvärdering av tidplanen – höll den? Vad beror det på? Hur avvek tidsskattningar? Blev skattningarna bättre med tiden? Varför/varför inte?
 * Blev dokumentationen tillräckligt bra? Kunde vi gjort annorlunda?
 * Hur fungerade informationsflödet mellan projektgrupp och kund? Vad kunde vi ha gjort annorlunda?
