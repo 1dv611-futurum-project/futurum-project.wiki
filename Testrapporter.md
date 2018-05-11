@@ -16,5 +16,5 @@
 <sub>[Iteration 3](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-3----Server)</sub>  
 <sub>[Iteration 4](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-4---Server)</sub>  
 <sub>[Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-5---Server)</sub>   
-<sub>[Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-6---Server)</sub> 
-<sub>[Iteration 7](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-7---Server)</sub> 
+<sub>[Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-6---Server)</sub>  
+<sub>[Iteration 7](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-7---Server)</sub>   
