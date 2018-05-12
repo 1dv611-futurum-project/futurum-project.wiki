@@ -37,7 +37,7 @@
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
 #### Acceptanstest 4 - Användare ska kunna se meddelande-historik av ärenden
-**OBS! EJ IMPLEMENTERAT ÄNNU?**
+**OBS! EJ IMPLEMENTERAT ÄNNU?**  
 <sub>**Krav som testas**: Funktionellt krav #17</sub><br>
 <sub>**Förkrav**: (ev)</sub><br>
 <sub>**Indata**: Vilken indata skall användas?</sub><br>
