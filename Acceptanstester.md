@@ -144,7 +144,7 @@ Mvh Futurum Digital"</sub><br>
 <sub>**Utdata**: —</sub><br>
 <sub>**Kontroll av efterkrav**: Användaren omdirigeras till '/' och "Alla ärenden"-vyn.</sub><br>
 <sub>**Genomförande**:</sub><br>
-<sub>1. Öppna adressen `localhost:8080/` i valfri webbläsare och bli omdirigerad till Googles OAuth-tjänst.</sub><br>
+<sub>1. Öppna adressen `localhost:8080/` i valfri webbläsare och tryck "Logga in" för att bli omdirigerad till Googles OAuth-tjänst.</sub><br>
 <sub>2. Välj dev@futurumdigital.se (Dev Devsson).</sub><br>
 <sub>3. Uppge det korrekta lösenordet.</sub><br>
 <sub>4. Tillåt applikationen åtkomst till mailadressen.</sub><br>
