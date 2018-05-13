@@ -41,7 +41,7 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 * <sub>Helfärgad pil - Visar på ägande och eller beroende mellan två klasser eller moduler, där objektet som är ägare pekar ut sina objekt.</sub>
 * <sub>Färgsättnig</sub>
    * <sub>Blå - Klass</sub>
-   * <sub>Mörkblå - Navet i applikationen</sub>
+   * <sub>Mörkblå - Kärnan i applikationen</sub>
    * <sub>Grön - Interface</sub>
    * <sub>Rosa - Enum</sub>
    * <sub>Röd - Server</sub>
