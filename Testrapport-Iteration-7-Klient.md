@@ -68,4 +68,4 @@
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
 
 ### Analys
-<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. Den här iterationen har det endast tillkommit ett nytt manuellt testfall att gå igenom. I övrigt har regressionstester genomförts varpå testerna fortsätter att gå igenom. Genom explorativ manuell testning lokaliserades även en bugg som har rapporterats som ett issue och förts in i projektet kring bugghantering till nästa iteration.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. Den här iterationen har det endast tillkommit ett nytt manuellt testfall att gå igenom. I övrigt har regressionstester genomförts varpå testerna fortsätter att gå igenom. Genom explorativ manuell testning lokaliserades även en bugg som har rapporterats som ett issue och förts in i projektet kring bugghantering till nästa iteration. Då buggen berör både klienten och servern är det alla gruppmedlemmars ansvar att lösa den.</sub>
