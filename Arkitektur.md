@@ -2,7 +2,7 @@
 
 ### <sub>Arkitekturellt signifikanta krav</sub>
 * <sub>Klient-server arkitektur</sub>
-   * <sub>Komponent pattern - klientsida</sub>
+   * <sub>Komponentbaserad arkitektur - klientsida</sub>
    * <sub>Lagerarkitektur - serversida</sub>
    * <sub>Dependency injection av websocket middleware</sub>
 * <sub>Depedency injection av betydelsefulla middleware</sub>
