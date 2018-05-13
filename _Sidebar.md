@@ -43,6 +43,8 @@
 <sub>[**Användarfall**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
 <sub>[**Design-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
 <br>
+<sub>[**Arkitekturella mockups**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitekturella-mockups)</sub>
+<br>
 <sub>[**Noteringar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Noteringar)</sub>
 <br>
 
