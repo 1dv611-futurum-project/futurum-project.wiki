@@ -56,5 +56,5 @@ Rapporten uppdateras 14/5 vid iterationens slut.
 * <sub> R3 - Sjukdom/närvarobrist </sub> 
 
 #### Uppgifter för att hantera riskerna
-* <sub> Den enda risk som i någon mån fortfarande hanteras är tidsbristen. Tidsbrist och närvarobrist hanteras genom att vi har en initial slutleverans av det vi upplever är ett färdigt system en vecka innan dedline, för att ge oss själva marginal att fixa eventuella problem.</sub>
+* <sub> Den enda risk som i någon mån fortfarande hanteras är tidsbristen. Tidsbrist och närvarobrist hanteras genom att vi har en initial slutleverans av det vi upplever är ett färdigt system en vecka innan deadline, för att ge oss själva marginal att fixa eventuella problem.</sub>
 * <sub> Inga andra risker kvarstår.</sub>
