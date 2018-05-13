@@ -47,7 +47,7 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
    * <sub>Röd - Server</sub>
 
 **<sub>Server</sub>**
-![Server](https://www.draw.io/#G1BqZF6nWxfJ8AsPZmNOmRPKaWQbhviP4h)
+![Server](https://www.draw.io/?client=1&lightbox=1&edit=_blank)
 <sub>_Senast ändrad i iteration 6._</sub>
 <br/>
 
