@@ -36,14 +36,14 @@
 
 
 ### <sub>Klassdiagram</sub>
-<sub>***Syftena med klassdiagrammen är att åskådliggöra systemets struktur genom att visa klasser och moduler och deras viktigaste egenskaper och metoder, samt inbördes relationer.***</sub>
-<sub>_Klassdiagrammen följer inte till fullo standard UML-notation. Därför listas nedan en förklaring av symboler: 
-* Helfärgad pil - Visar på ägande och eller beroende mellan två klasser eller moduler, där objektet som är ägare pekar ut sina objekt.
-* Färgsättnig
-   * Blå - Klass
-   * Grön - Interface
-   * Rosa - Enum
-   * Röd - Server_<sub>
+***<sub>Syftena med klassdiagrammen är att åskådliggöra systemets struktur genom att visa klasser och moduler och deras viktigaste egenskaper och metoder, samt inbördes relationer.</sub>***
+_<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför listas nedan en förklaring av symboler: </sub>_
+* <sub>Helfärgad pil - Visar på ägande och eller beroende mellan två klasser eller moduler, där objektet som är ägare pekar ut sina objekt.</sub>
+* <sub>Färgsättnig</sub>
+   * <sub>Blå - Klass</sub>
+   * <sub>Grön - Interface</sub>
+   * <sub>Rosa - Enum</sub>
+   * <sub>Röd - Server</sub>
 
 **<sub>Server</sub>**
 ![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
