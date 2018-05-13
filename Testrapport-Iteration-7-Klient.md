@@ -57,13 +57,15 @@
 #### Funna genom explorativ manuell testning
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
+|<sub>[När man tar bort kund som har tickets, så får man massa felmeddelanden](https://github.com/1dv611-futurum-project/futurum-project/issues/219)</sub>| <img src="http://4.bp.blogspot.com/-3COrhYW7glE/UkxdoBarJfI/AAAAAAAAAwc/lgigiGxjObc/s1600/x_mark_red_circle.png" width="15">|
 #### Kända buggar som går vidare in i nästa iteration
 |<sub>Beskrivning av bugg</sub>|<sub>Ansvar för att lösa</sub>|
 |--------|------------|
+|<sub>[När man tar bort kund som har tickets, så får man massa felmeddelanden](https://github.com/1dv611-futurum-project/futurum-project/issues/219)</sub>|<sub>Alla i gruppen</sub>|
 
 ### Otestade delar av systemet
 * <sub>Följande testfall: T3, T7, T10</sub> 
 * <sub>Enhetstester för StatusColor.tsx, TicketAction.tsx</sub>  
 
 ### Analys
-<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats.</sub>
+<sub>Delar av testfallen har testats och kan inte testas fullt ut förrän integration med servern har implementerats. Den här iterationen har det endast tillkommit ett nytt manuellt testfall att gå igenom. I övrigt har regressionstester genomförts varpå testerna fortsätter att gå igenom. Genom explorativ manuell testning lokaliserades även en bugg som har rapporterats som ett issue och förts in i projektet kring bugghantering till nästa iteration.</sub>
