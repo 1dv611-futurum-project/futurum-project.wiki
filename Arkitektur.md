@@ -12,11 +12,11 @@
 * <sub>Modellering med interface arvsstruktur</sub>
 * <sub>Factory designpattern för lämpliga middleware</sub>
 
-<sub>**Futurum Support är en webbapplikation strukturerad i en layered arkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
+<sub>**Futurum Support är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
 
 <sub>_Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar organisationens befintliga system i tekniker liksom utseendet. Kunden kan då enklare följa utvecklingsprocessen och får därmed en möjlighet till kontinuerligt inflytande. Det förenklar även framtida vidareutveckling och integration av systemet._</sub>
 
-<sub>En layered arkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör undersystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
+<sub>En lagerarkitektur strukturerad i MVC lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör undersystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
 
 <sub>För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi även valt att använda TSlint för genomgående stylistisk/syntaktisk kvalitet.</sub>
 
@@ -36,6 +36,15 @@
 
 
 ### <sub>Klassdiagram</sub>
+***Syftena med klassdiagrammen är att åskådliggöra systemets struktur genom att visa klasser och moduler och deras viktigaste egenskaper och metoder, samt inbördes relationer.***
+_Klassdiagrammen följer inte till fullo standard UML-notation. Därför listas nedan en förklaring av symboler: 
+* Helfärgad pil - Visar på ägande och eller beroende mellan två klasser eller moduler, där objektet som är ägare pekar ut sina objekt.
+* Färgsättnig
+   * Blå - Klass
+   * Grön - Interface
+   * Rosa - Enum
+   * Röd - Server_
+
 **<sub>Server</sub>**
 ![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
 <sub>_Senast ändrad i iteration 4._</sub>
@@ -53,7 +62,7 @@ Arkitektur: De arkitekturellt signifikanta kraven är mer lösningar på något 
 
 generellt hoppar man gärna på tekniska lösnignar utan att veta varför. i texten kommer sedan något intressant "kundens önskan att få ett system som liknar organisationens befintliga system" det vill säga det finns ett krav här som är motivet, detta krav kan man också fråga "varför" på, dvs. varför vill man detta -> min gissning är att det ska underlätta underhåll och förståelse vilket ni också nämner.  
 
-"layered arkitekur" -> lagerarkitektur
+
 MVC omnämns utan vidare förklaring, det finns också flera "smaker" av MVC så att bara säga MVC är en risk då det kan tolkas väldigt olika...
 
 Använder man inte helt standardiserad notation i diagram bör man förklara vad de olika delarna betyder. vad betyder t.ex. låset? Vad betyder en pil egentligen? etc. Man behöver också ofta förklara syftet med själva diagrammet övergripande.
