@@ -47,13 +47,9 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
    * <sub>Röd - Server</sub>
 
 **<sub>Server</sub>**
-![Server](https://go.gliffy.com/go/share/image/s12bghk6ug6ravy6316x.png?utm_medium=live-embed&utm_source=custom)
-<sub>_Senast ändrad i iteration 4._</sub>
-<br><br><br>
-**<sub>Klient</sub>**
-![Klient](https://go.gliffy.com/go/share/image/sdo18fasym3ps8o2mj30.png?utm_medium=live-embed&utm_source=custom)
-<sub>[***Kommentera***](https://go.gliffy.com/go/share/shaxllsik5dip9p0eiw0) _senast ändrad i iteration 4._</sub>
-<br>
+![Server](https://www.draw.io/#G1BqZF6nWxfJ8AsPZmNOmRPKaWQbhviP4h)
+<sub>_Senast ändrad i iteration 6._</sub>
+<br/>
 
 
 
