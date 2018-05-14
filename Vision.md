@@ -26,7 +26,7 @@
 
 <sub>ManageEngine är ett administrationssystem för "tickets" som är mer inriktat på just IT-ärenden. Utöver liknande tjänster som Zendesk erbjuder, så kan man på ManageEngine även skapa projekt och analyser för vidare arbeten på eventuella ärenden. De tjänster som ManageEngine erbjuder skulle kunna ses som en eventuell påbyggnad på systemet.</sub>
 
-<sub>TeamSupport är en tjänst som är främst inriktad på just support-hantering och kundadministration. Tjänsten erbjuder, utöver vad ovan nämnda tjänster erbjuder, statistik på kunder och ärenden samt To-Do-listor för de som använder tjänsten. TeamSupport är en liten mer avskalad variant av support-hantering, och är kanske det som liknar vår tänkta lösning mest.</sub>
+<sub>TeamSupport är en tjänst som är främst inriktad på just supporthantering och kundadministration. Tjänsten erbjuder, utöver vad ovan nämnda tjänster erbjuder, statistik på kunder och ärenden samt To-Do-listor för de som använder tjänsten. TeamSupport är en lite mer avskalad variant av supporthantering, och är kanske det som liknar vår tänkta lösning mest.</sub>
 
 <sub>Styrkan hos de konkurrerande systemen är troligtvis en större erfarenhet av utveckling liksom en större support- och användarbas. Vi kommer ta med oss mycket kring hur ärenden visuellt framställs från de ovan nämnda tjänsterna, men även hur man skulle kunna interagera mot ärenden. Eftersom vår lösning ska vara anpassad för Futurum Digitals önskningar, så är vårt system möjligtvis något mer skräddarsytt för just deras behov, vilket talar för att vår lösning skulle kunna vara den mest tilltalande för just Futurum Digital.</sub>
 
