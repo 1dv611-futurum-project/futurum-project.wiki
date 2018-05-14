@@ -64,9 +64,9 @@
 #### Funna genom explorativ manuell testning
 |<sub>Beskrivning av bugg</sub>|<sub>Löst</sub>|
 |--------|------------|
-|<sub>Inkomna mailsvar orskarar nya tickets istället för att hamna i rätt tråd.</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
-|<sub>Gmails rate-limit överskrids vid för många vidarebefodrade mail</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
-|<sub>Inkomna mail parsas inte alltid korrekt om de inte har en html-body</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>Inkomna mailsvar orsakar nya tickets istället för att hamna i rätt tråd.</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>Gmails rate-limit överskrids vid för många vidarebefordrade mail</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>Inkomna mail "parsas" inte alltid korrekt om de inte har en html-body</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>Obegränsat antal av samma Customer kan läggas till i databasen</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>Obegränsat antal av samma Assignee kan läggas till i databasen</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>Mailtrådar kan inte hanteras om kunden svarar på sitt eget mail först</sub>| <sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
@@ -79,4 +79,4 @@
 * <sub>Integrationstesterna behöver formaliseras och skrivas ner i form av manuella testfall</sub>
 
 ### Analys
-<sub>På serversidan har enbart regressionstester körts från vår sida. Veckans stora testinsats är kundens testning av systemet - i detta skede har de körts explorativt, till nästa veckas kundleverans kommer vi ha specifika testfall. Systemet är stabilt och känns väldigt vältestat, men den sistainsatsen görs nästa vecka när testerna formailiseras. Inga kända buggar går in i nästa vecka..</sub>
+<sub>På serversidan har enbart regressionstester körts under den här iterationen. Veckans stora testinsats är kundens testning av systemet - i detta skede har de körts explorativt, till nästa veckas kundleverans kommer vi sedan ha specifika testfall. Systemet är stabilt och känns väldigt vältestat, men den sista insatsen görs nästa vecka när testerna formaliseras. Inga kända buggar går in i nästa vecka.</sub>
