@@ -116,7 +116,18 @@ Mvh Futurum Digital"</sub><br>
 <sub>4. Skriv in indatan och tryck "Skicka".</sub><br>
 <sub>2. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 10 - Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress
+#### Acceptanstest 10 - Användare ska kunna se meddelande-historik av ärenden
+<sub>**Krav som testas**: Funktionellt krav #17</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende med meddelandehistorik.</sub><br>
+<sub>**Indata**: —</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: Meddelandehistoriken för ärendet går att se under ärendeinformationen, med bland annat det svar som skickades i Acceptanstest 9.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till "Alla ärenden" i menyn.</sub><br>
+<sub>2. Välj samma ärende som användes i Acceptanstest 9 och klicka på ärenderubriken för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>3. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
+
+#### Acceptanstest 11 - Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress
 <sub>**Krav som testas**: Funktionellt krav #21</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns en uppsatt mailadress i .env-filen under variabeln `IMAP_FORWARDING_ADDRESS`.</sub><br>
 <sub>**Indata**: Ett nytt mail med titel: "Testmail" och meddelande: "Det här mailet ska vidarebefordras."</sub><br>
@@ -128,24 +139,14 @@ Mvh Futurum Digital"</sub><br>
 <sub>3. Skicka mailet.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 11 - Vid oväntade fel ska mail vidarebefordras till annan mailadress
-**OBS! EJ FÄRDIGT TEST.**  
+#### Acceptanstest 12 - Vid oväntade fel ska mail vidarebefordras till annan mailadress
 <sub>**Krav som testas**: Funktionellt krav #22</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns en uppsatt mailadress i .env-filen under variabeln `IMAP_FORWARDING_ADDRESS`.</sub><br>
-<sub>**Indata**: —</sub><br>
-<sub>**Utdata**: Vilken utdata förväntas?</sub><br>
-<sub>**Kontroll av efterkrav**: Mailet som har stött på fel har skickats till den mailadress som är definierad i .env-filen.</sub><br>
+<sub>**Indata**: Ett nytt mail från registrerad e-postadress. Titel: "Testmail 2", Meddelande: "Det här mailet vidarebefordras på grund av databasfel."</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: Mailet som skickades har vidarebefordrats till den mailadress som är definierad i .env-filen på grund av ett databasfel.</sub><br>
 <sub>**Genomförande**:</sub><br>
-<sub>1. Först en sak.</sub><br>
-<sub>2. Sen en annan.</sub><br><br>
-
-#### Acceptanstest 12 - Användare ska kunna se meddelande-historik av ärenden
-**OBS! EJ IMPLEMENTERAT ÄNNU?**  
-<sub>**Krav som testas**: Funktionellt krav #17</sub><br>
-<sub>**Förkrav**: (ev)</sub><br>
-<sub>**Indata**: Vilken indata skall användas?</sub><br>
-<sub>**Utdata**: Vilken utdata förväntas?</sub><br>
-<sub>**Kontroll av efterkrav**: (ev)</sub><br>
-<sub>**Genomförande**:</sub><br>
-<sub>1. Först en sak.</sub><br>
-<sub>2. Sen en annan.</sub><br><br>
+<sub>1. Navigera till "Alla ärenden" i menyn.</sub><br>
+<sub>2. Stäng ner databasen genom att köra `docker-compose futurum-db stop` i din terminal.</sub><br>
+<sub>3. Skicka ett mail från en mailadress som ligger registrerad i kundlistan med indatan.</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
