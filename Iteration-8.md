@@ -3,7 +3,7 @@
 ## Föregående iteration
 
 ### Sammanfattning av föregående iteration
-<sub>Den här veckan var veckan när vi fokuserade på att få ihop ett helt system. Vi genomförde ett möte med kunden efter att kunden testat systemet, fick feedback, och ägnade sedan resten av veckan till att göra småändringar baserat på kundens feedback, städa i koden och fixa detaljerna med den sista funktionaliteten. Vi har fått ihop den sista funktionaliteten med hur mailsvar och icke-whitelistade avsändare hanteras på servern. Vi har även systematiserat våra integrationstester i den mån att vi har skrivit färdiga testfall för varje delfunktionalitet av systemet som vi har överlämnat till kund för godkännande och acceptanstestning. Vi har nu  ett system som fungerar, och tester som bevisar att det fungerar, och är redo för initial slutleverans under nästa vecka. Detta ger oss en veckas buffert att fixa eventuella sista problem och förbättra kodkvaliten. Vi ville även ha gått igenom vad som skulle göras inför slutrapporten, vilket vi har gjort. Som en bonus har vi även kommit igång med skrivandet av slutrapporten och känner oss som är vi är en god bit på väg, samt fördelat ansvar för slutpresentationen.</sub>
+<sub>Den här veckan var veckan när vi fokuserade på att få ihop ett helt system. Vi genomförde ett möte med kund efter att kunden hade testat systemet, fick feedback, och ägnade sedan resten av veckan till att göra småändringar baserat på kundens respons, städa i koden och fixa detaljerna kring den funktionalitet som är kvar. Vi har fått ihop den sista funktionaliteten med hur mailsvar och ej registrerade avsändare hanteras på servern. Vi har även systematiserat våra integrationstester i den mån att vi har skrivit färdiga testfall för varje delfunktionalitet av systemet som vi har överlämnat till kund för godkännande och acceptanstestning. Vi har nu ett system som fungerar, och tester som bevisar att det fungerar, och är redo för initial slutleverans under nästa vecka. Det här ger oss en veckas buffert att fixa eventuella sista problem och förbättra kodkvalitén. Vi ville även ha gått igenom vad som skulle göras inför slutrapporten, vilket vi har gjort. Som en bonus har vi även kommit igång med skrivandet av slutrapporten och känner oss som är vi är en god bit på väg, samt fördelat ansvar inför slutpresentationen.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration 
 Rapporten uppdateras 14/5 vid iterationens slut.
@@ -20,8 +20,8 @@ Rapporten uppdateras 14/5 vid iterationens slut.
 |<sub>4</sub>|<sub>20</sub>|<sub>22.5</sub>|<sub>20</sub>|<sub>20</sub>|<sub>82.5</sub>|
 |<sub>5</sub>|<sub>20</sub>|<sub>18.5</sub>|<sub>21</sub>|<sub>27</sub>|<sub>86.5</sub>|
 |<sub>6</sub>|<sub>11</sub>|<sub>25</sub>|<sub>17</sub>|<sub>19.5</sub>|<sub>72.5</sub>|
-|<sub>7</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>123</sub>|<sub>123.5</sub>|<sub>130.5</sub>|<sub>158</sub>|<sub>535</sub>|
+|<sub>7</sub>|<sub>17</sub>|<sub>12</sub>|<sub>12</sub>|<sub>20</sub>|<sub>61</sub>|
+|<sub>Total tid</sub>|<sub>140</sub>|<sub>135.5</sub>|<sub>142.5</sub>|<sub>178</sub>|<sub>596</sub>|
 
 ## Denna iteration
 
@@ -49,7 +49,7 @@ Rapporten uppdateras 14/5 vid iterationens slut.
 | | | | |<sub>Total tid i iterationen:</sub>|46.5| |
 
 ### Mål med iterationen
-<sub>Den här veckan levererar vi ett färdigt system till kunden och inhämtar eventuell sista feedback. Vi jobbar vidare med slutrapporten, ser över dokumentationen, och avrundar inför Constructioninlämningen. Det är en väldigt uppsamlande och avrundande vecka, det viktiga är att kunden lyckas deploya applikationen på sitt eget system och att vi finns där för support kring den processen. Det är svårt att tidsuppskatta exakt under denna iteration, eftersom det beror på vad som händer med kundöverlämningen. Om vi får tid över kanske också mer tid läggs på dokumentation för att frigöra tid för annat kommande veckor. Detta är anledningen till att vi har sparat 30 timmar i reserv, och vi ger oss själva därför en felmarginal i tidsuppskattningen under veckan.</sub>
+<sub>Den här veckan levererar vi ett färdigt system till kunden och inhämtar eventuell sista feedback. Vi jobbar vidare med slutrapporten, ser över dokumentationen, och avrundar inför Construction-inlämningen. Det här är en väldigt uppsamlande och avrundande vecka, det viktiga är att kunden lyckas få igång applikationen på sitt eget operativsystem och att vi finns där för support kring den processen om så skulle behövas. Det är svårt att tidsuppskatta exakt under denna iteration, eftersom det beror på vad som händer med kundöverlämningen. Om vi får tid över kanske också mer tid läggs på dokumentation för att frigöra tid för annat under kommande veckor. Det här är anledningen till att vi har sparat 30 timmar i reserv, och vi ger oss själva därför en felmarginal i tidsuppskattningen under veckan.</sub>
 
 #### Risker som ska hanteras  
 * <sub> R2 - Tidsbrist </sub> 
