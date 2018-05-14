@@ -55,6 +55,8 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 
 ### NOTES
 
+KOPPLA KRAV till val av arkitektur
+
 Arkitektur: De arkitekturellt signifikanta kraven är mer lösningar på något (okänt krav). Ni kan ställa frågan "varför?" för att ta er upp från lösning till krav. T.ex. "varför vill vi (kunden?) ha client-server arkitektur?"
 
 generellt hoppar man gärna på tekniska lösnignar utan att veta varför. i texten kommer sedan något intressant "kundens önskan att få ett system som liknar organisationens befintliga system" det vill säga det finns ett krav här som är motivet, detta krav kan man också fråga "varför" på, dvs. varför vill man detta -> min gissning är att det ska underlätta underhåll och förståelse vilket ni också nämner.  
