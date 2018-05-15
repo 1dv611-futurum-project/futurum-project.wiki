@@ -1,5 +1,7 @@
 <sub>_Märk väl, för vedertagna mjukvarutermer använder vi engelska._</sub>
 
+<sub>**Futurum Support är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
+
 ### <sub>Arkitekturellt signifikanta krav</sub>
 * <sub>Klient-server arkitektur</sub>
    * <sub>Komponentbaserad arkitektur - klientsida</sub>
@@ -12,7 +14,7 @@
 * <sub>Modellering med interface arvsstruktur</sub>
 * <sub>Factory designpattern för lämpliga middleware</sub>
 
-<sub>**Futurum Support är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
+<sub>För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
 
 _<sub>Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar de system som utvecklas av Futurum Digital. Även val av till projektet har anpassats efter kundens föredragna [tekniker](https://futurum.digital/juniorutvecklare-hos-futurum-digital). Klientensidans utseende har inspirerats av Futurums egna färgsättning och följer även [Material Designs](https://material.io/design/color/the-color-system.html#color-usage-palettes) standard. </sub>_
 
@@ -23,8 +25,6 @@ För att täcka av krav #6 "Systemet ska följa en utvecklingsprocess (separat p
 För att hedra kundens önskan om att få ett system som är enkelt att underhålla har vi även valt att använda [TSLint](https://www.npmjs.com/package/tslint) för genomgående stylistisk/syntaktisk kvalitet. Detta hjälper oss även att täcka av krav #10 "Systemet ska följa webbstandarder*". Gemensamt definierade regler har automatiserats genom [konfigruation](https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/node/tslint.json).
 För att täcka av krav #15 "Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser", har vi valt att inte nöja oss med HTTP utan uppgraderat till WebsocketStandard för ökad prestanda, till det har vi valt biblioteket SocketIo som är vältestat och på så sätt minskat funktionella risker.
 För att täcka av krav #25 "Användare ska kunna autentisera sig mot Gmail via OAuth*", har vi designat emaildelen av systemet till att både passa för nödvändiga bibliotek men även passa in till den realtidsbaserad socket-design mellan server och klient. En "Event Emitter"-Design ansågs lämpa sig bäst pga sin flexibilitet i den mening att rätt moduler kan användas av rätt sub-systemet vid olika händelser som exempelvis ett inkommet email, utan att skapa ett onödigt omfattande kontroller-lager. </sub>
-
-<sub>En lagerarkitektur lämpar sig väl för att skapa en webbapplikation för ärendehantering och gör undersystemens och komponenternas ansvar enkla att separera och utveckla parallelt. För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
 
 ***<sub>Övergripande subsystem</sub>***
 * <sub>React-klient</sub>
