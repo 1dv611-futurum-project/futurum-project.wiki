@@ -43,6 +43,8 @@
 |<sub>[imap-handler-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/imap-handler-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[mail-sender-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/email-tests/mail-sender-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
 |<sub>[socket-factory-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/socket-tests/socket-factory-test-suite.ts)</sub>|<sub>#14, #15, #19</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-Yes_Check_Circle.svg.png" width="15"></sub>|
+|<sub>[answer-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/db-tests/answer-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Yes_Check_Circle.svg/2000px-No_Check_Circle.svg.png" width="15"></sub>|
+
 
 #### Nya test
 |<sub>Testfall</sub>|<sub>Krav</sub>|<sub>Status</sub>|
@@ -77,6 +79,8 @@
 
 ### Otestade delar av systemet 
 * <sub>Integrationstesterna behöver formaliseras och skrivas ner i form av manuella testfall</sub>
-
+* <sub>Publika metoder i tools/*Interactor kommer enbart testas indirekt genom db-handler-test-suite, då mockning av subsystemet inte är givande. Ett Exception-test kommer dock behållas av answerInteractor: addOrUpdate().</sub>
 ### Analys
 <sub>På serversidan har enbart regressionstester körts under den här iterationen. Veckans stora testinsats är kundens testning av systemet - i detta skede har de körts explorativt, till nästa veckas kundleverans kommer vi sedan ha specifika testfall. Systemet är stabilt och känns väldigt vältestat, men den sista insatsen görs nästa vecka när testerna formaliseras. Inga kända buggar går in i nästa vecka.</sub>
+
+<sub>Ett försök att få täckning av alla publika metoder i tools/*Interactor gjordes utan framgång. Beroenden till övergripande system och utomliggande system gör tools-subsystemet mer svårtestat än väntat.</sub>
