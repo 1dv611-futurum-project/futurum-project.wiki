@@ -1,6 +1,6 @@
 <sub>_Märk väl, för vedertagna mjukvarutermer använder vi engelska._</sub>
 
-<sub>**Futurum Support är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
+<sub>**Futurum Ärendehanteringssystem är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
 
 ### <sub>Arkitekturellt signifikanta krav</sub>
 * <sub>Klient-server arkitektur</sub>
