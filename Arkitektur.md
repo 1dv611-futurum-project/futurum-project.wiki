@@ -40,7 +40,6 @@ För att täcka av krav #25 "Användare ska kunna autentisera sig mot Gmail via 
 
 ### <sub>Övergripande arkitektur</sub>
 
-
 ### <sub>Klassdiagram</sub>
 ***<sub>Syftena med klassdiagrammen är att åskådliggöra systemets struktur genom att visa klasser och moduler och deras viktigaste egenskaper och metoder, samt inbördes relationer.</sub><br/><br/>***
 _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför listas nedan en förklaring av symboler: </sub><br/>_
@@ -61,3 +60,5 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 ![Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
 <sub>[Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)</sub>
+
+### <sub>Interaktionsdiagram</sub>
