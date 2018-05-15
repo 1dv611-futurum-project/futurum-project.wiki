@@ -46,7 +46,7 @@
 |<sub>[answer-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/3885f86e72d38a83ab0c51686974bdcdd5a0aeea/services/node/test/db-tests/answer-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ProhibitionSign.svg" width="15"></sub>|
 |<sub>[customer-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/718b2cd01f5a9caa57da6f8bc9254d8d5c570e64/services/node/test/db-tests/customer-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ProhibitionSign.svg" width="15"></sub>|
 |<sub>[ticket-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/803324b5d96bf2df2833abe8d71b84f0c69d54db/services/node/test/db-tests/ticket-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ProhibitionSign.svg" width="15"></sub>|
-|<sub>[assignee-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/server/services/node/test/db-tests/assignee-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ProhibitionSign.svg" width="15"></sub>|
+|<sub>[assignee-interactor-test-suite.ts](https://github.com/1dv611-futurum-project/futurum-project/blob/3885f86e72d38a83ab0c51686974bdcdd5a0aeea/services/node/test/db-tests/assignee-interactor-test-suite.ts)</sub>|<sub>#3, #14, #17</sub>|<sub><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ProhibitionSign.svg" width="15"></sub>|
 
 
 #### Nya test
