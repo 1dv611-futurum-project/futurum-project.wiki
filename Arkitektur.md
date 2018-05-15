@@ -61,24 +61,3 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 ![Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
 <sub>[Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)</sub>
-<br/>
-
-
-### NOTES
-
-KOPPLA KRAV till val av arkitektur
-Svara på varför, varför och åter varför? Vi gjort våra val!
-
-Arkitektur: De arkitekturellt signifikanta kraven är mer lösningar på något (okänt krav). Ni kan ställa frågan "varför?" för att ta er upp från lösning till krav. T.ex. "varför vill vi (kunden?) ha client-server arkitektur?"
-
-generellt hoppar man gärna på tekniska lösnignar utan att veta varför. i texten kommer sedan något intressant "kundens önskan att få ett system som liknar organisationens befintliga system" det vill säga det finns ett krav här som är motivet, detta krav kan man också fråga "varför" på, dvs. varför vill man detta -> min gissning är att det ska underlätta underhåll och förståelse vilket ni också nämner.  
-
-
-MVC omnämns utan vidare förklaring, det finns också flera "smaker" av MVC så att bara säga MVC är en risk då det kan tolkas väldigt olika...
-
-Använder man inte helt standardiserad notation i diagram bör man förklara vad de olika delarna betyder. vad betyder t.ex. låset? Vad betyder en pil egentligen? etc. Man behöver också ofta förklara syftet med själva diagrammet övergripande.
-
-Ticket Class Diagram blir jag inte riktigt klok på... är syftet att visa dynamik så bör man ju använda ett interaktionsdiagram
-
-I klassdiagrammen: vad betyder pilarna, vad betyder färgerna
-MVC omnämndes men jag kan inte se något ytterligare spår av detta i arkitekturen.
