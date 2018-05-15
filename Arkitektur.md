@@ -47,7 +47,7 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
    * <sub>Röd - Server</sub>
 
 **<sub>Server</sub>**
-![Server](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1BqZF6nWxfJ8AsPZmNOmRPKaWQbhviP4h)
+![Server](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_node.jpg)
 <sub>_Senast ändrad i iteration 6._</sub>
 [Server](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1BqZF6nWxfJ8AsPZmNOmRPKaWQbhviP4h)
 <sub>_Senast ändrad i iteration 6._</sub>
