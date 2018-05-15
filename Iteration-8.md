@@ -6,7 +6,6 @@
 <sub>Den här veckan var veckan när vi fokuserade på att få ihop ett helt system. Vi genomförde ett möte med kund efter att kunden hade testat systemet, fick feedback, och ägnade sedan resten av veckan till att göra småändringar baserat på kundens respons, städa i koden och fixa detaljerna kring den funktionalitet som är kvar. Vi har fått ihop den sista funktionaliteten med hur mailsvar och ej registrerade avsändare hanteras på servern. Vi har även systematiserat våra integrationstester i den mån att vi har skrivit färdiga testfall för varje delfunktionalitet av systemet som vi har överlämnat till kund för godkännande och acceptanstestning. Vi har nu ett system som fungerar, och tester som bevisar att det fungerar, och är redo för initial slutleverans under nästa vecka. Det här ger oss en veckas buffert att fixa eventuella sista problem och förbättra kodkvalitén. Vi ville även ha gått igenom vad som skulle göras inför slutrapporten, vilket vi har gjort. Som en bonus har vi även kommit igång med skrivandet av slutrapporten och känner oss som är vi är en god bit på väg, samt fördelat ansvar inför slutpresentationen.</sub>
 
 ### Faktiskt arbetad tid under föregående iteration 
-Rapporten uppdateras 14/5 vid iterationens slut.
 <sub>[Toggl-rapport Iteration 7](reports/toggl_iteration_7.pdf)</sub>
 
 ### Totalt arbetad tid i projektet inför nuvarande iteration
