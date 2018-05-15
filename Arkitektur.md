@@ -14,9 +14,9 @@
 
 <sub>**Futurum Support är en webbapplikation strukturerad i en lagerarkitektur och byggd i NodeJS med Express och React genom Typescript, där det arkitekturella mottot är "separation of concern".**</sub>
 
-<sub>_Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar de system som utvecklas av Futurum Digital. Även val av till projektet har anpassats efter kundens föredragna [tekniker](https://futurum.digital/juniorutvecklare-hos-futurum-digital). Klientensidans utseende har inspirerats av Futurums egna färgsättning och följer även [Material Designs](https://material.io/design/color/the-color-system.html#color-usage-palettes) standard. </sub>
+_<sub>Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar de system som utvecklas av Futurum Digital. Även val av till projektet har anpassats efter kundens föredragna [tekniker](https://futurum.digital/juniorutvecklare-hos-futurum-digital). Klientensidans utseende har inspirerats av Futurums egna färgsättning och följer även [Material Designs](https://material.io/design/color/the-color-system.html#color-usage-palettes) standard. </sub>_
 
-<sub>Samarbetet med kunden har under utvecklingsprocessen förenklats och stärkts av dessa principer. Det har gett kunden möjlighet till kontinuerligt inflytande genom iterationer och förenklar även framtida vidareutveckling och integration av systemet._</sub>
+<sub>Samarbetet med kunden har under utvecklingsprocessen förenklats och stärkts av dessa principer. Det har gett kunden möjlighet till kontinuerligt inflytande genom iterationer och förenklar även framtida vidareutveckling och integration av systemet.</sub>
 
 <sub>Vid val av sub-systemens design har kravtäckning varit viktig och nedan följer vilka [baskrav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som kan kopplas till vilka designmönster och teknikval.
 För att täcka av krav #6 "Systemet ska följa en utvecklingsprocess (separat process med issues)", har vi delat upp applikationen i en lagerbaserad Klient-Server arkitektur för optimal parallel utveckling av separata moduler mellan gruppens utvecklare.
