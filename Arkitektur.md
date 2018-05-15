@@ -52,9 +52,9 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 <sub>[Server](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_node.jpg)</sub>
 <br/>
 **<sub>Klient</sub>**
-![Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_client.jpg)
+![Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
-<sub>[Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_client.jpg)</sub>
+<sub>[Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)</sub>
 <br/>
 
 
