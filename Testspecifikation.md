@@ -13,7 +13,9 @@
 
 <sub>Även användargränssnitts-tester genomförs löpande under utveckling av klienten för att säkerställa att användargränssnittet är tydligt och användarvänligt i enlighet med de kvalitetskrav som har satts upp.</sub>
 
-<sub>Ett begränsat antal explorativa användartester kommer att genomföras av kund för att få feedback av de tilltänkta slutanvändarna av systemet. Dessa användartester kommer endast att genomföras vid varje delleverans till kund, och genomförs i den mängd som kunden önskar och hinner med. Resultat från användartester bör prioriteras då de kommer direkt från slutanvändaren.</sub>
+<sub>Ett begränsat antal explorativa användartester kommer att genomföras av kund för att få feedback av de tilltänkta slutanvändarna av systemet. Dessa användartester kommer endast att genomföras vid varje delleverans till kund, och genomförs i den mängd som kunden önskar och hinner med. Resultat från användartester bör prioriteras då de kommer direkt från slutanvändaren. Användartesterna kan också komma att kombineras med genomförande av acceptanstester av kund.</sub>
+
+<sub>Till en viss mån genomförs även stresstester av systemet.</sub>
 
 <sub>Explorativ testning genomförs också i slutet av varje iteration av alla i gruppen för både klient och server. På så sätt kan eventuella buggar som inte täcks in av övriga tester fångas upp och uppmärksammas. </sub>
 
