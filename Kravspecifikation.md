@@ -42,7 +42,7 @@
 |<sub>#15</sub>|<sub>[Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/20) </sub>|<sub>nr.3</sub>|<sub>#25</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#16</sub>|<sub>[Användare ska kunna ändra status på ärenden*](https://github.com/1dv611-futurum-project/futurum-project/issues/17) </sub>|<sub>nr.4</sub>|<sub>#14, #25</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#17</sub>|<sub>[Användare ska kunna se meddelande-historik av ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/24) </sub>|<sub>nr.2-4</sub>|<sub>#23, #25</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|<sub>Nej</sub>|
-|<sub>#18</sub>|<sub>[Användare ska kunna lägga till mailadresser till en lista med registrerade mailadresser](https://github.com/1dv611-futurum-project/futurum-project/issues/16) </sub>|<sub>nr.4</sub>|<sub>#24</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
+|<sub>#18</sub>|<sub>[Användare ska kunna hantera registrerade mailadresser*](https://github.com/1dv611-futurum-project/futurum-project/issues/16) </sub>|<sub>nr.4</sub>|<sub>#24</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#19</sub>|<sub>[Användare ska kunna skicka meddelanden till ärendens avsändare via mail](https://github.com/1dv611-futurum-project/futurum-project/issues/19) </sub>|<sub>nr.4</sub>|<sub>#25</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#20</sub>|<sub>[Användare ska kunna skicka statusuppdateringen till avsändaren](https://github.com/1dv611-futurum-project/futurum-project/issues/18) </sub>|<sub>nr.4</sub>|<sub>#18, #25</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#21</sub>|<sub>[Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress*](https://github.com/1dv611-futurum-project/futurum-project/issues/21) </sub>|<sub>nr.5</sub>|<sub>#18</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
@@ -50,7 +50,7 @@
 |<sub>#23</sub>|<sub>[Användare ska kunna få upp en vy med detaljerad information om ett ärende*](https://github.com/1dv611-futurum-project/futurum-project/issues/148) </sub>|<sub>nr.4</sub>|<sub>#25</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#24</sub>|<sub>[Användare ska kunna tilldela en ansvarig till ett ärende](https://github.com/1dv611-futurum-project/futurum-project/issues/149) </sub>|<sub>nr.4</sub>|<sub>#22, #25</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#25</sub>|<sub>[Användare ska kunna autentisera sig mot Gmail via OAuth*](https://github.com/1dv611-futurum-project/futurum-project/issues/150) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
-|<sub>#26</sub>|<sub>[Användare ska kunna hantera ansvariga som kan tilldelas ärenden](https://github.com/1dv611-futurum-project/futurum-project/issues/230) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
+|<sub>#26</sub>|<sub>[Användare ska kunna hantera ansvariga som kan tilldelas ärenden*](https://github.com/1dv611-futurum-project/futurum-project/issues/230) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 
 #### Användarfall
 <sub>För en utförligare förklaring av de funktionella kraven, [läs mer i användarfallen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall).</sub><br>
