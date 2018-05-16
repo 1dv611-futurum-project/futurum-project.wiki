@@ -28,7 +28,7 @@
 |<sub>#10</sub>|<sub>[Systemet ska följa webbstandarder*](https://github.com/1dv611-futurum-project/futurum-project/issues/48)</sub>|<sub>nr.3-5</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|<sub>Nej</sub>|
 |<sub>#11</sub>|<sub>[Systemet ska svara på ny data inom en acceptabel tidsram*](https://github.com/1dv611-futurum-project/futurum-project/issues/49)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Pågående</sub>|<sub>Ja</sub>|
 |<sub>#12</sub>|<sub>[Systemet ska erbjuda relevanta mail-svar vid statusuppdatering*](https://github.com/1dv611-futurum-project/futurum-project/issues/50)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
-|<sub>#28</sub>|<sub>[Systemet ska erbjuda hjälpsamma bekräftelsemeddelanden](https://github.com/1dv611-futurum-project/futurum-project/issues/50)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Mellan</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
+|<sub>#28</sub>|<sub>[Systemet ska erbjuda hjälpsamma bekräftelsemeddelanden*](https://github.com/1dv611-futurum-project/futurum-project/issues/234)</sub>|<sub>nr.2</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 
 #### Säkerhetskrav ([Följ processen här](https://github.com/1dv611-futurum-project/futurum-project/projects/4))
 |<sub>ID</sub>|<sub>Namn</sub>|<sub>Baskrav</sub>|<sub>Beroenden (ID)</sub>|<sub>Prioritet</sub>|<sub>Status</sub>|<sub>Tester</sub>|
