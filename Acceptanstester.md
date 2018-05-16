@@ -27,7 +27,9 @@
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
 
 <sub>2b. Tryck på redigerings-knappen bredvid en rad för att öppna upp två textrutor.</sub><br>
+<sub>3. Skriv in indatan.</sub><br>
 <sub>4b. Tryck "Uppdatera".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
 
 <sub>2c. Tryck på ta-bort-knappen bredvid en rad.</sub><br>
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
