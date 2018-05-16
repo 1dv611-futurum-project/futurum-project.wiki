@@ -102,3 +102,25 @@
 * <sub> #17</sub>
 * <sub> #19</sub>
 * <sub> #23</sub>
+
+# UC6 Användare tar emot ett ärende
+## Förutsättningar
+<sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
+
+## Huvudscenario
+ <sub>1. Börjar när systemet får in ett nytt mail från en registrerad mailadress</sub><br>
+ <sub>2. Systemet skapar och presenterar ett ärende</sub><br>
+ <sub>3. Systemet skapar en notis om att ett nytt meddelande inkommit</sub><br>
+
+## Alternativa scenarion
+<sub>1a. Börjar när systemet får in ett svar på ett mail till ett redan befintligt ärende</sub><br>
+* <sub>I. Systemet skapar en notis om att ett nytt meddelande inkommit</sub>
+
+<sub>2a. Systemet kan inte skapa och presentera ärendet</sub><br>
+* <sub>I. Systemet visar ett felmeddelande</sub>
+
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
+* <sub> #14</sub>
+* <sub> #15</sub>
+* <sub> #27</sub>
