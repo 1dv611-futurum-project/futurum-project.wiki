@@ -176,6 +176,6 @@ Mvh Futurum Digital"</sub><br>
 <sub>**Kontroll av efterkrav**: Mailet som skickades har vidarebefordrats till den mailadress som är definierad i .env-filen på grund av ett databasfel.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till "Alla ärenden" i menyn.</sub><br>
-<sub>2. Stäng ner databasen genom att köra `docker-compose futurum-db stop` i din terminal.</sub><br>
+<sub>2. Stäng ner databasen genom att köra `docker-compose stop futurum-db` i din terminal.</sub><br>
 <sub>3. Skicka ett mail från en mailadress som ligger registrerad i kundlistan med indatan.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
