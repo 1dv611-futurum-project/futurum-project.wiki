@@ -4,10 +4,8 @@
 |-------|------------|-------|
 |<sub>18 april 2018</sub>|<sub>[Milsten 3: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-3-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 |<sub>7 maj 2018</sub>|<sub>[Milsten 4: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-4-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
-|<sub>16 maj 2018</sub>|<sub>Milsten 5: Delleverans av systemet</sub>|<sub>Planerad</sub>|
-|<sub>TBA*</sub>|<sub>Milsten 6: Slutleverans av systemet</sub>|<sub>Planerad</sub>|
-
-<sub>_* TBA - Exakt datum för leveransen har ännu inte fastslagits med kund._</sub>
+|<sub>16 maj 2018</sub>|<sub>[Milsten 5: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-5-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
+|<sub>30 maj 2018</sub>|<sub>Milsten 6: Slutleverans av systemet</sub>|<sub>Planerad</sub>|
 
 ## Milsten 3: Delleverans av systemet
 <sub>**Datum för leverans**: 18 april 2018</sub>  
@@ -28,3 +26,13 @@ Förutom funktionaliteten från föregående leverans: Ärenden, kunder och ansv
 
 <sub>**Feedback från kund**:  
 Kund var i det stora hela väldigt nöjd med applikationen och tyckte det var smidigt att dra ner demot med Docker och testa på egen dator. Genom kundens explorativa testning framkom några mindre buggar som projektgruppen inte själva noterat och som antecknades. Kund uttryckte även ett önskemål om att få in alla inkommande mail från oregistrerade kunder i en lista under en separat flik i menyn och där i kunna välja vilka ärenden man vill ta emot eller inte. Projektgruppen meddelade att vi kunde försöka implementera detta om tiden räckte till och det inte innebar en alltför stor ändring i den kod vi redan har.</sub>
+
+## Milsten 5: Delleverans av systemet
+<sub>**Datum för leverans**: 16 maj 2018</sub>  
+<sub>**Leveranssätt**: Kund har dragit ner master-branchen och kört Docker lokalt på egen dator</sub>
+
+<sub>**Levererad funktionalitet**:  
+Förutom funktionaliteten från föregående leverans: Ansvariga kan läggas till och tas bort i inställningar. Mail från oregistrerade kunder vidarebefordras till en fördefinierad mailadress. Även oväntade fel i applikationen vidarebefordras till samma mailadress. Om nya mailsvar finns i ett ärende dyker en notis upp på ärendet i kortvyn.</sub>
+
+<sub>**Feedback från kund**:  
+Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compose på sin egen dator och kunde därefter gå igenom de Acceptanstester som hade skickats med inför leveransen. Acceptanstesten speglade de funktionella kraven och gick alla igenom på kunds dator. Kund är fortsatt nöjd med applikationen och hade ingenting ytterligare att anmärka på.</sub>
