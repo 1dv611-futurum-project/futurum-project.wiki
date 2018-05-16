@@ -13,20 +13,47 @@
 <sub>4. Tillåt applikationen åtkomst till mailadressen.</sub><br>
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 2 - Användare ska kunna lägga till mailadresser till en lista med registrerade mailadresser
+#### Acceptanstest 2 - Användare ska kunna hantera registrerade mailadresser
 <sub>**Krav som testas**: Funktionellt krav #18</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
 <sub>**Indata**: Företag: "Företaget", E-post: [En e-postadress som ni har tillgång till och kan logga in på]</sub><br>
 <sub>**Utdata**: Bekräftelse från systemet: **"Kunden har lagts till i kundlistan."**</sub><br>
-<sub>**Kontroll av efterkrav**: Kunden dyker upp i kundlistan och mail kan nu tas emot från kunden som nya ärenden i applikationen.</sub><br>
+<sub>**Kontroll av efterkrav**: CRUD-funktionalitet för kunder. Kunden dyker upp i kundlistan och mail kan nu tas emot från kunden som nya ärenden i applikationen.</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till "Kundlista" i menyn.</sub><br>
-<sub>2. Tryck på den runda knappen bredvid "Lägg till kund" för att öppna upp två textrutor.</sub><br>
+<sub>2a. Tryck på den runda knappen bredvid "Lägg till kund" för att öppna upp två textrutor.</sub><br>
 <sub>3. Skriv in indatan.</sub><br>
-<sub>4. Tryck "Lägg till".</sub><br>
-<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
+<sub>4a. Tryck "Lägg till".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
 
-#### Acceptanstest 3 - Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser
+<sub>2b. Tryck på redigerings-knappen bredvid en rad för att öppna upp två textrutor.</sub><br>
+<sub>4b. Tryck "Uppdatera".</sub><br>
+
+<sub>2c. Tryck på ta-bort-knappen bredvid en rad.</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+
+#### Acceptanstest 3 - Användare ska kunna hantera ansvariga som kan tilldelas ärenden*
+<sub>**Krav som testas**: Funktionellt krav #26</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentiserad.</sub><br>
+<sub>**Indata**: Namn: "Namn", E-post: [En e-postadress till den ansvarige]</sub><br>
+<sub>**Utdata**: Bekräftelse från systemet: **"Den ansvarige har lagts till i listan."**</sub><br>
+<sub>**Kontroll av efterkrav**: CRUD-funktionalitet för de ansvariga. Ansvariga dyker upp i listan för ansvariga och ärenden kan nu tilldelas ansvariga i applikationen.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till "Inställningar" i menyn.</sub><br>
+<sub>2a. Tryck på den runda knappen bredvid "Lägg till ansvarig" för att öppna upp två textrutor.</sub><br>
+<sub>3. Skriv in indatan.</sub><br>
+<sub>4a. Tryck "Lägg till".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+
+<sub>2b. Tryck på redigerings-knappen bredvid en rad för att öppna upp två textrutor.</sub><br>
+<sub>3. Skriv in indatan.</sub><br>
+<sub>4b. Tryck "Uppdatera".</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+
+<sub>2c. Tryck på ta-bort-knappen bredvid en rad.</sub><br>
+<sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br>
+
+#### Acceptanstest 4 - Användare ska få in helt nya mail "real-time" som ärenden från registrerade mailadresser
 <sub>**Krav som testas**: Funktionellt krav #15</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns en tillagd kund i kundlistan.</sub><br>
 <sub>**Indata**: Ett nytt mail med titel: "Vi har lite problem" och meddelandet "Vi har stött på lite problem och behöver hjälp.".</sub><br>
@@ -38,7 +65,7 @@
 <sub>3. Skicka mailet.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 4 - Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser
+#### Acceptanstest 5 - Användare ska kunna se listade ärenden som inkommit via mail från registrerade mailadresser
 <sub>**Krav som testas**: Funktionellt krav #14</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett flertal sparade ärenden (repetera Acceptanstest 3 flera gånger med olika indata).</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -48,7 +75,7 @@
 <sub>1. Navigera till "Alla ärenden"-vyn i menyn.</sub><br>
 <sub>2. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 5 - Användare ska kunna få upp en vy med detaljerad information om ett ärende
+#### Acceptanstest 6 - Användare ska kunna få upp en vy med detaljerad information om ett ärende
 <sub>**Krav som testas**: Funktionellt krav #23</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -59,7 +86,7 @@
 <sub>2. Välj ett ärende och klicka på ärenderubriken för att tas vidare till ärendets enskilda vy.</sub><br>
 <sub>3. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 6 - Användare ska kunna tilldela en ansvarig till ett ärende
+#### Acceptanstest 7 - Användare ska kunna tilldela en ansvarig till ett ärende
 <sub>**Krav som testas**: Funktionellt krav #24</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett ärende som ej har blivit tilldelat.</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -72,7 +99,7 @@
 <sub>4. Välj "Sebastian Borgstedt".</sub><br>
 <sub>5. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 7 - Användare ska kunna ändra status på ärenden
+#### Acceptanstest 8 - Användare ska kunna ändra status på ärenden
 <sub>**Krav som testas**: Funktionellt krav #16</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -86,7 +113,7 @@
 <sub>5. Tryck "Nej" i den ruta som dyker upp.</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 8 - Användare ska kunna skicka statusuppdateringen till avsändaren
+#### Acceptanstest 9 - Användare ska kunna skicka statusuppdateringen till avsändaren
 <sub>**Krav som testas**: Funktionellt krav #20</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -100,7 +127,7 @@
 <sub>5. Tryck "Ja, skicka" i den ruta som dyker upp.</sub><br>
 <sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 9 - Användare ska kunna skicka meddelanden till ärendens avsändare via mail
+#### Acceptanstest 10 - Användare ska kunna skicka meddelanden till ärendens avsändare via mail
 <sub>**Krav som testas**: Funktionellt krav #19</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
 <sub>**Indata**:  
@@ -116,7 +143,7 @@ Mvh Futurum Digital"</sub><br>
 <sub>4. Skriv in indatan och tryck "Skicka".</sub><br>
 <sub>2. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 10 - Användare ska kunna se meddelande-historik av ärenden
+#### Acceptanstest 11 - Användare ska kunna se meddelande-historik av ärenden
 <sub>**Krav som testas**: Funktionellt krav #17</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende med meddelandehistorik.</sub><br>
 <sub>**Indata**: —</sub><br>
@@ -127,7 +154,7 @@ Mvh Futurum Digital"</sub><br>
 <sub>2. Välj samma ärende som användes i Acceptanstest 9 och klicka på ärenderubriken för att tas vidare till ärendets enskilda vy.</sub><br>
 <sub>3. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 11 - Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress
+#### Acceptanstest 12 - Mail från icke-registrerade avsändare ska vidarebefordras till annan mailadress
 <sub>**Krav som testas**: Funktionellt krav #21</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns en uppsatt mailadress i .env-filen under variabeln `IMAP_FORWARDING_ADDRESS`.</sub><br>
 <sub>**Indata**: Ett nytt mail med titel: "Testmail" och meddelande: "Det här mailet ska vidarebefordras."</sub><br>
@@ -139,7 +166,7 @@ Mvh Futurum Digital"</sub><br>
 <sub>3. Skicka mailet.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
 
-#### Acceptanstest 12 - Vid oväntade fel ska mail vidarebefordras till annan mailadress
+#### Acceptanstest 13 - Vid oväntade fel ska mail vidarebefordras till annan mailadress
 <sub>**Krav som testas**: Funktionellt krav #22</sub><br>
 <sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns en uppsatt mailadress i .env-filen under variabeln `IMAP_FORWARDING_ADDRESS`.</sub><br>
 <sub>**Indata**: Ett nytt mail från registrerad e-postadress. Titel: "Testmail 2", Meddelande: "Det här mailet vidarebefordras på grund av databasfel."</sub><br>
