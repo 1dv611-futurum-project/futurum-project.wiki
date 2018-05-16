@@ -5,6 +5,7 @@
 <sub>För att genomföra olika tester kommer vi att använda oss av följande verktyg:</sub>
 * <sub>**Postman**, för att testa mot olika api-routes på servern. Förutsättningen för att det här ska fungera är att man har [Postman](https://www.getpostman.com/) installerat lokalt och även har importerat den Postman Collection som följer med systemet.</sub>
 * <sub>**Mocha, Chai, Enzyme och Karma**, för att kunna testa specifika funktioner eller block av kod. För att kunna köra testerna behöver man gå in i en specifik Docker-container och där i köra `npm run test`.</sub>
+* <sub>**JMeter**, för att kunna utföra stresstest på systemet och simulera höga belastningar. För att kunna köra dessa tester måste man ha [JMeter](https://jmeter.apache.org/) installerat och konfigurerat lokalt på egen dator.</sub>
 
 ### Strategi
 <sub>Automatiska tester kommer att användas för att testa de funktionella kraven som beskrivs i kravspecifikationen. Dessa tester kan ses som enhetstester och kan testa både mindre, isolerade funktioner eller hela klasser. De automatiserade testerna bör köras varje gång server- eller klientapplikationen startas.</sub>
@@ -15,7 +16,7 @@
 
 <sub>Ett begränsat antal explorativa användartester kommer att genomföras av kund för att få feedback av de tilltänkta slutanvändarna av systemet. Dessa användartester kommer endast att genomföras vid varje delleverans till kund, och genomförs i den mängd som kunden önskar och hinner med. Resultat från användartester bör prioriteras då de kommer direkt från slutanvändaren. Användartesterna kan också komma att kombineras med genomförande av acceptanstester av kund.</sub>
 
-<sub>Till en viss mån genomförs även stresstester av systemet.</sub>
+<sub>Till en viss mån genomförs även stresstester av systemet. Dessa tester syftar att simulera hur applikationen och servern hanterar hög belastning, och kommer i första hand att stresstesta besök av applikationen samt att skicka data via Websocketen.</sub>
 
 <sub>Explorativ testning genomförs också i slutet av varje iteration av alla i gruppen för både klient och server. På så sätt kan eventuella buggar som inte täcks in av övriga tester fångas upp och uppmärksammas. </sub>
 
