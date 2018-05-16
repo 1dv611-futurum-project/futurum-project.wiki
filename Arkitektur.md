@@ -62,3 +62,6 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 <sub>[Klient](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/class_diagram_react.jpg)</sub>
 
 ### <sub>Interaktionsdiagram</sub>
+**<sub>Sekvensdiagram - ta emot nytt email-ärende från kund</sub>**
+![ReceiveEmail](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/Sequence_diagram_ReceiveEmail.jpg)
+<sub>_Senast ändrad i iteration 7._</sub>
