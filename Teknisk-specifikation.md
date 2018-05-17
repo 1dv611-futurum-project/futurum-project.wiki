@@ -15,6 +15,12 @@
 
 <sub>**[Gmail-API](https://developers.google.com/gmail/api/guides/)** - För att skicka mail från vår server å användarens vägnar kommunicerar vi direkt med Googles API. För att göra detta behöver Gmail-API:t aktiveras i vårt Google projekt som vi skapade ovan. Vi använder oss sedan av en NodeJS-modul som ett abstraktionslager över API:et. Dokumentation för denna modul finns [här](https://github.com/google/google-api-nodejs-client/). Mailen [base64](https://en.wikipedia.org/wiki/Base64)-enkodas och följer [RFC2822-standarden](https://tools.ietf.org/html/rfc2822#appendix-A.2). Det bästa sättet att lära sig mer om det här är att läsa Googles API-dokumentation, läsa modulens dokumentation, titta på RFC-standarden, och sedan prova sig fram.</sub>
 
+<sub>**[SocketIo](https://socket.io/docs/)** - För att kommunicera mellan server och klient använder vi SocketIo bibliotek för websocket protokoll. Serversidan av socket-middleware är strukturerat som en event-hanterare och har verktyg för att använda interna mailtjänster och databasfunktioner. Eventhanteraren skapar publika metoder för att flexibelt kunna användas i moduler från både databashanterings- och mailsystemet och därifrån direkt leverera data till klienten. Klientlyssnaren har tillgång till publika databasmetoder och mailskickare för effektivisera dataflödet i motsatt riktning.
+
+Klientsidan är strukturerad i ett "factory-pattern" som skapar meddelandekanaler för att ta emot olika typer av händelser från server och leverera olika typer av inmatningar från klienten. Kanalerna är matchade med reactkomponenterna som därmed slipper onödig filtrering av data.
+
+På båda sidor finns fördefinierade events av enum-typ som fungerar likt interna socket APIer. Till dessa har vi introducerat två kanaler för att hantera lyckade och misslyckade serverhändelser som uppdaterar klienten om exempelvis emailsvar skickats eller databasen uppdaterats framgångsrikt.</sub>
+
   ### Design
 <sub>**Databasdesign**</sub>
 
@@ -31,24 +37,3 @@
 <sub>För att få så refaktorerbar kod som möjligt har vi hållit oss till att modellera stora delar av koden genom att skapa klasser som ärver av lämpliga och mestadels egenkonstruerade [interfaces](https://www.typescriptlang.org/docs/handbook/interfaces.html).</sub>
 
 ***
-
-
-https://github.com/1dv611-futurum-project/futurum-project/blob/master/services/node/tslint.json
-
-
-
-
-### NOTES att skriva om
-
-
-Inflikning: Tänkte att man också kanske borde nämna websocket-systemet som vi har
-att vi har fördefinierade events
-typ likt interna APIer, fast sockets
-sockets kanske klassas som apier iofs
-
-mer om react
-
-
-
-
-Teknisk Spec: Bra dokument, troligen vill man läsa detta först (dvs ändra orningen i toc, och hänvisa till td i arkitekuren)
