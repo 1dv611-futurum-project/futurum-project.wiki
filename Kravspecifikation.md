@@ -54,6 +54,7 @@
 |<sub>#26</sub>|<sub>[Användare ska kunna hantera ansvariga som kan tilldelas ärenden*](https://github.com/1dv611-futurum-project/futurum-project/issues/230) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#27</sub>|<sub>[Inkomna mailsvar på trådar ska orsaka notis på klienten](https://github.com/1dv611-futurum-project/futurum-project/issues/209) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
 |<sub>#29</sub>|<sub>[Systemet ska skicka ut uppdateringar på data till alla uppkopplade klienter*](https://github.com/1dv611-futurum-project/futurum-project/issues/237) </sub>|<sub>nr.3-4</sub>|<sub>#14, #16, #18, #19, #24, #25, #26, #27</sub>|<sub>Hög</sub>|<sub>Implementerat</sub>|<sub>Ja</sub>|
+|<sub>#30</sub>|<sub>[Systemet ska presentera en anpassad vy för statuskod 404](https://github.com/1dv611-futurum-project/futurum-project/issues/236) </sub>|<sub>nr.3-4</sub>|<sub>--</sub>|<sub>Låg</sub>|<sub>Implementerat</sub>|<sub>Nej</sub>|
 
 #### Användarfall
 <sub>För en utförligare förklaring av de funktionella kraven, [läs mer i användarfallen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall).</sub><br>
