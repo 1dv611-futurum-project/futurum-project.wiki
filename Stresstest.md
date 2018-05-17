@@ -20,7 +20,7 @@
 
 ### Testfall 1 - Åtkomst till servern
 
-<sub>**Beskrivning**: Skapade 1000 klienter som besökte sidan. Testet utfördes med en relativt fylld database. Servern skickade ut 10603 bytes data genom socketen per klient.</sub>
+<sub>**Beskrivning**: Skapade 1000 klienter som besökte sidan. Testet utfördes med en relativt fylld database. Servern skickade ut 10603 bytes data genom socketen per klient.</sub>   
 <sub>**Resultat**: Stötte inte på några fel vid hög belastning på servern och Websocket-kommunikationen.</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC1%20%C3%85tkomst%20till%20servern/Aggregate%20Report.png)
