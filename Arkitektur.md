@@ -65,7 +65,9 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 **<sub>Sekvensdiagram - ta emot nytt email-ärende från kund</sub>**
 ![ReceiveEmail](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/Sequence_diagram_ReceiveEmail.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
+_<sub>Sekvensdiagrammet visar hur vi på servern tar emot nya ärenden som email, skapar egendefinierade ärenden av dessa som sparas i databasen och sedan skickas upp över TCP till klientapplikation.</sub>_
 
 **<sub>Sekvensdiagram - ta emot alla ärenden i klienten</sub>**
 ![ReceiveTickets](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/Sequence_diagram_receive_tickets.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
+_<sub>Sekvensdiagrammet visar hur vi på klienten tar emot alla ärenden som egendefinierade objekt och renderar upp dessa i komponenter. Diagrammet visar även renderingen av relevanta komponenter som sker i anslutning till ärende-eventet.</sub>_
