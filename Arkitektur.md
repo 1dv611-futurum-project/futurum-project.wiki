@@ -67,5 +67,5 @@ _<sub>Klassdiagrammen följer inte till fullo standard UML-notation. Därför li
 <sub>_Senast ändrad i iteration 7._</sub>
 
 **<sub>Sekvensdiagram - ta emot alla ärenden i klienten</sub>**
-![ReceiveTickets](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/Sequence_diagram_ReceiveTickets.jpg)
+![ReceiveTickets](https://raw.githubusercontent.com/1dv611-futurum-project/dokumentation/master/dokument/arkitektur/Sequence_diagram_receive_tickets.jpg)
 <sub>_Senast ändrad i iteration 7._</sub>
