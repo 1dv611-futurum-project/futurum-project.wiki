@@ -19,7 +19,7 @@
 <sub>[Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-6---Server)</sub>  
 <sub>[Iteration 7](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7---Server)</sub>  
 
-## Belastning/Stresstest 
-<sub>Tester för hög belastning och stresstest av systemet</sub>  
+## System
+<sub>Sammanställda rapporter för systemtester</sub>  
 
 <sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7---Server)</sub>
