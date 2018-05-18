@@ -8,7 +8,7 @@
 * <sub>Tillgång till projektets wiki på Github</sub>  
 
 ### Levererad funktionalitet
-<sub>Följande funktionalitet levereras till kund under slutleveransen:</sub>
+<sub>Följande funktionalitet kan kopplas till [Kravspecifikationen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) och levereras till kund under slutleveransen:</sub>
 
 * <sub>Autentisering mot Gmail via OAuth för användning av applikationen</sub>  
 * <sub>Listning av alla ärenden</sub>  
