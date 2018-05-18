@@ -121,6 +121,6 @@
 |<sub>T1</sub>|<sub>[Åtkomst till servern](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-1---%C3%85tkomst-till-servern)</sub>|<sub>0%</sub>|<sub>Ingen åtgärd krävs</sub>|
 |<sub>T2</sub>|<sub>[Fyll kundlistan](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-2---fyll-kundlistan)</sub>|<sub>1.08%</sub>|<sub>Ingen åtgärd krävs</sub>|
 |<sub>T3</sub>|<sub>[Fyll listan för ansvariga](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-3---fyll-listan-f%C3%B6r-ansvariga)</sub>|<sub>3.32%</sub>|<sub>Ingen åtgärd krävs</sub>|
-|<sub>T4</sub>|<sub>[Skicka meddelanden](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-4---skicka-meddelanden)</sub>|<sub>5.82%</sub>|<sub>Bör undersökas vidare - eventuellt problem med IMAP/Gmail?</sub>|
+|<sub>T4</sub>|<sub>[Skicka meddelanden](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-4---skicka-meddelanden)</sub>|<sub>5.82%</sub>|<sub>Ingen åtgärd krävs</sub>|
 |<sub>T5</sub>|<sub>[Uppdatera status](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-5---uppdatera-status)</sub>|<sub>2.05%</sub>|<sub>Ingen åtgärd krävs</sub>|
 |<sub>T6</sub>|<sub>[Tilldela ansvarig](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest#testfall-6---tilldela-ansvarig)</sub>|<sub>2.05%</sub>|<sub>Ingen åtgärd krävs</sub>|
