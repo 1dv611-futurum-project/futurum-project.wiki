@@ -14,13 +14,13 @@
 
 #### JMeter
 * <sub>Installera JMeter@3.1</sub>
-* <sub>Installera pluginen [WebsocketSampler](https://github.com/maciejzaleski/JMeter-WebSocketSampler)</sub>
+* <sub>Installera pluginet [WebsocketSampler](https://github.com/maciejzaleski/JMeter-WebSocketSampler)</sub>
 * <sub>Hämta .jmx-filen för stresstesterna ([STRESSTEST.jmx](https://github.com/1dv611-futurum-project/futurum-project/blob/master/test/STRESSTEST.jmx))</sub>
 * <sub>Hämta .csv-mockdatan för stresstesterna ([MOCKDATA](https://github.com/1dv611-futurum-project/futurum-project/tree/master/test))</sub>
 
 ### Testfall 1 - Åtkomst till servern
 
-<sub>**Beskrivning**: Skapade 1000 klienter som besökte sidan. Testet utfördes med en relativt fylld database. Servern skickade ut 10603 bytes data genom socketen per klient.</sub>   
+<sub>**Beskrivning**: Skapade 1000 klienter som besökte sidan. Testet utfördes med en relativt fylld databas. Servern skickade ut 10603 bytes data genom socketen per klient.</sub>   
 <sub>**Resultat**: Den höga belastning gav inget negativt utfall på systemet</sub>   
 <sub>**Analys**: Stötte inte på några problem alls. Möjligtvis att efter hälften av anropen så började systemet saktas ner väsentligt.</sub>   
 <sub>**Felprocent**: 0%</sub>
@@ -64,9 +64,9 @@
 
 ### Testfall 5 - Uppdatera status
 
-<sub>**Beskrivning**: JMeter-tråden loopades 1000 ggr och bytte status mellan Påbörjad, Genomförd och stängd på ett befintligt ärende.</sub>   
+<sub>**Beskrivning**: JMeter-tråden loopades 1000 ggr och bytte status mellan Påbörjad, Genomförd och Stängd på ett befintligt ärende.</sub>   
 <sub>**Resultat**: 998 av 1000 statusbyten genomfördes.</sub>   
-<sub>**Analys**: Stötte inte på några större problem med att byta mellan de olika statusarna. De flesta felen hade med att avsluta Websocket-kanalen.</sub>   
+<sub>**Analys**: Stötte inte på några större problem med att byta mellan de olika statusarna. De flesta felen hade att göra med att avsluta Websocket-kanalen.</sub>   
 <sub>**Felprocent**: 2,05%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC5%20Uppdatera%20status/Aggregate%20Report.png)
@@ -77,7 +77,7 @@
 
 <sub>**Beskrivning**: JMeter-tråden loopades 1000 ggr och tilldelade olika ansvariga till ett befintligt ärende.</sub>   
 <sub>**Resultat**: 999 av 1000 tilldelningar av ansvariga genomfördes.</sub>   
-<sub>**Analys**: Stötte inte på några större problem med att tilldela en ansvarig till ett ärende. De flesta felen hade med att prenumerera och avsluta Websocket-kanalen.</sub>   
+<sub>**Analys**: Stötte inte på några större problem med att tilldela en ansvarig till ett ärende. De flesta felen hade att göra med att prenumerera och avsluta Websocket-kanalen.</sub>   
 <sub>**Felprocent**: 2,05%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC6%20Tilldela%20ansvarig/Aggregate%20Report.png)
