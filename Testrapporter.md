@@ -22,4 +22,4 @@
 ## System
 <sub>Sammanställda rapporter för systemtester</sub>  
 
-<sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7---Server)</sub>
+<sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>
