@@ -15,7 +15,7 @@
 <sub>**Sammanfattning**:</sub>  
 <sub>På klienten har manuella tester från systemtester tillsammans med enhetstester kontinuerligt genomförts. De manuella testerna har testat funktionalitet, medan enhetstesterna har säkerställt strukturen på applikationen när det kommer till komponenterna och att dessa agerar på det sätt de ska. På så sätt har vi fått bekräftat att klientapplikationen behåller sin struktur, att komponenterna byggs på liknande sätt och att även funktionaliteten är den som efterfrågas.</sub>
 
-<sub>För fullständig resultatsrapportering på klienten, se den [senaste testrapporten](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7-Klient).</sub>
+<sub>För fullständig resultatsrapportering på klienten, se den [senaste testrapporten](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-8-Klient).</sub>
 
 ## Server
 <sub>**Senast genomförda tester:** Under iteration 8</sub>  
