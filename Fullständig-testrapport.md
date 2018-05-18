@@ -9,10 +9,22 @@
 <sub>Nedan sammanfattas varje testform eller testområde som genomförts under projektets gång och status för dessa.</sub>
 
 ## Klient
+<sub>**Senast genomförda tester:** Under iteration 8</sub>  
+<sub>**Senast testad version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
 
+<sub>**Sammanfattning**:</sub>  
+<sub>På klienten har manuella tester från systemtester tillsammans med enhetstester kontinuerligt genomförts. De manuella testerna har testat funktionalitet, medan enhetstesterna har säkerställt strukturen på applikationen när det kommer till komponenterna och att dessa agerar på det sätt de ska. På så sätt har vi fått bekräftat att klientapplikationen behåller sin struktur, att komponenterna byggs på liknande sätt och att även funktionaliteten är den som efterfrågas.</sub>
+
+<sub>För fullständig resultatsrapportering på klienten, se den [senaste testrapporten](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7-Klient).</sub>
 
 ## Server
+<sub>**Senast genomförda tester:** Under iteration 8</sub>  
+<sub>**Senast testad version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
 
+<sub>**Sammanfattning**:</sub>  
+<sub>På servern har manuella tester från systemtester tillsammans med enhetstester kontinuerligt genomförts.</sub>
+
+<sub>För fullständig resultatsrapportering på servern, se den [senaste testrapporten](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-8---Server).</sub>
 
 ## Systemtester
 
