@@ -3,7 +3,7 @@
 <sub>**Version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
 <sub>**Testmiljö:**  Kubuntu 17.10, Chrome 65 x64</sub>
 
-<sub>**Fullständig sammanfattning**:</sub>  
+<sub>**Övergripande sammanfattning**:</sub>  
 <sub>Ett antal olika tester har under projektets gång genomförts för att säkerställa den funktionalitet som levereras och kvalitén på systemet. Efter åtta iterationer har vi landat med ett otroligt vältestat system, både genom manuella tester, enhetstester och stresstester, och vi känner alla att vi har stort förtroende för den applikation som vi slutlevererar. Tack vare flitig explorativ testning inom utvecklingsgruppen så har vi kontinuerligt upptäckt ett antal buggar i god tid som har hanterats strax därefter och på så sätt gjort applikationen ännu stabilare. Syftet har hela tiden varit att identifiera brister hos klienten eller servern för att kunna stärka dessa och få en bättre slutprodukt. Genom acceptanstester som har genomförts av kund har vi också fått bekräftat att det vi levererar kommer vara vad som förväntas av kund.</sub>
 
 <sub>Nedan sammanfattas varje testform eller testområde som genomförts under projektets gång och status för dessa.</sub>
