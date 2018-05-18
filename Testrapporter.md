@@ -18,7 +18,7 @@
 <sub>[Iteration 5](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-5---Server)</sub>   
 <sub>[Iteration 6](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-6---Server)</sub>  
 <sub>[Iteration 7](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7---Server)</sub>  
-<sub>[Iteration 8](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-8---Server)</sub>  
+<sub>[Iteration 8](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-8---Server)</sub>  
 
 ## System
 <sub>Sammanställda rapporter för systemtester</sub>  
