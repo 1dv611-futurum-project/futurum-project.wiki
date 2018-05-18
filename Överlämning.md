@@ -1,6 +1,7 @@
 ### Info
 <sub>**Datum för överlämning:** 30 maj -18 kl. 15.00</sub>  
 <sub>**Mötesplats:** Google Hangouts</sub>  
+<sub>**Version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
 <br>
 <sub>**Leveransen inkluderar:**</sub>  
 * <sub>Tillgång till projektets repositorie med kodbasen på Github</sub>  
