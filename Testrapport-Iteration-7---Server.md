@@ -86,6 +86,6 @@
 ### Analys
 <sub>På serversidan har enbart regressionstester körts under den här iterationen. Veckans stora testinsats är kundens testning av systemet - i detta skede har de körts explorativt, till nästa veckas kundleverans kommer vi sedan ha specifika testfall. Systemet är stabilt och känns väldigt vältestat, men den sista insatsen görs nästa vecka när testerna formaliseras. Inga kända buggar går in i nästa vecka.</sub>
 
-<sub>mongoose-models-test-suite.ts testar en äldre version av databasmodeller och fungerar inte i denna iteration. Vi planerar att refaktorera test-suiten till slutleverens.</sub>
+<sub>mongoose-models-test-suite.ts går igenom förutom test 2: 'should be invalid if email is empty'. Trots att modellen kräver email av typ Array kastas inga undantag. Anledningen är oklar, likaså inverkan på applikationens prestanda.</sub>
 
 <sub>Ett försök att få täckning av alla publika metoder i tools/*Interactor gjordes utan framgång. Beroenden till övergripande system och utomliggande system gör tools-subsystemet mer svårtestat än väntat.</sub>
