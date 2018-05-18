@@ -69,6 +69,7 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [Projektplan](https://github.com/1dv611-futurum-project/futurum-project/wiki/Projektplan)<br>
 [Milstenar](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar)<br>
 [Leveransschema](https://github.com/1dv611-futurum-project/futurum-project/wiki/Leveransschema)<br>
+[Överlämning](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)<br>
 [Risklista](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)<br>
 [Backlog](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)<br>
 [Kravspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)<br>
@@ -80,7 +81,6 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 [UI-mockup](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)<br>
 [Testspecifikation](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testspecifikation)<br>
 [Testrapporter](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapporter)<br>
-[Överlämning](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)<br>
 [Arbetsprocessen](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)<br>
 [Startinstruktioner](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner) (för utveckling - att köra igång applikationen lokalt)<br>
 [Startinstruktioner](https://github.com/1dv611-futurum-project/futurum-project) (för demo - att köra igång containers remotely - kräver lösenord till `dev@futurumdigital.se`)<br>
