@@ -23,4 +23,5 @@
 ## System
 <sub>Sammanställda rapporter för systemtester</sub>  
 
-<sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>
+<sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>  
+<sub>[Fullständig testrapport](https://github.com/1dv611-futurum-project/futurum-project/wiki/Fullst%C3%A4ndig-testrapport)</sub>
