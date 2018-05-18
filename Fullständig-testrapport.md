@@ -22,7 +22,7 @@
 <sub>**Senast testad version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
 
 <sub>**Sammanfattning**:</sub>  
-<sub>På servern har manuella tester från systemtester tillsammans med enhetstester kontinuerligt genomförts.</sub>
+<sub>På servern har manuella tester från systemtester tillsammans med enhetstester kontinuerligt genomförts. De manuella testerna har varit ovärdeliga eftersom servern interagerar med tredje part - det är därför nödvändigt att utföra manuella tester för att skicka mail och kontrollera om mail skickats och tagits emot på korrekta sätt till externa email-addresser. De manuella testerna har därför använts både skriptat och explorativt i utvecklingssyfte, och har nu när all funktionalitet tagit form kunnat fastställas i form av skriptade tester. Under utveckligen har manuella tester använts kreativt för att testa ännu ej färdigställd funktionalitet. De automatiska enhetstesterna säkerställer främst att metod-signarurer och klasser förblir konsekventa genom utvecklingen, vilket är en nödvändighet vid samarbete.</sub>
 
 <sub>För fullständig resultatsrapportering på servern, se den [senaste testrapporten](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-8---Server).</sub>
 
