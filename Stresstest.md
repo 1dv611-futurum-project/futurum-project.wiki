@@ -55,7 +55,7 @@
 
 <sub>**Beskrivning**: Skapade genom Websockets 1000 mailsvar till ett befintligt ärende.</sub>   
 <sub>**Resultat**: Stötte inte på några större problem med Websockets. Servern slutade skicka mailsvar efter 234 mail. 234 av 1000 mail lyckades skickas.</sub>   
-<sub>**Analys**: Gmail:s API har en Usage Limit på250/mail i sekunden per användare, vilket är den troliga förklaringen till felprocenten. Denna Usage Limit kan ökas mot en kostnad om så önskas av kunden.</sub>   
+<sub>**Analys**: Gmail:s API har en Usage Limit på 250/mail i sekunden per användare, vilket är den troliga förklaringen till felprocenten. Denna Usage Limit kan ökas mot en kostnad om så önskas av kunden.</sub>   
 <sub>**Felprocent**: 5,82%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC4%20Skicka%20meddelanden/Aggregate%20Report.png)
