@@ -57,6 +57,7 @@
 
 <sub>**Inlämningar**</sub><br>
 <sub>[**Inception**](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inl%C3%A4mningar/inception)</sub><br>
+<sub>[**Elaboration**](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inl%C3%A4mningar/elaboration)</sub><br>
 
 <sub>**Verktyg**</sub><br>
 <sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>
