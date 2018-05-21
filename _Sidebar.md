@@ -44,7 +44,7 @@
 <sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
 <sub>[**Kravspecification**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub><br>
 <sub>[**Användarfall**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
-<sub>[**Design-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
+<sub>[**UI-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
 <br>
 <sub>[**Arkitekturella mockups**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitekturella-mockups)</sub>
 <br>
