@@ -22,7 +22,7 @@
 |<sub>7</sub>|<sub>17</sub>|<sub>12</sub>|<sub>12</sub>|<sub>20</sub>|<sub>61</sub>|
 |<sub>8</sub>|<sub>17</sub>|<sub>19</sub>|<sub>21</sub>|<sub>5</sub>|<sub>62</sub>|
 |<sub>9+10</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|<sub>-</sub>|
-|<sub>Total tid</sub>|<sub>157</sub>|<sub>154.5</sub>|<sub>163.5</sub>|<sub>183</sub>|<sub658</sub>|
+|<sub>Total tid</sub>|<sub>157</sub>|<sub>154.5</sub>|<sub>163.5</sub>|<sub>183</sub>|<sub>658</sub>|
 
 ### Faktiskt arbetad tid under iteration 9 + 10 
 <sub>[Toggl-rapport Iteration 9+10](reports/toggl_iteration_9_10.pdf)</sub>
