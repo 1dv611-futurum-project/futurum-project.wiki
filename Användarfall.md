@@ -37,10 +37,50 @@
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
 * <sub> #18</sub>
 
-# UC3 Ändra status på ärende
+# UC3 Lägga till ny ansvarig
+## Förutsättningar
+<sub>Användaren är autentiserad ex. UC1</sub>
+
+## Huvudscenario
+ <sub>1. Börjar när en användare vill lägga till en ansvarig</sub><br>
+ <sub>2. Systemet frågar om mailadress och namn till ansvarige</sub><br>
+ <sub>3. Användare förser mailadress och namn</sub><br>
+ <sub>4. Systemet registrerar den ansvarige och visar ett meddelande om att den ansvarige sparats</sub>
+
+## Alternativa scenarion
+<sub>4a. Systemet kunde inte registrera den ansvarige (adress finns redan, fel format på mailadress, fel format på namn)</sub><br>
+* <sub>I. Systemet visar ett felmeddelande</sub><br>
+
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #26</sub>
+
+# UC4 Användare tar emot ett ärende
+## Förutsättningar
+<sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
+<sub>Avsändaren är en registrerad avsändare ex. UC2</sub>
+
+## Huvudscenario
+ <sub>1. Börjar när systemet får in ett nytt mail från en registrerad mailadress</sub><br>
+ <sub>2. Systemet skapar och presenterar ett ärende</sub><br>
+ <sub>3. Systemet skapar en notis om att ett nytt meddelande inkommit</sub><br>
+
+## Alternativa scenarion
+<sub>1a. Börjar när systemet får in ett svar på ett mail till ett redan befintligt ärende</sub><br>
+* <sub>I. Systemet skapar en notis om att ett nytt meddelande inkommit</sub>
+
+<sub>2a. Systemet kan inte skapa och presentera ärendet</sub><br>
+* <sub>I. Systemet visar ett felmeddelande</sub>
+
+## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
+* <sub> #14</sub>
+* <sub> #15</sub>
+* <sub> #27</sub>
+
+# UC5 Ändra status på ärende
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC1</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2, UC4</sub>
 
 ## Huvudscenario
  <sub>1. Börjar när en användare vill ändra status på ett ärende</sub><br>
@@ -66,10 +106,11 @@
 * <sub> #20</sub>
 * <sub> #23</sub>
 
-# UC4 Tilldela ett ärende
+# UC6 Tilldela ett ärende
 ## Förutsättningar
 <sub>Användaren är autentiserad ex. UC1</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2, UC4</sub><br>
+<sub>Systemet har registrerade ansvariga ex. UC3</sub><br>
 <sub>Ärendet presenteras i den detaljerade vyn</sub>
 
 ## Huvudscenario
@@ -85,7 +126,7 @@
 # UC5 Skicka meddelande till avsändare av ärende
 ## Förutsättningar
 <sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
-<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2</sub><br>
+<sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2, UC4</sub><br>
 <sub>Ärendet presenteras i den detaljerade vyn</sub>
 
 ## Huvudscenario
@@ -102,25 +143,3 @@
 * <sub> #17</sub>
 * <sub> #19</sub>
 * <sub> #23</sub>
-
-# UC6 Användare tar emot ett ärende
-## Förutsättningar
-<sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
-
-## Huvudscenario
- <sub>1. Börjar när systemet får in ett nytt mail från en registrerad mailadress</sub><br>
- <sub>2. Systemet skapar och presenterar ett ärende</sub><br>
- <sub>3. Systemet skapar en notis om att ett nytt meddelande inkommit</sub><br>
-
-## Alternativa scenarion
-<sub>1a. Börjar när systemet får in ett svar på ett mail till ett redan befintligt ärende</sub><br>
-* <sub>I. Systemet skapar en notis om att ett nytt meddelande inkommit</sub>
-
-<sub>2a. Systemet kan inte skapa och presentera ärendet</sub><br>
-* <sub>I. Systemet visar ett felmeddelande</sub>
-
-## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
-* <sub> #8</sub>
-* <sub> #14</sub>
-* <sub> #15</sub>
-* <sub> #27</sub>
