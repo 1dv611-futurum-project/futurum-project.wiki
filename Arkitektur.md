@@ -16,7 +16,7 @@
 
 <sub>För att minimera utvecklingsrisker i gruppen har vi valt att isolera server och klient ifrån varandra i separata docker-containrar, där klienten har fullt ansvar för det grafiska gränssnittet medan servern sköter autentisering, hantering av inkomna mail och datapersistens. Kommunikationen mellan dessa två undersystemen sker genom en Websocket vilket gör det möjligt att i realtid kunna leverera inkomna mail till klienten för snabb administration. </sub>
 
-_<sub>Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar de system som utvecklas av Futurum Digital. Även val av till projektet har anpassats efter kundens föredragna [tekniker](https://futurum.digital/juniorutvecklare-hos-futurum-digital). Klientsidans utseende har inspirerats av Futurums egna färgsättning och följer även [Material Designs](https://material.io/design/color/the-color-system.html#color-usage-palettes) standard. </sub>_
+_<sub>Val av arkitektur och designmönster grundar sig först och främst i kundens önskan att få ett system som liknar de system som utvecklas av Futurum Digital. Även val av till projektet har anpassats efter kundens föredragna [tekniker](https://futurum.digital/juniorutvecklare-hos-futurum-digital). Klientsidans utseende har inspirerats av Futurums egna färgsättning och följer även [Material UI's](https://material.io/design/color/the-color-system.html#color-usage-palettes) standard. </sub>_
 
 <sub>Samarbetet med kunden har under utvecklingsprocessen förenklats och stärkts av dessa principer. Det har gett kunden möjlighet till kontinuerligt inflytande genom iterationer och förenklar även framtida vidareutveckling och integration av systemet.</sub>
 
