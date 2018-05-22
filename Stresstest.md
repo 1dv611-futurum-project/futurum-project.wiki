@@ -66,7 +66,7 @@
 
 <sub>**Beskrivning**: JMeter-tråden loopades 1000 ggr och bytte status mellan Påbörjad, Genomförd och Stängd på ett befintligt ärende.</sub>   
 <sub>**Resultat**: 998 av 1000 statusbyten genomfördes.</sub>   
-<sub>**Analys**: Stötte inte på några större problem med att byta mellan de olika statusarna. De flesta felen hade dock med att byta ansvarig att göra. Eftersom felprocenten var såpass låg kommer inte ytterligare undersökningar göras.</sub>   
+<sub>**Analys**: Stötte inte på några större problem med att byta mellan de olika statusarna. De flesta felen hade med att stänga Websocket-kanalen att göra. Eftersom felprocenten var såpass låg kommer inte ytterligare undersökningar göras.</sub>   
 <sub>**Felprocent**: 2,05%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC5%20Uppdatera%20status/Aggregate%20Report.png)
@@ -77,7 +77,7 @@
 
 <sub>**Beskrivning**: JMeter-tråden loopades 1000 ggr och tilldelade olika ansvariga till ett befintligt ärende.</sub>   
 <sub>**Resultat**: 999 av 1000 tilldelningar av ansvariga genomfördes.</sub>   
-<sub>**Analys**: Stötte inte på några större problem med att tilldela en ansvarig till ett ärende. De flesta felen hade att göra med att prenumerera och avsluta Websocket-kanalen.</sub>   
+<sub>**Analys**: Stötte inte på några större problem med att tilldela en ansvarig till ett ärende. De flesta felen hade att göra med att ändra ansvariga att göra. Eftersom felprocenten var såpass låg kommer inte ytterligare undersökningar göras.</sub>   
 <sub>**Felprocent**: 2,05%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC6%20Tilldela%20ansvarig/Aggregate%20Report.png)
