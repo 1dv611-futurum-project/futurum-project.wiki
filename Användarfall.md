@@ -18,6 +18,7 @@
 * <sub>III. Steg 2 i huvudscenario</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #25</sub>
 
 # UC2 Lägga till ny registrerad användare
@@ -35,6 +36,7 @@
 * <sub>I. Systemet visar ett felmeddelande</sub><br>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #18</sub>
 
 # UC3 Lägga till ny ansvarig
@@ -52,6 +54,7 @@
 * <sub>I. Systemet visar ett felmeddelande</sub><br>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #26</sub>
 
 # UC4 Användare tar emot ett ärende
@@ -99,8 +102,10 @@
 <sub>6a. Meddelandet kunde inte skickas</sub><br>
 * <sub>I. Systemet stänger popup-rutan och visar ett felmeddelande</sub><br>
 * <sub>II. Systemet uppdaterar inte status på ärendet</sub>
+* <sub>III. Systemet visar ett felmeddelande</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #14</sub>
 * <sub> #16</sub>
 * <sub> #20</sub>
@@ -119,7 +124,12 @@
  <sub>3. Användaren tilldelar ärendet till en ansvarig</sub><br>
  <sub>4. Systemet uppdaterar vem som är tilldelad ärendet</sub>
 
+## Alternativa scenarion
+<sub>4a. Systemet kunde inte uppdatera tilldelad till ärendet</sub><br>
+* <sub>I. Systemet skickar ett felmeddelande</sub><br>
+
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #23</sub>
 * <sub> #24</sub>
 
@@ -140,6 +150,7 @@
 * <sub>I. Systemet visar ett felmeddelande</sub>
 
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
+* <sub> #8</sub>
 * <sub> #17</sub>
 * <sub> #19</sub>
 * <sub> #23</sub>
