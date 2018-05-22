@@ -43,8 +43,8 @@
 ### Testfall 3 - Fyll listan för ansvariga
 
 <sub>**Beskrivning**: Skapade genom Websockets 1000 ansvariga med användning av mockdatan för ansvariga.</sub>   
-<sub>**Resultat**: Stötte inte på några större problem med att lägga till ansvariga. 995 av 1000 kunder lades till.</sub>   
-<sub>**Analys**: Kunde inte hitta några tydliga anledningar till varför felprocenten skiljde sig med 2 procentenheter från TC2. Eftersom felprocenten ändå är såpass låg kommer ingen ytterligare undersökning göras.</sub>   
+<sub>**Resultat**: 995 av 1000 kunder lades till.</sub>   
+<sub>**Analys**: Stötte inte på några större problem med att lägga till ansvariga. Kunde inte hitta några tydliga anledningar till varför felprocenten skiljde sig med 2 procentenheter från TC2. Eftersom felprocenten ändå är såpass låg kommer ingen ytterligare undersökning göras.</sub>   
 <sub>**Felprocent**: 3,32%</sub>
 
 ![Alt text](https://raw.githubusercontent.com/1dv611-futurum-project/futurum-project/master/test/resultat_17_5_2018/TC3%20Fyll%20listan%20f%C3%B6r%20ansvariga/Aggregate%20Report.png)
