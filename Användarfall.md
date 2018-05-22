@@ -123,7 +123,7 @@
 * <sub> #23</sub>
 * <sub> #24</sub>
 
-# UC5 Skicka meddelande till avsändare av ärende
+# UC7 Skicka meddelande till avsändare av ärende
 ## Förutsättningar
 <sub>Applikationen är tillåten åtkomst och användaren är autentiserad ex. UC1</sub><br>
 <sub>Ärendet finns tillgängligt och har en registrerad avsändare ex. UC2, UC4</sub><br>
