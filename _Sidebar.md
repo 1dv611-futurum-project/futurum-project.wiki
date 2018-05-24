@@ -51,10 +51,10 @@
 <sub>[**Demonstrationsvideo**](https://www.youtube.com/watch?v=oF7W4ur2d_U&feature=youtu.be)</sub>
 <br>
 
-<sub>**Snapshots**</sub><br>
-<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception-Snapshot)</sub><br>
-<sub>[**Elaboration**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Elaboration-Snapshot)</sub><br>
-
 <sub>**Verktyg**</sub><br>
 <sub>[**Arbetsprocessen**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)</sub><br>
 <sub>[**Startinstruktioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner)</sub>
+
+<sub>**Snapshots**</sub><br>
+<sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception-Snapshot)</sub><br>
+<sub>[**Elaboration**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Elaboration-Snapshot)</sub><br>
