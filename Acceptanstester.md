@@ -179,3 +179,25 @@ Mvh Futurum Digital"</sub><br>
 <sub>2. Stäng ner databasen genom att köra `docker-compose stop futurum-db` i din terminal.</sub><br>
 <sub>3. Skicka ett mail från en mailadress som ligger registrerad i kundlistan med indatan.</sub><br>
 <sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
+
+#### Acceptanstest 14 - Inkomna mailsvar på trådar ska orsaka notis på klienten
+<sub>**Krav som testas**: Funktionellt krav #27</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
+<sub>**Indata**: Meddelande: "Ett svar på meddelandet."</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: En rund cirkel med en mailikon dyker upp i det övre högra hörnet på ärendet i kortvyn för att indikera att ett nytt, oläst mailsvar från kund finns i ärendet.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till "Alla ärenden" i menyn.</sub><br>
+<sub>2. Välj ett ärende, och logga in på den mailadress som ärendet är inskickat av (den mailadress som kunden är registrerad på i kundlistan).</sub><br>
+<sub>3. Gå in på mailet för ärendet i inkorgen och svara på ärendet med indatan. Skicka mailsvaret.</sub><br>
+<sub>4. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
+
+#### Acceptanstest 15 - Systemet ska presentera en anpassad vy för statuskod 404
+<sub>**Krav som testas**: Funktionellt krav #29</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad.</sub><br>
+<sub>**Indata**: —</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: En sida med texten "404 Not Found" visas.</sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Navigera till `localhost:8080/test`.</sub><br>
+<sub>2. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
