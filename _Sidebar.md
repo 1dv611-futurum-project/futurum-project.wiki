@@ -48,28 +48,13 @@
 <br>
 <sub>[**Arkitekturella mockups**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitekturella-mockups)</sub>
 <br>
-<sub>[**Noteringar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Noteringar)</sub>
-<br>
-<sub>[**Video**](https://www.youtube.com/watch?v=oF7W4ur2d_U&feature=youtu.be)</sub>
+<sub>[**Demonstrationsvideo**](https://www.youtube.com/watch?v=oF7W4ur2d_U&feature=youtu.be)</sub>
 <br>
 
 <sub>**Snapshots**</sub><br>
 <sub>[**Inception**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Inception-Snapshot)</sub><br>
 <sub>[**Elaboration**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Elaboration-Snapshot)</sub><br>
 
-<sub>**Inlämningar**</sub><br>
-<sub>[**Inception**](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inl%C3%A4mningar/inception)</sub><br>
-<sub>[**Elaboration**](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inl%C3%A4mningar/elaboration)</sub><br>
-
 <sub>**Verktyg**</sub><br>
-<sub>[**Mallar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Mallar)</sub><br>
 <sub>[**Arbetsprocessen**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arbetsprocessen)</sub><br>
-<sub>[**Startinstruktioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner)</sub><br>
-<sub>[**Länksamling**](https://github.com/1dv611-futurum-project/futurum-project/wiki/L%C3%A4nksamling)</sub>
-
-<sub>**Mötesanteckningar**</sub><br>
-<sub>[**Kundkontakt**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundkontakt)</sub><br>
-<sub>[**#1**](https://github.com/1dv611-futurum-project/futurum-project/wiki/M%C3%B6tesanteckningar-v.0)</sub><br>
-<sub>[**Kundmöte 22/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundmote-22-mars)</sub><br>
-<sub>[**Kundmöte 28/3**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kundm%C3%B6te-28-mars)</sub>
-<br>
+<sub>[**Startinstruktioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Startinstruktioner)</sub>
