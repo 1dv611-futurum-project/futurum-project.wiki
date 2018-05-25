@@ -36,3 +36,14 @@ Förutom funktionaliteten från föregående leverans: Ansvariga kan läggas til
 
 <sub>**Feedback från kund**:  
 Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compose på sin egen dator och kunde därefter gå igenom de Acceptanstester som hade skickats med inför leveransen. Acceptanstesten speglade de funktionella kraven och gick alla igenom på kunds dator. Kund är fortsatt nöjd med applikationen och hade ingenting ytterligare att anmärka på.</sub>
+
+## Milsten 6: Slutleverans av systemet
+<sub>**Datum för leverans**: 30 maj 2018</sub>  
+<sub>**Leveranssätt**: - </sub>
+
+<sub>**Levererad funktionalitet**:  
+Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Githubrepositorie i vilket projektet utveckats.</sub>
+
+<sub>**Feedback från kund**:  
+- </sub>
+
