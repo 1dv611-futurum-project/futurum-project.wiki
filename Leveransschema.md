@@ -45,5 +45,5 @@ Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compo
 Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Githubrepositorie i vilket projektet utveckats.</sub>
 
 <sub>**Feedback från kund**:  
-- </sub>
+</sub>
 
