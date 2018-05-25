@@ -27,5 +27,5 @@
 <sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>  
 
 ## Övrigt
-<sub>Sammanställda rapporter för alla automatiserade och manuella tester</sub>  
+<sub>Sammanställd rapport för alla testrapporter</sub>  
 <sub>[Fullständig testrapport](https://github.com/1dv611-futurum-project/futurum-project/wiki/Fullst%C3%A4ndig-testrapport)</sub>
