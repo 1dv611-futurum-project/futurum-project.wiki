@@ -201,3 +201,17 @@ Mvh Futurum Digital"</sub><br>
 <sub>**Genomförande**:</sub><br>
 <sub>1. Navigera till `localhost:8080/test`.</sub><br>
 <sub>2. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
+
+#### Acceptanstest 16 - Systemet ska skicka ut uppdateringar på data till alla uppkopplade klienter
+<sub>**Krav som testas**: Funktionellt krav #29</sub><br>
+<sub>**Förkrav**: Applikationen är startad och användaren är autentierad. Det finns ett sparat ärende.</sub><br>
+<sub>**Indata**: Meddelande: "Ett svar på meddelandet."</sub><br>
+<sub>**Utdata**: —</sub><br>
+<sub>**Kontroll av efterkrav**: I alla öppna flikar dyker meddelandet upp som ett nytt svar på tråden nedanför ärendeinformationen. </sub><br>
+<sub>**Genomförande**:</sub><br>
+<sub>1. Öppna applikationen i ytterligare en flik i webbläsaren med där applikationen körs.</sub><br>
+<sub>2. Navigera till "Alla ärenden" i menyn.</sub><br>
+<sub>3. Välj ett ärende och klicka på ärenderubriken för att tas vidare till ärendets enskilda vy.</sub><br>
+<sub>4. Tryck på den runda knappen bredvid texten "Skriv ett svar" för att öppna upp en textruta.</sub><br>
+<sub>5. Skriv in indatan och tryck "Skicka".</sub><br>
+<sub>6. Kontrollera förväntat resultat enligt ovan.</sub><br><br>
