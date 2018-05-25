@@ -24,17 +24,20 @@ Det här är wiki-hemsidan för mjukvaruprojektet för Futurum Digital. Här åt
 ### Inception
 
 [Inlämning](https://github.com/1dv611-futurum-project/dokumentation/blob/master/README.md)<br>
-[Snapshot](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inception-snapshot)
+[Snapshot](https://github.com/1dv611-futurum-project/dokumentation/tree/master/inception-snapshot)<br>
+[System-release](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.2)
 
 ----------------------------
 
 ### Elaboration
 
 [Inlämning](https://github.com/1dv611-futurum-project/dokumentation/blob/master/README.md)<br>
-[Snapshot](https://github.com/1dv611-futurum-project/dokumentation/tree/master/elaboration-snapshot)
+[Snapshot](https://github.com/1dv611-futurum-project/dokumentation/tree/master/elaboration-snapshot)<br>
+[System-release](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.6)
 
 ----------------------------
 
 ### Construction
 
-Se den slutgiltiga dokumentationen här i wikin, organiserad i wikins sidomeny.
+Se den slutgiltiga dokumentationen här i wikin, organiserad i wikins sidomeny.<br>
+[Slutrelease](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/1.0)
