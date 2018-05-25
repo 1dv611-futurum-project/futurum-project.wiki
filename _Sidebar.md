@@ -5,12 +5,11 @@
 <sub>[**Projektplan**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Projektplan)</sub><br>
 <sub>[**Milstenar**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Milstenar)</sub><br>
 <sub>[**Leveransschema**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Leveransschema)</sub><br>
-<sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
 <sub>[**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)</sub><br>
+<sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
+<sub>[**Överlämning**](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)</sub><br>
 <sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutrapport)</sub><br>
 <sub>[**Reflektioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Reflektioner)</sub><br>
-<sub>[**Slutpresentation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutpresentation)</sub><br>
-<sub>[**Överlämning**](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)</sub><br>
 
 
 <sub>**Sprint Backlogs**</sub><br>
@@ -40,15 +39,17 @@
 <sub>[**Acceptanstester**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Acceptanstester)</sub>
 
 <sub>**Applikation**</sub><br>
-<sub>[**Teknisk Specifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Teknisk-specifikation)</sub><br>
-<sub>[**Arkitektur**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
+<sub>[**Teknisk specifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Teknisk-specifikation)</sub><br>
+<sub>[**Arkitekturell specifikation**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitektur)</sub><br>
 <sub>[**Kravspecification**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation)</sub><br>
 <sub>[**Användarfall**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Anv%C3%A4ndarfall)</sub><br>
+<sub>[**Demonstrationsvideo**](https://www.youtube.com/watch?v=oF7W4ur2d_U&feature=youtu.be)</sub>
+<br>
+
+<sub>**Mockups**</sub><br>
 <sub>[**UI-mockup**](https://wireframepro.mockflow.com/view/futurum#/page/d6388e2e236241279707e40d4a0ff00e)</sub>
 <br>
 <sub>[**Arkitekturella mockups**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Arkitekturella-mockups)</sub>
-<br>
-<sub>[**Demonstrationsvideo**](https://www.youtube.com/watch?v=oF7W4ur2d_U&feature=youtu.be)</sub>
 <br>
 
 <sub>**Verktyg**</sub><br>
