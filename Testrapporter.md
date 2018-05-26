@@ -24,8 +24,10 @@
 ## System
 <sub>Sammanställda rapporter för systemtester</sub>  
 
+<sub>[Acceptanstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Acceptanstest-Rapport)</sub>  
 <sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>  
 
 ## Övrigt
-<sub>Sammanställd rapport för alla testrapporter</sub>  
+<sub>Sammanställd rapport för alla testrapporter</sub><br>
+
 <sub>[Fullständig testrapport](https://github.com/1dv611-futurum-project/futurum-project/wiki/Fullst%C3%A4ndig-testrapport)</sub>
