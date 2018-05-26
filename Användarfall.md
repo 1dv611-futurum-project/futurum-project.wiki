@@ -38,6 +38,7 @@
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
 * <sub> #8</sub>
 * <sub> #18</sub>
+* <sub> #28</sub>
 
 # UC3 Lägga till ny ansvarig
 ## Förutsättningar
@@ -56,6 +57,7 @@
 ## [Krav](https://github.com/1dv611-futurum-project/futurum-project/wiki/Kravspecifikation) som relaterar till detta scenario
 * <sub> #8</sub>
 * <sub> #26</sub>
+* <sub> #28</sub>
 
 # UC4 Användare tar emot ett ärende
 ## Förutsättningar
@@ -92,7 +94,7 @@
  <sub>4. Systemet visar en popup-ruta och frågar om användaren vill skicka ärendeuppdateringen till avsändaren</sub><br>
  <sub>5. Användaren väljer att skicka statusuppdateringen till avsändaren</sub><br>
  <sub>6. Systemet stänger popup-rutan och visar ett meddelande om att statusuppdateringen skickats</sub><br>
- <sub>7. Systemet uppdaterar status på ärendet</sub>
+ <sub>7. Systemet uppdaterar status på ärendet och visar ett meddelande om att status har ändrats</sub>
 
 ## Alternativa scenarion
 <sub>5a. Användaren väljer att inte skicka statusuppdateringen till avsändaren</sub><br>
@@ -110,6 +112,7 @@
 * <sub> #16</sub>
 * <sub> #20</sub>
 * <sub> #23</sub>
+* <sub> #28</sub>
 
 # UC6 Tilldela ett ärende
 ## Förutsättningar
@@ -122,7 +125,7 @@
  <sub>1. Börjar när en användare vill lägga till vem som är ansvarig för ett ärende</sub><br>
  <sub>2. Systemet frågar om vem ärendet är tilldelat</sub><br>
  <sub>3. Användaren tilldelar ärendet till en ansvarig</sub><br>
- <sub>4. Systemet uppdaterar vem som är tilldelad ärendet</sub>
+ <sub>4. Systemet uppdaterar vem som är tilldelad ärendet och visar ett meddelande att uppdateringen utförts</sub>
 
 ## Alternativa scenarion
 <sub>4a. Systemet kunde inte uppdatera tilldelad till ärendet</sub><br>
@@ -132,6 +135,7 @@
 * <sub> #8</sub>
 * <sub> #23</sub>
 * <sub> #24</sub>
+* <sub> #28</sub>
 
 # UC7 Skicka meddelande till avsändare av ärende
 ## Förutsättningar
@@ -143,7 +147,7 @@
  <sub>1. Börjar när en användare vill skicka ett meddelande till avsändaren av ett ärende</sub><br>
  <sub>2. Systemet frågar om meddelande</sub><br>
  <sub>3. Användaren förser systemet med ett meddelande</sub><br>
- <sub>4. Systemet skickar meddelandet och visar det skickade meddelandet i meddelande-historiken</sub>
+ <sub>4. Systemet skickar meddelandet, visar det nya skickade meddelandet i meddelande-historiken, och visar ett meddelande om att meddelandet har skickats</sub>
 
 ## Alternativa scenarion
 <sub>4a. Meddelandet kunde inte skickas</sub><br>
@@ -154,3 +158,4 @@
 * <sub> #17</sub>
 * <sub> #19</sub>
 * <sub> #23</sub>
+* <sub> #28</sub>
