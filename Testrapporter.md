@@ -21,13 +21,9 @@
 <sub>[Iteration 7](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport-Iteration-7---Server)</sub>  
 <sub>[Iteration 8](https://github.com/1dv611-futurum-project/futurum-project/wiki/Testrapport---Iteration-8---Server)</sub>  
 
-## System
-<sub>Sammanställda rapporter för systemtester</sub>  
+## Övergripande
+<sub>Sammanställda rapporter för tester av systemet</sub>  
 
 <sub>[Acceptanstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Acceptanstest-Rapport)</sub>  
 <sub>[Stresstest](https://github.com/1dv611-futurum-project/futurum-project/wiki/Stresstest)</sub>  
-
-## Övrigt
-<sub>Sammanställd rapport för alla testrapporter</sub><br>
-
 <sub>[Fullständig testrapport](https://github.com/1dv611-futurum-project/futurum-project/wiki/Fullst%C3%A4ndig-testrapport)</sub>
