@@ -39,10 +39,10 @@ Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compo
 
 ## Milsten 6: Slutleverans av systemet
 <sub>**Datum för leverans**: 30 maj 2018</sub>  
-<sub>**Leveranssätt**: - </sub>
+<sub>**Leveranssätt**: Kunden forkar repositoriet för vidare utveckling. </sub>
 
 <sub>**Levererad funktionalitet**:  
-Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Githubrepositorie i vilket projektet utveckats.</sub>
+Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Githubrepositorie i vilket projektet utveckats. </sub>
 
 <sub>**Feedback från kund**:  
 </sub>
