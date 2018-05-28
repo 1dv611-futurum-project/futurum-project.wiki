@@ -9,8 +9,6 @@
 <sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
 <sub>[**Överlämning**](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)</sub><br>
 <sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Slutrapport)</sub><br>
-<sub>[**Reflektioner**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Reflektioner)</sub><br>
-
 
 <sub>**Sprint Backlogs**</sub><br>
 <sub>[**Iteration 0**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230)</sub><br>
