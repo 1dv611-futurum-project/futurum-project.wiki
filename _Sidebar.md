@@ -8,7 +8,7 @@
 <sub>[**Risklista**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Risklista)</sub><br>
 <sub>[**Backlog**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Backlog)</sub><br>
 <sub>[**Överlämning**](https://github.com/1dv611-futurum-project/futurum-project/wiki/%C3%96verl%C3%A4mning)</sub><br>
-<sub>[**Slutrapport**](https://github.com/1dv611-futurum-project/futurum-project/reports/slutrapport.pdf)</sub><br>
+<sub>[**Slutrapport**](reports/slutrapport.pdf)</sub><br>
 
 <sub>**Sprint Backlogs**</sub><br>
 <sub>[**Iteration 0**](https://github.com/1dv611-futurum-project/futurum-project/wiki/Iterationsplan-%230)</sub><br>
