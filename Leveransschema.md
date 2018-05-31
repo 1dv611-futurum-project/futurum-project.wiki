@@ -45,5 +45,6 @@ Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compo
 Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Github-repositorie i vilket projektet utvecklats. </sub>
 
 <sub>**Feedback från kund**:  
+Kund bekräftade överlämningen och att den görs genom att repositoriet forkas. Kund uttryckte att hela projektet gått över förväntan, att vi med råge uppnått de mål och visioner kund hade för applikationen, och att vi alla skulle uppskatta att arbeta tillsammans igen. Kund uppfattar att applikationen i det närmaste är produktionsredo och att inget övrigt hade kunnat önskas. Överlämningsdokument presenterades och överlämningen bekräftades.
 </sub>
 
