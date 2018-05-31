@@ -2,7 +2,7 @@
 <sub>**Datum för överlämning:** 31 maj -18 kl. 09.30</sub>  
 <sub>**Mötesplats:** Google Hangouts</sub>  
 <sub>**Närvarande:** Anton Myrberg (slutkund), Sebastian Borgstedt (slutkund), utvecklingsgrupp</sub>  
-<sub>**Version av systemet:** [v0.8](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/0.8)</sub>  
+<sub>**Version av systemet:** [v1.0](https://github.com/1dv611-futurum-project/futurum-project/releases/tag/1.0)</sub>  
 <br>
 <sub>**Leveransen inkluderar:**</sub>  
 * <sub>Tillgång till projektets repositorie med kodbasen på Github</sub>  
