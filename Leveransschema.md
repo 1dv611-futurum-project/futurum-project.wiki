@@ -5,7 +5,7 @@
 |<sub>18 april 2018</sub>|<sub>[Milsten 3: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-3-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 |<sub>7 maj 2018</sub>|<sub>[Milsten 4: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-4-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 |<sub>16 maj 2018</sub>|<sub>[Milsten 5: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-5-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
-|<sub>30 maj 2018</sub>|<sub>Milsten 6: Slutleverans av systemet</sub>|<sub>Planerad</sub>|
+|<sub>31 maj 2018</sub>|<sub>Milsten 6: Slutleverans av systemet</sub>|<sub>Planerad</sub>|
 
 ## Milsten 3: Delleverans av systemet
 <sub>**Datum för leverans**: 18 april 2018</sub>  
@@ -38,7 +38,7 @@ Förutom funktionaliteten från föregående leverans: Ansvariga kan läggas til
 Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compose på sin egen dator och kunde därefter gå igenom de Acceptanstester som hade skickats med inför leveransen. Acceptanstesten speglade de funktionella kraven och gick alla igenom på kunds dator. Kund är fortsatt nöjd med applikationen och hade ingenting ytterligare att anmärka på.</sub>
 
 ## Milsten 6: Slutleverans av systemet
-<sub>**Datum för leverans**: 30 maj 2018</sub>  
+<sub>**Datum för leverans**: 31 maj 2018</sub>  
 <sub>**Leveranssätt**: Kunden forkar repositoriet för vidare utveckling. </sub>
 
 <sub>**Levererad funktionalitet**:  
