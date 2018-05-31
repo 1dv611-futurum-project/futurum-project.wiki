@@ -5,7 +5,7 @@
 |<sub>18 april 2018</sub>|<sub>[Milsten 3: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-3-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 |<sub>7 maj 2018</sub>|<sub>[Milsten 4: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-4-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 |<sub>16 maj 2018</sub>|<sub>[Milsten 5: Delleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/leveransschema#milsten-5-delleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
-|<sub>31 maj 2018</sub>|<sub>Milsten 6: Slutleverans av systemet</sub>|<sub>Planerad</sub>|
+|<sub>31 maj 2018</sub>|<sub>[Milsten 6: Slutleverans av systemet](https://github.com/1dv611-futurum-project/futurum-project/wiki/Leveransschema#milsten-6-slutleverans-av-systemet)</sub>|<sub>Genomförd</sub>|
 
 ## Milsten 3: Delleverans av systemet
 <sub>**Datum för leverans**: 18 april 2018</sub>  
