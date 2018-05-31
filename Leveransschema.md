@@ -42,7 +42,7 @@ Kund lyckades relativt lindrigt få igång projektet med Docker och docker-compo
 <sub>**Leveranssätt**: Kunden forkar repositoriet för vidare utveckling. </sub>
 
 <sub>**Levererad funktionalitet**:  
-Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Githubrepositorie i vilket projektet utveckats. </sub>
+Förutom funktionaliteten från föregående leverans: Ett överlämningsdokument presenterades för kunden tillsammans med överlämnandet av det Github-repositorie i vilket projektet utvecklats. </sub>
 
 <sub>**Feedback från kund**:  
 </sub>
